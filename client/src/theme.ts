@@ -13,6 +13,7 @@
  *   - ensureThemeStyle(skin?) 幂等：样式表只注入一次；每次调用按生效皮肤刷新
  *     `html[data-dsh-mem-skin]` 属性（未传 skin 时回落到 skin.ts 的持久化偏好）。
  */
+import { LIBRARY_CSS } from './explorer/library-style.js';
 import { effectiveSkin, getSkin } from './skin.js';
 import { HOST_MEMORY_TYPES, EXTERNAL_MEMORY_TYPES, slugOf, UNCLASSIFIED_DIR } from '../../src/memory-types.js';
 
@@ -125,6 +126,7 @@ const EXT_TAG_RULES: string[] = EXT_TAG_SOURCE.map((t, i) =>
 
 /** 导出仅供用例（词表→CSS 类覆盖断言）；运行侧只用 `ensureThemeStyle`。 */
 export const COMPONENT_CSS: string[] = [
+  LIBRARY_CSS,
   // conic 角度要 @property 注册才能插值动画；不支持 @property 的浏览器里
   // var(--dsh-mem-angle) 无定义 → conic 层失效 → background 整条退化为无背景
   //（光带边框与内底一起消失，只剩文字色）。2026 常青浏览器均已支持，仅作记录。

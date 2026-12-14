@@ -10,7 +10,8 @@
  * 故 `prevIds`（本记录取代掉的旧行）是数组、`nextId`（取代本记录的新行）是单值。
  */
 import { tr } from '../i18n.js';
-import type { RecordLinksResponse } from '../../../src/contract.js';
+import { RecordDetail } from './RecordPane.js';
+import type { RecordLinksResponse, UiRecord } from '../../../src/contract.js';
 import { NButton } from '../ui/primitives.js';
 import { fmtTime } from '../format.js';
 
@@ -20,6 +21,8 @@ function relLine(n: RecordLinksResponse['neighbors'][number]): string {
 }
 
 export function LinkPane(props: {
+  item?: UiRecord;
+  wing?: string;
   recordId: string | null;
   links: RecordLinksResponse | null;
   loading: boolean;
@@ -37,14 +40,17 @@ export function LinkPane(props: {
         {tr("从左侧选一条记忆，这里会列出它涉及的实体、这些实体的关系邻居、以及邻居们的来源记忆——可以一路跳下去。")} </div>
     );
   }
-  if (error) {
-    return <div style={{ padding: 14, fontSize: 12, color: 'var(--dsh-mem-accent)' }}>{tr("关联查询失败：")}{error}</div>;
-  }
-  if (loading || !links) {
-    return <div style={{ padding: 14, fontSize: 12, color: 'var(--dsh-mem-text-3)' }}>{loading ? tr("加载中…") : ' '}</div>;
+  // 未启用图谱或图查询失败时，列表本身仍有完整的记录。
+  const record = props.item ?? links?.record;
+  const detail = record && <RecordDetail key={record.id} item={record} wing={props.wing} />;
+  if (error || loading || !links) {
+    return <div className="dsh-mem-links">
+      {detail}
+      {error ? tr("关联查询失败：") + error : loading ? tr("加载中…") : null}
+    </div>;
   }
 
-  const { record, entities, neighbors, records, supersede, truncated } = links;
+  const { entities, neighbors, records, supersede, truncated } = links;
   const sec = (title: string, count?: number) => (
     <div style={{ fontSize: 11, letterSpacing: '.06em', color: 'var(--dsh-mem-text-3)', margin: '12px 0 6px' }}>
       {title}
@@ -73,34 +79,8 @@ export function LinkPane(props: {
   );
 
   return (
-    <div style={{ height: '100%', overflowY: 'auto', paddingRight: 2 }}>
-      {sec(tr("层1 · 当前记录"))}
-      {record ? (
-        <div
-          style={{
-            border: '1px solid var(--dsh-mem-border)',
-            borderRadius: 8,
-            padding: '8px 10px',
-            background: 'var(--dsh-mem-bg-inset)',
-            fontSize: 13,
-            lineHeight: 1.6,
-            opacity: record.retired ? 0.6 : 1,
-          }}
-        >
-          <div style={{ whiteSpace: 'pre-wrap', wordBreak: 'break-word' }}>{record.content}</div>
-          <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap', fontSize: 11, color: 'var(--dsh-mem-text-3)', marginTop: 6 }}>
-            <span>{record.type}</span>
-            {record.scene ? <span>{record.scene}</span> : null}
-            {record.agingWeight != null ? <span>{tr("老化")} {Math.round(record.agingWeight * 100)}%</span> : null}
-            {record.maturity ? <span>{tr("成熟")} {record.maturity}</span> : null}
-            <span>{fmtTime(record.updatedAt)}</span>
-            {record.retired ? <span>{tr("已退场")}{record.retiredReason ? `·${record.retiredReason}` : ''}</span> : null}
-          </div>
-        </div>
-      ) : (
-        <div style={{ fontSize: 12, color: 'var(--dsh-mem-text-3)' }}>
-          {tr("这条记忆还没有被投影进图（图谱未开启，或投影尚未跑到）——所以暂时查不到它的关联。")} </div>
-      )}
+    <div className="dsh-mem-links">
+      {detail || <div>{tr("没有符合条件的记忆。")}</div>}
 
       {supersede.prevIds.length > 0 || supersede.nextId ? sec(tr("取代链")) : null}
       <div>

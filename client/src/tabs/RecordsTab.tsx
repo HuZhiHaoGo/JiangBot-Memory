@@ -1,4 +1,5 @@
 /** Tab：L1 记忆浏览器（搜索/筛选/分页 + 展开详情 + 高权限**退场(软删)** + 已退场区恢复）。 */
+import { RecordPane } from '../explorer/RecordPane.js';
 import { tr } from '../i18n.js';
 import { useCallback, useEffect, useRef, useState, type KeyboardEvent as ReactKeyboardEvent } from 'react';
 import type { ListRecordsRequest, RetiredRecordView, UiRecord } from '../../../src/contract.js';
@@ -38,7 +39,23 @@ function retiredSelOf(r: '' | 'active' | 'retired'): boolean | undefined {
 /** records-delete 单次上限（契约：ids ≤200）。 */
 const DELETE_LIMIT = 200;
 
-export function RecordsTab(props: { rpc: RpcFn }) {
+interface ExplorerOptions {
+  activeId: string | null;
+  onPick(id: string): void;
+  onRefresh(id: string): void;
+  onDismiss(): void;
+  detail(item?: UiRecord, wing?: string): React.ReactNode;
+}
+
+export function RecordsTab(props: { rpc: RpcFn; explorer?: ExplorerOptions }) {
+  const { explorer } = props;
+  // 请求可能在用户改选记录之后才结束，避免旧回调重新打开之前的详情。
+  const explorerRef = useRef(explorer);
+  explorerRef.current = explorer;
+  const [table, setTable] = useState(false);
+  const [writing, setWriting] = useState(false);
+  const [notice, setNotice] = useState('');
+  const listRef = useRef<HTMLDivElement>(null);
   const rpc = props.rpc;
   const limit = 50;
 
@@ -50,7 +67,7 @@ export function RecordsTab(props: { rpc: RpcFn }) {
   const [truncated, setTruncated] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const [expandedId, setExpandedId] = useState<string | null>(null);
-  // 勾选待删集合（批量删除用）；换页/搜索重置
+  // 选择只覆盖已加载的记录，重新查询后清空。
   const [sel, setSel] = useState<Set<string>>(new Set());
   // 写删权限门（memoryMutate）：开启后模型获得写删工具、面板可删除记忆
   const [hiPriv, setHiPriv] = useState(false);
@@ -79,10 +96,15 @@ export function RecordsTab(props: { rpc: RpcFn }) {
   const fetchPage = useCallback(
     (conds: QueryConds, offset: number, append: boolean) => {
       setLoading(true);
+      if (!append) {
+        setNotice('');
+        if (listRef.current) listRef.current.scrollTop = 0;
+      }
       setError(null);
       const token = ++seqRef.current;
+      const inspected = explorerRef.current?.activeId;
       const payload: ListRecordsRequest = { limit, offset };
-      if (conds.query) payload.query = conds.query;
+      if (conds.query && conds.retired !== 'retired') payload.query = conds.query;
       if (conds.type) payload.type = conds.type;
       if (conds.scene) payload.scene = conds.scene;
       if (conds.halls.length > 0) payload.halls = conds.halls;
@@ -101,8 +123,13 @@ export function RecordsTab(props: { rpc: RpcFn }) {
           const v = r.value;
           setItems((prev) => (append ? prev.concat(v.items) : v.items));
           if (v.usageSummary) setUsageSummary(v.usageSummary);
-          // 换页（非追加）时勾选集作废：列表内容已不是原来那批
-          if (!append) setSel(new Set());
+          if (!append) {
+            if (inspected && inspected === explorerRef.current?.activeId && !v.items.some(m => m.id === inspected)) {
+              explorerRef.current.onDismiss();
+            }
+            setLast(conds);
+            setSel(new Set());
+          }
           setHasMore(!!v.hasMore);
           setTotal(v.total === undefined || v.total === null ? null : v.total);
           setTruncated(!!v.truncated);
@@ -121,15 +148,26 @@ export function RecordsTab(props: { rpc: RpcFn }) {
 
   const search = () => {
     const conds = { query: query.trim(), type: typeFilter, scene: sceneFilter, halls: hallFilter, tag: tagFilter, untagged: untaggedOnly, retired: retiredFilter };
-    setLast(conds);
     fetchPage(conds, 0, false);
+  };
+
+  const reset = () => {
+    setQuery('');
+    setTypeFilter('');
+    setSceneFilter('');
+    setHallFilter([]);
+    setTagFilter('');
+    setUntaggedOnly(false);
+    setRetiredFilter('');
+    fetchPage({ query: '', type: '', scene: '', halls: [], tag: '', untagged: false, retired: '' }, 0, false);
   };
 
   /** 切换退场筛查(全部/仅活跃/仅退场)并立即重查第一页。 */
   const applyRetiredFilter = (next: '' | 'active' | 'retired') => {
     setRetiredFilter(next);
-    const conds = { query: query.trim(), type: typeFilter, scene: sceneFilter, halls: hallFilter, tag: tagFilter, untagged: untaggedOnly, retired: next };
-    setLast(conds);
+    // 已退场记录不在关键词索引中，不能把检索返回的活跃项误标成已退场。
+    if (next === 'retired') setQuery('');
+    const conds = { query: next === 'retired' ? '' : query.trim(), type: typeFilter, scene: sceneFilter, halls: hallFilter, tag: tagFilter, untagged: untaggedOnly, retired: next };
     fetchPage(conds, 0, false);
   };
 
@@ -187,58 +225,6 @@ export function RecordsTab(props: { rpc: RpcFn }) {
     });
   };
 
-  /** 批量退场勾选记忆（records-delete = **软删**，ids 数组一次 ≤200）。
-   *  写删门关闭时不动手：给提示引导先开高权限模式。 */
-  const deleteSelected = () => {
-    const ids = Array.from(sel);
-    if (ids.length === 0) return;
-    if (!hiPriv) {
-      setError(tr("高权限模式未开启：请在右上「高权限：关」或概览页开关中开启后，再退场记忆。"));
-      return;
-    }
-    if (ids.length > DELETE_LIMIT) {
-      setError(tr("一次最多退场") + DELETE_LIMIT + tr("条（当前勾选") + ids.length + tr("条），请分批操作。"));
-      return;
-    }
-    if (!window.confirm(tr("退场勾选的") + ids.length + tr("条记忆？ 它们会移出检索面（不再被召回），但记录仍保留 —— 可在下方「已退场」区恢复。"))) return;
-    rpc('dsh-memory/records-delete', { ids })
-      .then((r) => {
-        if (r && r.ok) {
-          setSel(new Set());
-          if (expandedId && ids.indexOf(expandedId) >= 0) setExpandedId(null);
-          // 去动态（用户裁决）：删除后不再自动重发上一条查询（删除后检索面短暂
-          // 变慢，自动重查会让面板停在「加载中」且输入体验劣化）。列表只在表单
-          // 提交（搜索/回车/清空快捷键/筛选钮/刷新）时变化，这里只做本地移除。
-          const removed = (r.value as { deleted?: number } | undefined)?.deleted ?? ids.length;
-          setItems((prev) => prev.filter((m) => !ids.includes(m.id)));
-          setTotal((t) => (t === null ? null : Math.max(0, t - removed)));
-          if (showRetired) loadRetired();
-        } else if (r) setError(r.error ? r.error.message : tr("退场失败"));
-      })
-      .catch((e: unknown) => setError(String((e && (e as Error).message) || e)));
-  };
-
-  /** 单条退场（软删，可恢复；host 侧同样有 memoryMutate 门兜底）。 */
-  const deleteRecord = (id: string) => {
-    if (!window.confirm(tr("退场该条记忆？ 它会移出检索面（不再被召回），但记录仍保留 —— 可在下方「已退场」区恢复。"))) return;
-    rpc('dsh-memory/records-delete', { ids: [id] })
-      .then((r) => {
-        if (r && r.ok) {
-          setSel((prev) => {
-            const next = new Set(prev);
-            next.delete(id);
-            return next;
-          });
-          if (expandedId === id) setExpandedId(null);
-          // 去动态：同批量删除，本地移除即可，不自动重发查询。
-          setItems((prev) => prev.filter((m) => m.id !== id));
-          setTotal((t) => (t === null ? null : Math.max(0, t - 1)));
-          if (showRetired) loadRetired();
-        } else if (r) setError(r.error ? r.error.message : tr("退场失败"));
-      })
-      .catch((e: unknown) => setError(String((e && (e as Error).message) || e)));
-  };
-
   /** 已退场（软删）记录：可恢复。默认折叠，展开时才拉取——不让它拖慢正常浏览。 */
   const [retired, setRetired] = useState<RetiredRecordView[]>([]);
   const [retiredTotal, setRetiredTotal] = useState(0);
@@ -262,25 +248,57 @@ export function RecordsTab(props: { rpc: RpcFn }) {
     if (showRetired) loadRetired();
   }, [showRetired, loadRetired]);
 
-  /** 恢复：送回检索面（向量不可用时仅回关键词检索，不视为失败）。 */
-  const restoreRecords = (ids: string[]) => {
-    if (ids.length === 0) return;
-    setRetiredBusy(true);
-    rpc('dsh-memory/records-restore', { ids })
-      .then((r) => {
-        if (r && r.ok) {
-          loadRetired();
-          // 去动态：不自动重发主列表查询；混排视图里可见的行就地翻回活跃态，
-          // 全量刷新交给下一次表单提交（搜索/回车/刷新按钮）。
-          const restored = new Set(ids);
-          setItems((prev) =>
-            prev.map((m) => (restored.has(m.id) ? { ...m, retired: false, retiredReason: undefined } : m)),
-          );
-        } else if (r) setError(r.error ? r.error.message : tr("恢复失败"));
-      })
-      .catch((e: unknown) => setError(String((e && (e as Error).message) || e)))
-      .finally(() => setRetiredBusy(false));
+  // 两个入口共用写入路径。后端仅返回成功数，部分成功时不能猜测哪些 ID 已更新。
+  const changeStatus = async (ids: string[], retire: boolean) => {
+    if (writing || loading || hiPrivBusy || !ids.length) return;
+    if (!hiPriv) return setError(tr("退场和恢复需要先开启高权限模式。"));
+    if (ids.length > DELETE_LIMIT) return setError(tr("每次最多操作 200 条，请分批选择。"));
+    if (retire && !window.confirm(tr("确认退场 {p1} 条记忆？退场后不再召回，可在「仅退场」中恢复。", { p1: ids.length }))) return;
+    setWriting(true);
+    setError(null);
+    setNotice('');
+    try {
+      const request = seqRef.current;
+      const result = retire
+        ? await rpc('dsh-memory/records-delete', { ids })
+        : await rpc('dsh-memory/records-restore', { ids });
+      if (!result.ok) throw new Error(result.error.message);
+      const n = 'deleted' in result.value ? result.value.deleted : result.value.restored;
+      const changed = new Set(ids);
+      setSel(new Set());
+      if (expandedId && changed.has(expandedId)) setExpandedId(null);
+      if (request !== seqRef.current || n !== ids.length) {
+        setNotice(tr("实际变更 {p1} / {p2} 条，请刷新核对。", { p1: n, p2: ids.length }));
+      } else {
+        // 保留滚动位置；混排中就地更新，单状态筛选中移除已不匹配的记录。
+        const removed = items.filter(m => changed.has(m.id)).length;
+        setItems(prev => last.retired || last.query
+          ? prev.filter(m => !changed.has(m.id))
+          : prev.map(m => changed.has(m.id) ? { ...m, retired: retire, retiredReason: retire ? 'manual' : null } : m));
+        if (last.retired || last.query) setTotal(t => t == null ? null : Math.max(0, t - removed));
+        setNotice(retire ? tr("已退场 {p1} 条", { p1: n }) : tr("已恢复 {p1} 条", { p1: n }));
+      }
+      const current = explorerRef.current;
+      if (current?.activeId && changed.has(current.activeId)) {
+        if (last.retired || last.query) current.onDismiss();
+        else current.onRefresh(current.activeId);
+      }
+      loadRooms();
+      if (showRetired) loadRetired();
+    } catch (e) {
+      setError(e instanceof Error ? e.message : String(e));
+      loadHiPriv();
+    } finally {
+      setWriting(false);
+    }
   };
+
+  const selected = sel.size ? items.filter(m => sel.has(m.id)) : [];
+  const toRetire = selected.filter(m => !m.retired).map(m => m.id);
+  const toRestore = selected.filter(m => m.retired).map(m => m.id);
+  const active = items.find(m => m.id === explorer?.activeId);
+  const wing = (m: UiRecord) => wingCatalog?.find(h => h.id === m.hall)?.label || m.hall || '';
+  const writeDisabled = !hiPriv || writing || loading || hiPrivBusy;
 
   const RETIRE_REASON_LABEL: Record<string, string> = {
     conflict: tr("裁决退场"),
@@ -296,16 +314,19 @@ export function RecordsTab(props: { rpc: RpcFn }) {
   const selCount = sel.size;
 
   return (
-    <div>
+    <>
+    <div className={explorer ? 'dsh-mem-manager' : undefined}>
       <div style={S.toolbar}>
         <NInput
-          style={{ flex: 1, minWidth: 160 }}
-          placeholder={tr("搜索记忆内容（BM25 关键词）…")}
+          style={{ flex: explorer ? '1 1 240px' : 1, minWidth: 160 }}
+          readOnly={retiredFilter === 'retired'}
+          placeholder={retiredFilter === 'retired' ? tr("关键词仅检索活跃记忆") : tr("搜索记忆内容（BM25 关键词）…")}
           value={query}
           onChange={(e: { target: { value: string } }) => {
             setQuery(e.target.value);
           }}
           onKeyDown={(e: ReactKeyboardEvent) => {
+            if (e.nativeEvent.isComposing) return;
             if (e.key === 'Enter') search();
             // 清空快捷键（用户裁决）：Esc / Ctrl+Backspace 清空关键词并回到全量列表。
             // 清空即一次空查询提交——列表仍只在表单提交动作时变化（去动态）。
@@ -314,7 +335,6 @@ export function RecordsTab(props: { rpc: RpcFn }) {
                 e.preventDefault();
                 setQuery('');
                 const conds = { query: '', type: typeFilter, scene: sceneFilter, halls: hallFilter, tag: tagFilter, untagged: untaggedOnly, retired: retiredFilter };
-                setLast(conds);
                 fetchPage(conds, 0, false);
               }
             }
@@ -334,7 +354,7 @@ export function RecordsTab(props: { rpc: RpcFn }) {
           style={{ maxWidth: 220 }}
           options={([{ id: '', label: tr("全部情境") }] as NSelOption[]).concat(
             sceneOptions.map((s) => {
-              return { id: s, label: s.length > 24 ? s.slice(0, 24) + '…' : s };
+              return { id: s, label: !explorer && s.length > 24 ? s.slice(0, 24) + '…' : s };
             }),
           )}
           value={sceneFilter}
@@ -349,12 +369,13 @@ export function RecordsTab(props: { rpc: RpcFn }) {
           onChange={setHallFilter}
         />
         <NButton onClick={search}>{tr("搜索")}</NButton>
+        {explorer && <NButton onClick={reset}>{tr("重置")}</NButton>}
         <NButton
           style={{
             color: hiPriv ? 'var(--dsh-mem-danger)' : undefined,
             border: hiPriv ? '1px solid var(--dsh-mem-danger)' : undefined,
           }}
-          disabled={hiPrivBusy}
+          disabled={hiPrivBusy || writing}
           title={hiPriv ? tr("关闭高权限模式（收回模型写删工具与删除权限）") : tr("开启高权限模式以写删记忆")}
           onClick={toggleHiPriv}
         >
@@ -376,7 +397,6 @@ export function RecordsTab(props: { rpc: RpcFn }) {
             const retiredNext = next ? 'active' : retiredFilter;
             if (next) setRetiredFilter('active');
             const conds = { query: query.trim(), type: typeFilter, scene: sceneFilter, halls: hallFilter, tag: next ? '' : tagFilter, untagged: next, retired: retiredNext };
-            setLast(conds);
             fetchPage(conds, 0, false);
           }}
           style={{
@@ -398,7 +418,6 @@ export function RecordsTab(props: { rpc: RpcFn }) {
                 setTagFilter('');
                 setUntaggedOnly(false);
                 const conds = { query: query.trim(), type: typeFilter, scene: sceneFilter, halls: hallFilter, tag: '', untagged: false, retired: retiredFilter };
-                setLast(conds);
                 fetchPage(conds, 0, false);
               }}
               style={{ cursor: 'pointer', marginLeft: 6, background: 'transparent', border: 'none', color: 'var(--dsh-mem-accent)', fontSize: 12 }}
@@ -430,7 +449,13 @@ export function RecordsTab(props: { rpc: RpcFn }) {
           }}
         >
           {tr("导出孤儿")} </button>
-        <span style={S.muted}>{tr("Room 标签/分类管理:见「Hall」「Room」标签页。")}</span>
+        {explorer ? <>
+          <span style={S.grow} />
+          <div className="dsh-mem-switch">
+            <button type="button" aria-pressed={!table} onClick={() => setTable(false)}>{tr("卡片")}</button>
+            <button type="button" aria-pressed={table} onClick={() => setTable(true)}>{tr("表格")}</button>
+          </div>
+        </> : <span style={S.muted}>{tr("Room 标签/分类管理:见「Hall」「Room」标签页。")}</span>}
       </div>
       <div style={{ ...S.flexRow, marginBottom: 10 }}>
         <span style={S.muted}>{loading ? tr("加载中…") : countText}</span>
@@ -438,7 +463,7 @@ export function RecordsTab(props: { rpc: RpcFn }) {
           <span style={S.muted} title={tr("老化权重效果口径:参与召回尝试的记忆中,进 topN(被注入上下文)的比例")}>{tr("召回使用") + usageSummary.used + '/' + usageSummary.attempted + '(' + usageSummary.rate + '%)'}</span>
         ) : null}
         {/* 退场筛查:三态分开看——软删记录不隐藏(可恢复),但混排时可一键分流 */}
-        <span style={S.muted}>{tr("退场筛查")}</span>
+        <span style={S.muted}>{last.query ? tr("关键词仅检索活跃记忆") : tr("退场筛查")}</span>
         {([['', tr("全部")], ['active', tr("仅活跃")], ['retired', tr("仅退场")]] as const).map(([val, label]) => {
           const on = retiredFilter === val;
           return (
@@ -467,15 +492,21 @@ export function RecordsTab(props: { rpc: RpcFn }) {
             </button>
           );
         })}
-        {/* 批量删除：勾选后成组调 records-delete；写删门关闭时点击给提示 */}
-        <NButton
-          style={selCount > 0 ? { color: 'var(--dsh-mem-danger)' } : undefined}
-          disabled={selCount === 0}
-          title={hiPriv ? tr("删除勾选的记忆（一次最多") + DELETE_LIMIT + tr("条）") : tr("高权限模式未开启，删除不可用")}
-          onClick={deleteSelected}
-        >
-          {tr("删除选中") + (selCount > 0 ? '（' + selCount + '）' : '')}
-        </NButton>
+        {explorer && <label style={S.muted}>
+          <input type="checkbox" disabled={!items.length || loading} checked={items.length > 0 && items.length === selCount}
+            onChange={e => setSel(new Set(e.target.checked ? items.map(m => m.id) : []))} />
+          {tr("全选已加载")} ({items.length})
+        </label>}
+        {(!explorer || selCount > 0) && <>
+          <NButton disabled={writeDisabled || !toRetire.length}
+            onClick={() => changeStatus(toRetire, true)}>
+            {tr("退场选中")} ({toRetire.length})
+          </NButton>
+          {toRestore.length > 0 && <NButton disabled={writeDisabled}
+            onClick={() => changeStatus(toRestore, false)}>
+            {tr("恢复选中")} ({toRestore.length})
+          </NButton>}
+        </>}
         {selCount > 0 ? (
           <NButton
             onClick={() => {
@@ -487,17 +518,27 @@ export function RecordsTab(props: { rpc: RpcFn }) {
         <div style={S.grow} />
         <NButton
           onClick={() => {
-            fetchPage(last, 0, false);
+            search();
             loadRooms();
+            loadHiPriv();
+            if (active) explorer?.onRefresh(active.id);
           }}
         >
           {tr("刷新")} </NButton>
       </div>
-      {!hiPriv ? <div style={S.hint}>{tr("提示：删除记忆需先开启高权限模式（右上开关或概览页「高权限模式」），关闭时删除按钮不可用。")}</div> : null}
+      {!hiPriv && (!explorer || selCount > 0) && <div style={S.muted}>{tr("退场和恢复需要先开启高权限模式。")}</div>}
+      {notice && <div role="status" style={S.muted}>{notice}</div>}
       {error ? <div style={S.error}>{error}</div> : null}
       {truncated ? (
         <div style={S.hint}>{tr("搜索分页已达检索上限（200 条），更早的结果未显示。请用更精确的关键词或类型/情境过滤。")}</div>
       ) : null}
+      <div ref={listRef} className={explorer ? 'dsh-mem-results' : undefined}>
+      {explorer ? (
+        <RecordPane items={items} table={table} activeId={explorer.activeId} onPick={explorer.onPick}
+          selected={sel} onToggle={toggleSel} disabled={writeDisabled} hiPriv={hiPriv}
+          onChange={m => changeStatus([m.id], !m.retired)} wing={wing}
+          empty={!loading && !error && !hasMore} />
+      ) : <>
       {items.length === 0 && !loading && !error ? (
         <p style={S.intro}>{tr("暂无记忆。对话几轮后，蒸馏管线会自动抽取记忆。")}</p>
       ) : (
@@ -513,13 +554,13 @@ export function RecordsTab(props: { rpc: RpcFn }) {
                 setExpandedId(open ? null : m.id);
               }}
             >
-              <div style={S.cardHead}>
+              <div style={{ ...S.cardHead, flexWrap: 'wrap' }}>
                 {/* 勾选框（阻止冒泡：点勾选不触发展开/收起） */}
                 <input
                   type="checkbox"
                   checked={checked}
                   style={{ margin: 0, cursor: 'pointer', flexShrink: 0 }}
-                  title={tr("勾选以批量删除")}
+                  title={tr("选择")}
                   onClick={(e: { stopPropagation(): void }) => {
                     e.stopPropagation();
                   }}
@@ -630,23 +671,23 @@ export function RecordsTab(props: { rpc: RpcFn }) {
                 {m.retired ? (
                   <NButton
                     style={{ padding: '0 7px', minWidth: 26, height: 26, fontSize: 12, color: 'var(--dsh-mem-accent)' }}
-                    title={tr("恢复该记忆到检索面（可撤销退场）")}
+                    disabled={writeDisabled} title={tr("恢复该记忆到检索面（可撤销退场）")}
                     onClick={(e: { stopPropagation(): void }) => {
                       e.stopPropagation();
-                      restoreRecords([m.id]);
+                      changeStatus([m.id], false);
                     }}
                   >
                     {tr("恢复")} </NButton>
                 ) : hiPriv ? (
                   <NButton
                     style={{ padding: '0 7px', minWidth: 26, height: 26, fontSize: 12, color: 'var(--dsh-mem-danger)' }}
-                    title={tr("删除该记忆（高权限）")}
+                    disabled={writeDisabled} title={tr("退场")}
                     onClick={(e: { stopPropagation(): void }) => {
                       e.stopPropagation();
-                      deleteRecord(m.id);
+                      changeStatus([m.id], true);
                     }}
                   >
-                    ✕
+                    {tr("退场")}
                   </NButton>
                 ) : null}
               </div>
@@ -715,7 +756,7 @@ export function RecordsTab(props: { rpc: RpcFn }) {
                     {m.verdict ? <span style={S.muted}>{tr("结论") + m.verdict}</span> : null}
                     <div style={S.grow} />
                     <span style={S.muted}>{fmtTime(m.retiredAt)}</span>
-                    <NButton disabled={retiredBusy} title={tr("恢复到检索面")} onClick={() => restoreRecords([m.id])}>
+                    <NButton disabled={retiredBusy || writeDisabled} title={tr("恢复到检索面")} onClick={() => changeStatus([m.id], false)}>
                       {tr("恢复")} </NButton>
                   </div>
                   <div style={S.content}><MarkdownBody text={m.content} /></div>
@@ -728,11 +769,12 @@ export function RecordsTab(props: { rpc: RpcFn }) {
           )}
         </div>
       ) : null}
+      </>}
       {hasMore ? (
         <div style={S.flexRow}>
           <div style={S.grow} />
           <NButton
-            disabled={loading}
+            disabled={loading || writing}
             onClick={() => {
               if (!loading) fetchPage(last, items.length, true);
             }}
@@ -741,9 +783,12 @@ export function RecordsTab(props: { rpc: RpcFn }) {
           </NButton>
         </div>
       ) : null}
+      </div>
       {/* 外部存档节（N8）：导出/对账两个真动作 + 一枚标着“待 P2”的同步位。 */}
       {/* 外部存档节已拉到概览页（ArchiveSection）：与重建/反刍同属运维动作。 */}
     </div>
+    {explorer?.detail(active, active ? wing(active) : undefined)}
+    </>
   );
 }
 

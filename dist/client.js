@@ -35956,6 +35956,7 @@ var __create = Object.create;
 		  "，重载后不再装配": ", it will no longer be mounted after reload",
 		  "、失败": ", failed",
 		  "； 总闸开着时，同步档位与推/拉热闸不需重载即生效。 与「来源」页的外部记忆文件导入（Connect / memport）是两个子系统，互不相干。": "; when the master switch is on, sync modes and push/pull hot gates take effect without reload. This is a separate subsystem from the external memory file import on the “Sources” page (Connect / memport); they are unrelated.",
+		  "；0 = 贪心）": "; 0 = greedy)",
 		  "；晚于此时刻的记忆会被原样保留、不重新蒸馏（不会丢）。": "; memories later than this moment are kept as-is, not re-distilled (nothing is lost).",
 		  ";最近尝试": ";last attempt",
 		  ";最近使用": ";last used",
@@ -35997,6 +35998,7 @@ var __create = Object.create;
 		  "· 上次重建：处理": "· last rebuild: processed",
 		  "· 剩余 {p1} 个文件，再点一次继续": "· {p1} files left, click again to continue",
 		  "· 剩余 {p1} 条，再点一次继续": "· {p1} left, click again to continue",
+		  "· 首屏聚焦核心枢纽,其余星点陆续补上(拉近收拢到骨架、拉远扩大范围)": "· first paint focuses the core hubs, the rest appears in batches (zoom in keeps the skeleton, zoom out widens the view)",
 		  "· 思考": "· thinking",
 		  "· 死信": " · dead letters",
 		  "· 同记录多路径 {p1} 份未动（先跑孤儿归档再同步）": "· {p1} copies of the same record on multiple paths untouched (run orphan archive before sync)",
@@ -36010,7 +36012,6 @@ var __create = Object.create;
 		  "· 悬停点亮邻域并在浮层里看全名 · 单击星点即以它为中心展开邻域": "· hover to light up its neighborhood and see full names in a popover · click a star point to expand its neighborhood around it",
 		  "· 疑似冲突": "· possible conflict ",
 		  "· 已达绘制上限,核心实体打样仅画 {p1} 个(点搜索或单击星点看邻域细节)": "· draw limit reached; sampled to the {p1} most significant core entities (search or click a star point to see neighborhood detail)",
-		  "· 首屏聚焦核心枢纽,其余星点陆续补上(拉近收拢到骨架、拉远扩大范围)": "· first paint focuses the core hubs, the rest appears in batches (zoom in keeps the skeleton, zoom out widens the view)",
 		  "· 已达子图上限,另有 {p1} 个连通节点未画": "· subgraph limit reached, {p1} more connected nodes not drawn",
 		  "· 已固定": "· pinned",
 		  "· 已停用": "· disabled",
@@ -36068,6 +36069,7 @@ var __create = Object.create;
 		  "（重新切换嵌入源可重试）": "(switch the embedding source again to retry)",
 		  "（注意：这里指的是「{p1}」开关，不是「{p2}」——后者只管模型能不能读图）": '(note: this refers to the "{p1}" switch, not "{p2}" — the latter only controls whether the model can read images)',
 		  "(自生长未注册)": "(self-grown, unregistered)",
+		  "）；0 = 贪心解码（同输入必同输出，结构化抽取推荐）；0.1~2 = 随机采样。退化端点上温度高了会输出重复坍缩文本，JSON 必解析失败——遇到蒸馏失败先把它设成 0 或留空": "); 0 = greedy decoding (same input always yields the same output; recommended for structured extraction); 0.1~2 = random sampling. On a degraded endpoint a high temperature emits repetitive collapsed text and JSON parsing always fails — if distillation keeps failing, set this to 0 or leave it empty",
 		  "）；思考档 high/xhigh/max 时实际限额自动 ×4": "); the actual limit is automatically ×4 at thinking tier high/xhigh/max",
 		  "[已退场]": "[retired]",
 		  "[memory] type '{p1}' 不在词表，family 按旧前缀规则回落（请核对来源）": "[memory] type '{p1}' is not in the vocabulary; family falls back to the legacy prefix rule (check the source)",
@@ -36169,6 +36171,7 @@ var __create = Object.create;
 		  "遍历端点": "traversal endpoint",
 		  "标签": "Tag",
 		  "标注校验/重标定中": "Label validation/recalibration in progress",
+		  "表格": "Table",
 		  "别名:": "Alias:",
 		  "并行 {p1}": "Parallel {p1}",
 		  "并行度写入失败": "Failed to write parallelism",
@@ -36197,6 +36200,7 @@ var __create = Object.create;
 		  "裁决中…": "Resolving…",
 		  "参考会话库暂无数据": "Reference session store has no data yet",
 		  "参与": "participates in",
+		  "操作": "Actions",
 		  "操作失败": "Operation failed",
 		  "侧栏「记忆库」入口": 'Sidebar "Memory store" entry',
 		  "测试": "Test",
@@ -36228,6 +36232,7 @@ var __create = Object.create;
 		  "成熟·低": "Mature · low",
 		  "成熟·高": "Mature · high",
 		  "成熟·中": "Mature · mid",
+		  "成熟度": "Maturity",
 		  "成熟度 ·": "Maturity ·",
 		  "成熟度（优先级 + 被用次数 + 新鲜度合成）：": "Maturity (priority + use count + freshness combined):",
 		  "成员": "member",
@@ -36245,6 +36250,7 @@ var __create = Object.create;
 		  "串行": "Serial",
 		  "创建": "creates",
 		  "创建:": "Created:",
+		  "创建时间": "Created",
 		  "创作娱乐": "Creative & entertainment",
 		  "词表加载中": "Loading vocabulary",
 		  "次": " times",
@@ -36409,6 +36415,7 @@ var __create = Object.create;
 		  "跟随上一次": "Follow last run",
 		  "更新": "Update ",
 		  "更新失败": "Update failed",
+		  "更新时间": "Updated",
 		  "工程师": "Engineer",
 		  "工具": "Tools",
 		  "工具封印": "Tool seal",
@@ -36450,6 +36457,7 @@ var __create = Object.create;
 		  "关键词回填完成": "Keyword backfill complete",
 		  "关键词回填未开启：请先在概览开关组打开关键词回填": "Keyword backfill is off: turn it on first in the overview switch group",
 		  "关键词回填已中止": "Keyword backfill aborted",
+		  "关键词仅检索活跃记忆": "Keyword search covers active memories only",
 		  "关联查询失败：": "Relation query failed:",
 		  "关系清单（按跳数由近及远）": "Relation list (by hops, nearest first)",
 		  "管理操作需先开启高权限模式": "Management actions require high-privilege mode",
@@ -36480,6 +36488,7 @@ var __create = Object.create;
 		  "恢复该 Room 到词表": "Restore this Room to the vocabulary",
 		  "恢复该记忆到检索面（可撤销退场）": "Restore this memory to the retrieval surface (undoes retirement)",
 		  "恢复失败": "Restore failed",
+		  "恢复选中": "Restore selected",
 		  "辉光": "Glow",
 		  "回到全图": "Back to full graph",
 		  "回灌 {p1} · 重写文件 {p2} · 退场 {p3} · 一致 {p4}": "Reingested {p1} · files rewritten {p2} · retired {p3} · consistent {p4}",
@@ -36503,6 +36512,7 @@ var __create = Object.create;
 		  "会话只写": "Session write-only",
 		  "活动": "activity",
 		  "活跃": "Active",
+		  "活跃时间": "Activity",
 		  "活跃时间:": "Active time:",
 		  "活跃与已退场混排（已退场的带徽标）": "Active and retired mixed (retired ones carry a badge)",
 		  "获取状态失败：": "Failed to get status:",
@@ -36512,9 +36522,13 @@ var __create = Object.create;
 		  "记忆 ·": "Memory ·",
 		  "记忆 (Memory)": "Memory",
 		  "记忆概况": "Memory overview",
+		  "记忆管理": "Manage memories",
 		  "记忆库": "Memory store",
 		  "记忆库入口": "Memory store entry",
+		  "记忆名称": "Memory name",
+		  "记忆图谱": "Memory graph",
 		  "记忆稳定区": "Stable memory zone",
+		  "记忆详情": "Memory details",
 		  "记忆占用": "Memory usage",
 		  "记忆蒸馏使用 LLM 能力": "LLM usage for memory distillation",
 		  "技能": "Skills",
@@ -36566,6 +36580,7 @@ var __create = Object.create;
 		  "觉得好用？": "Finding it useful?",
 		  "觉得省事了？一颗 Star 让工具被更多人看见": "Saved yourself some trouble? A star helps more people find this tool",
 		  "均衡": "balanced",
+		  "卡片": "Cards",
 		  "开": "On",
 		  "开发团队": "dev team",
 		  "开发者": "developer",
@@ -36601,6 +36616,7 @@ var __create = Object.create;
 		  "来源": "Source",
 		  "来源 id(小写-连字符)": "source id (lowercase-hyphenated)",
 		  "来源记录 (": "source records (",
+		  "来源锚点": "Source anchors",
 		  "来源锚点:": "source anchor:",
 		  "来源锚点: -": "source anchor: -",
 		  "老化": "Aging ",
@@ -36647,6 +36663,7 @@ var __create = Object.create;
 		  "每次启动强制关闭注入（本会话仍可手动开）": "Force injection off at every start (this session can still turn it on)",
 		  "每次启动强制开启提取（本会话仍可手动关）": "Force extraction on at every start (this session can still turn it off)",
 		  "每次启动强制开启注入（本会话仍可手动关）": "Force injection on at every start (this session can still turn it off)",
+		  "每次最多操作 200 条，请分批选择。": "Select up to 200 memories at a time.",
 		  "门禁未通过": "Gate check failed",
 		  "秒": " s",
 		  "名称": "Name",
@@ -36726,6 +36743,7 @@ var __create = Object.create;
 		  "清理失败": "Cleanup failed",
 		  "清理已中止（未删任何记录）：{p1}": "Cleanup aborted (no records deleted): {p1}",
 		  "清理预览（干跑）": "Cleanup preview (dry run)",
+		  "情境": "Context",
 		  "情境:": "Context:",
 		  "情境：": "Context:",
 		  "请先在下方下载一个本地嵌入模型，再切换到本地档。": "Download a local embedding model below first, then switch to the local mode.",
@@ -36759,12 +36777,14 @@ var __create = Object.create;
 		  "全图": "Full graph",
 		  "全图星图：所有可见实体与关系一张图": "Full star map: all visible entities and relations in one graph",
 		  "全文档": "Full document",
+		  "全选已加载": "Select all loaded",
 		  "全栈开发者": "full-stack developer",
 		  "确认搬走孤儿文件": "Confirm moving orphan files",
 		  "确认反刍整理？": "Confirm rumination?",
 		  "确认关闭隔离": "Confirm deactivation",
 		  "确认开始导入": "Confirm import start",
 		  "确认删除": "Confirm deletion",
+		  "确认退场 {p1} 条记忆？退场后不再召回，可在「仅退场」中恢复。": "Retire {p1} memories? They will no longer be recalled. Restore them under Retired only.",
 		  "确认物理删除": "Confirm permanent deletion",
 		  "确认执行": "Confirm run",
 		  "确认重建全部记忆？": "Confirm rebuilding all memory?",
@@ -36826,10 +36846,12 @@ var __create = Object.create;
 		  "失效条件": "ineffective when",
 		  "时间": "time",
 		  "时间窗口总览": "Time window overview",
+		  "实际变更 {p1} / {p2} 条，请刷新核对。": "Changed {p1} of {p2}. Refresh to verify.",
 		  "实际链": "Actual chain",
 		  "实践规范": "Practice conventions",
 		  "实现": "implementation",
 		  "使用": "uses",
+		  "使用场景": "Usage scenarios",
 		  "使用中": "In use",
 		  "事实层面直接互斥——两边不可能同时为真，必须由人给出结论。": "Directly mutually exclusive at the fact level — both cannot be true at once, so a human must give the verdict.",
 		  "事实源覆盖到：": "Fact source covers up to:",
@@ -36938,9 +36960,11 @@ var __create = Object.create;
 		  "退场该 Room 下全部记忆(软删,可在「已退场」区恢复)": 'Retire all memories under this Room (soft delete; restorable in the "retired" section)',
 		  "退场该条记忆？ 它会移出检索面（不再被召回），但记录仍保留 —— 可在下方「已退场」区恢复。": 'Retire this memory? It is removed from the retrieval surface (no longer recalled), but the record is kept — you can restore it in the "retired" section below.',
 		  "退场勾选的": "Retire selected",
+		  "退场和恢复需要先开启高权限模式。": "Enable elevated privileges to retire or restore memories.",
 		  "退场筛查": "Retirement screening",
 		  "退场筛选": "Retirement filter",
 		  "退场失败": "Retirement failed",
+		  "退场选中": "Retire selected",
 		  "退出 ego 聚焦，重新渲染全图": "Exit ego focus and re-render the whole graph",
 		  "退役": "Decommission",
 		  "退役 Room:{p1} 并退场其下全部记忆?(记录为软删,可在记忆页「已退场」区逐条恢复)": 'Decommission Room {p1} and retire all its memories? (records are soft-deleted; each can be restored in the "retired" section of the Memory page)',
@@ -36986,6 +37010,7 @@ var __create = Object.create;
 		  "未知": "unknown",
 		  "未知错误": "unknown error",
 		  "位于": "located in",
+		  "温度": "Temperature",
 		  "文件 → 库：只有文件变过的回灌入库，`.disable` 后缀的退场；两边都变的那些两侧都不动，只挂账。会写库，因此需要高权限模式": "file → store: only files that changed are written back into the store, `.disable` suffixed ones are retired; those changed on both sides are left alone on both sides and only noted. Writes to the store, so high-permission mode is required",
 		  "文件缺失 {p1}": "file missing {p1}",
 		  "文字": "text",
@@ -37058,6 +37083,7 @@ var __create = Object.create;
 		  "悬停星点 = 在浮层里看完整名称与类型 · 单击星点 = 改起点继续展开 · 拖拽钉位与全图一致": "hover a star = see the full name and type in a popover · click a star = change the origin and keep expanding · drag to pin, consistent with the full graph",
 		  "选 hall…": "select hall…",
 		  "选定某个角（单 Wing）后，这两项才生效": "these two only take effect after a corner (single Wing) is selected",
+		  "选择": "Select",
 		  "学习": "learning",
 		  "沿用上一次运行结束时的开关状态": "Reuse the switch state from the end of the last run",
 		  "一次点击最多更新多少个投射文件（导出写入 + 后缀改名都占额度）。“没变过”的不占额度。0 = 跟随部署默认（2000）；上限 10000。": 'how many projection files are updated per click at most (export writes + suffix renames both use quota). Ones that "never changed" do not use quota. 0 = follow the deployment default (2000); the cap is 10000.',
@@ -37087,6 +37113,7 @@ var __create = Object.create;
 		  "已关闭：不向上下文注入记忆（数据保留）": "Off: does not inject memory into context (data retained)",
 		  "已关闭：侧栏「记忆库」已移除；开启即时恢复，无需重启": 'off: the "memory store" sidebar entry is removed; turning it on restores it instantly, no restart needed',
 		  "已归档": "archived",
+		  "已恢复 {p1} 条": "Restored {p1}",
 		  "已就绪": "ready",
 		  "已开启：捕获对话并蒸馏为记忆": "On: captures the conversation and distills it into memory",
 		  "已开启：对话时注入相关记忆与画像": "On: injects relevant memories and profile into the conversation",
@@ -37111,6 +37138,7 @@ var __create = Object.create;
 		  "已停用 · 显示现存残留": "Disabled · showing existing leftovers",
 		  "已同步": "synced",
 		  "已退场": "Retired",
+		  "已退场 {p1} 条": "Retired {p1}",
 		  "已退场（软删，可恢复）": "Retired (soft delete, recoverable)",
 		  "已退场列表加载失败": "Failed to load retired list",
 		  "已退役": "Retired",
@@ -37234,12 +37262,16 @@ var __create = Object.create;
 		  "这条记忆还没有被投影进图（图谱未开启，或投影尚未跑到）——所以暂时查不到它的关联。": "This memory has not been projected into the graph yet (graph off, or projection has not run yet) — so its relations cannot be looked up for now.",
 		  "蒸馏": "Distillation",
 		  "蒸馏（L1 抽取 / 场景摘要 / 画像）与全记忆重建全部异步执行，不阻塞对话；关闭「蒸馏」开关时不会调用任何 LLM。已指定本地/局域网 OpenAI 兼容端点（Ollama、LM Studio、自建 llama.cpp、vLLM、SGLang、Strata、Ninfer 等）后绝不跟随宿主；只有「跟随部署配置 / 复用宿主」才与对话共用 provider/model——宿主若是高价 API，蒸馏费用会随之上升，请谨慎。默认不建议跟随：请显式指定本地蒸馏端点。": "Distillation (L1 extraction / scene summaries / persona) and full-memory rebuild run fully asynchronously and never block the conversation; with the Distillation switch off, no LLM is called at all. Once a local/LAN OpenAI-compatible endpoint is set explicitly (Ollama, LM Studio, self-hosted llama.cpp, vLLM, SGLang, Strata, Ninfer, …) the host is never followed; only Follow deployment / Reuse host shares provider/model with the conversation — on a premium API that raises distillation cost. Following the host is not recommended as a default: specify a local distillation endpoint explicitly.",
+		  "蒸馏采样温度：留空 = 跟随配置（当前生效": "Distillation sampling temperature: empty = follow config (currently effective",
+		  "蒸馏采样温度（留空 = 跟随配置": "Distillation sampling temperature (empty = follow config",
 		  "蒸馏参数": "Distillation parameters",
 		  "蒸馏超时": "Distillation timeout",
 		  "蒸馏超时须为 0 或 1000~600000 的整数（留空或 0 = 跟随配置）": "Distillation timeout must be 0 or an integer between 1000 and 600000 (empty or 0 = follow config)",
 		  "蒸馏跟随默认模型，未配置回退链。": "Distillation follows the default model; no fallback chain configured.",
 		  "蒸馏通道": "Distillation channel",
 		  "蒸馏通道：{p1}": "Distillation channel: {p1}",
+		  "蒸馏温度": "Distillation temperature",
+		  "蒸馏温度须为 0~2 的数值（留空 = 跟随配置；0 = 贪心解码）": "Distillation temperature must be a number between 0 and 2 (empty = follow config; 0 = greedy decoding)",
 		  "蒸馏追踪": "Distillation tracing",
 		  "整形": "Reshape",
 		  "整形完成": "Reshape complete",
@@ -37298,6 +37330,7 @@ var __create = Object.create;
 		  "重蒸馏整形失败": "Re-distill reshape failed",
 		  "重蒸馏整形失败：": "Re-distill reshape failed:",
 		  "重蒸馏整形未开启：请先在概览开关组打开重蒸馏整形": "Re-distill reshape is off: enable re-distill reshape in the overview switch group first",
+		  "重置": "Reset",
 		  "重置为跟随默认": "Reset to follow default",
 		  "周": "Week",
 		  "主": "Main",
@@ -37344,10 +37377,13 @@ var __create = Object.create;
 		  "最后同步：": "Last synced:",
 		  "最近 {p1} 条（{p2}）": "Latest {p1} entries ({p2})",
 		  "最近差异样本：": "Recent diff samples:",
+		  "最近尝试": "Last attempt",
 		  "最近错误:": "last error: ",
+		  "最近使用": "Last used",
 		  "最近一轮命中": "Latest round hits",
 		  "最近蒸馏": "Latest distillation",
 		  "左拖旋转 · shift 拖平移 · 滚轮缩放 · 单击聚焦成 ego · 双击开记录": "Left-drag to rotate · shift-drag to pan · scroll to zoom · click to focus as ego · double-click to open the record",
+		  "作用范围": "Scope",
 		  "作用范围:": "Scope:",
 		  "作用范围：用户默认（global，任何工作区可见）": "Scope: user default (global, visible in any workspace)",
 		  "作用范围：指定工作区（仅归属工作区可见）": "Scope: specific workspace (visible only in its own workspace)",
@@ -37406,14 +37442,7 @@ var __create = Object.create;
 		  "type（9 家之一）": "type (one of the 9 services)",
 		  "wing 回填": "wing backfill",
 		  "お役に立っていますか？": "Is it being useful to you?",
-		  "ご意見・不具合報告": "Feedback / bug reports",
-		  "温度": "Temperature",
-		  "蒸馏温度": "Distillation temperature",
-		  "蒸馏采样温度（留空 = 跟随配置": "Distillation sampling temperature (empty = follow config",
-		  "；0 = 贪心）": "; 0 = greedy)",
-		  "蒸馏温度须为 0~2 的数值（留空 = 跟随配置；0 = 贪心解码）": "Distillation temperature must be a number between 0 and 2 (empty = follow config; 0 = greedy decoding)",
-		  "蒸馏采样温度：留空 = 跟随配置（当前生效": "Distillation sampling temperature: empty = follow config (currently effective",
-		  "）；0 = 贪心解码（同输入必同输出，结构化抽取推荐）；0.1~2 = 随机采样。退化端点上温度高了会输出重复坍缩文本，JSON 必解析失败——遇到蒸馏失败先把它设成 0 或留空": "); 0 = greedy decoding (same input always yields the same output; recommended for structured extraction); 0.1~2 = random sampling. On a degraded endpoint a high temperature emits repetitive collapsed text and JSON parsing always fails — if distillation keeps failing, set this to 0 or leave it empty"
+		  "ご意見・不具合報告": "Feedback / bug reports"
 		};
 		
 		// client/src/locales/pt.ts
@@ -37438,6 +37467,7 @@ var __create = Object.create;
 		  "，重载后不再装配": ", não será mais montado após recarregar",
 		  "、失败": ", falhou",
 		  "； 总闸开着时，同步档位与推/拉热闸不需重载即生效。 与「来源」页的外部记忆文件导入（Connect / memport）是两个子系统，互不相干。": '; com o interruptor mestre ligado, os modos de sincronização e os portões quentes de push/pull entram em vigor sem recarregar. É um subsistema separado da importação de arquivos de memória externa na página "Fontes" (Connect / memport); não têm relação entre si.',
+		  "；0 = 贪心）": "; 0 = ganancioso)",
 		  "；晚于此时刻的记忆会被原样保留、不重新蒸馏（不会丢）。": "; memórias posteriores a este momento são mantidas como estão e não redestiladas (nada se perde).",
 		  ";最近尝试": ";última tentativa",
 		  ";最近使用": ";último uso",
@@ -37479,6 +37509,7 @@ var __create = Object.create;
 		  "· 上次重建：处理": "· última reconstrução: processadas",
 		  "· 剩余 {p1} 个文件，再点一次继续": "· faltam {p1} arquivos; clique novamente para continuar",
 		  "· 剩余 {p1} 条，再点一次继续": "· faltam {p1}; clique novamente para continuar",
+		  "· 首屏聚焦核心枢纽,其余星点陆续补上(拉近收拢到骨架、拉远扩大范围)": "· o primeiro traço foca os hubs centrais, o resto aparece em lotes (aproximar mantém o esqueleto, afastar amplia a visão)",
 		  "· 思考": "· raciocínio",
 		  "· 死信": " · mensagens mortas",
 		  "· 同记录多路径 {p1} 份未动（先跑孤儿归档再同步）": "· {p1} cópias do mesmo registro em múltiplos caminhos intocadas (execute o arquivamento de órfãos antes de sincronizar)",
@@ -37492,7 +37523,6 @@ var __create = Object.create;
 		  "· 悬停点亮邻域并在浮层里看全名 · 单击星点即以它为中心展开邻域": "· passe o mouse para iluminar a vizinhança e ver nomes completos no popover · clique numa estrela para expandir a vizinhança ao redor dela",
 		  "· 疑似冲突": "· possível conflito ",
 		  "· 已达绘制上限,核心实体打样仅画 {p1} 个(点搜索或单击星点看邻域细节)": "· limite de desenho atingido; amostra das {p1} entidades centrais mais relevantes (busque ou clique numa estrela para ver a vizinhança)",
-		  "· 首屏聚焦核心枢纽,其余星点陆续补上(拉近收拢到骨架、拉远扩大范围)": "· o primeiro traço foca os hubs centrais, o resto aparece em lotes (aproximar mantém o esqueleto, afastar amplia a visão)",
 		  "· 已达子图上限,另有 {p1} 个连通节点未画": "· limite de subgrafo atingido; {p1} nós conectados não desenhados",
 		  "· 已固定": "· fixado",
 		  "· 已停用": "· desativado",
@@ -37550,6 +37580,7 @@ var __create = Object.create;
 		  "（重新切换嵌入源可重试）": "(troque novamente a fonte de embedding para tentar de novo)",
 		  "（注意：这里指的是「{p1}」开关，不是「{p2}」——后者只管模型能不能读图）": '(atenção: refere-se ao interruptor "{p1}", não ao "{p2}" — este último só controla se o modelo pode ler o grafo)',
 		  "(自生长未注册)": "(autogerado, não registrado)",
+		  "）；0 = 贪心解码（同输入必同输出，结构化抽取推荐）；0.1~2 = 随机采样。退化端点上温度高了会输出重复坍缩文本，JSON 必解析失败——遇到蒸馏失败先把它设成 0 或留空": "); 0 = decodificação gananciosa (mesma entrada sempre gera a mesma saída; recomendado para extração estruturada); 0.1~2 = amostragem aleatória. Em um endpoint degradado uma temperatura alta emite texto repetitivo colapsado e o parse de JSON sempre falha — se a destilação falhar sempre, defina como 0 ou deixe vazio",
 		  "）；思考档 high/xhigh/max 时实际限额自动 ×4": "); no nível de raciocínio high/xhigh/max o limite real é automaticamente ×4",
 		  "[已退场]": "[retirado]",
 		  "[memory] type '{p1}' 不在词表，family 按旧前缀规则回落（请核对来源）": "[memory] type '{p1}' não está no vocabulário; family volta à regra de prefixo legada (verifique a origem)",
@@ -37651,6 +37682,7 @@ var __create = Object.create;
 		  "遍历端点": "endpoint de travessia",
 		  "标签": "Tag",
 		  "标注校验/重标定中": "Validação/recalibração de marcações em andamento",
+		  "表格": "Tabela",
 		  "别名:": "Alias:",
 		  "并行 {p1}": "Paralelo {p1}",
 		  "并行度写入失败": "Falha ao gravar paralelismo",
@@ -37679,6 +37711,7 @@ var __create = Object.create;
 		  "裁决中…": "Resolvendo…",
 		  "参考会话库暂无数据": "A loja de sessões de referência ainda não tem dados",
 		  "参与": "participa de",
+		  "操作": "Ações",
 		  "操作失败": "Falha na operação",
 		  "侧栏「记忆库」入口": 'Entrada "Biblioteca de Memória" na barra lateral',
 		  "测试": "Teste",
@@ -37710,6 +37743,7 @@ var __create = Object.create;
 		  "成熟·低": "Maduro · baixo",
 		  "成熟·高": "Maduro · alto",
 		  "成熟·中": "Maduro · médio",
+		  "成熟度": "Maturidade",
 		  "成熟度 ·": "Maturidade · ",
 		  "成熟度（优先级 + 被用次数 + 新鲜度合成）：": "Maturidade (prioridade + vezes usado + frescor combinados):",
 		  "成员": "membro",
@@ -37727,6 +37761,7 @@ var __create = Object.create;
 		  "串行": "Serial",
 		  "创建": "cria",
 		  "创建:": "Criado:",
+		  "创建时间": "Criação",
 		  "创作娱乐": "Criativo e entretenimento",
 		  "词表加载中": "Carregando vocabulário",
 		  "次": " vezes",
@@ -37891,6 +37926,7 @@ var __create = Object.create;
 		  "跟随上一次": "Seguir última execução",
 		  "更新": "Atualizar ",
 		  "更新失败": "Falha na atualização",
+		  "更新时间": "Atualização",
 		  "工程师": "Engenheiro",
 		  "工具": "Ferramentas",
 		  "工具封印": "Selamento de ferramentas",
@@ -37932,6 +37968,7 @@ var __create = Object.create;
 		  "关键词回填完成": "Retroalimentação de palavras-chave concluída",
 		  "关键词回填未开启：请先在概览开关组打开关键词回填": "Retroalimentação de palavras-chave desligada: ligue-a primeiro no grupo de interruptores da Visão geral",
 		  "关键词回填已中止": "Retroalimentação de palavras-chave abortada",
+		  "关键词仅检索活跃记忆": "A busca por palavras abrange apenas memórias ativas",
 		  "关联查询失败：": "Falha na consulta de relações: ",
 		  "关系清单（按跳数由近及远）": "Lista de relações (por saltos, do mais próximo)",
 		  "管理操作需先开启高权限模式": "Ações de gestão exigem modo de privilégio elevado antes",
@@ -37962,6 +37999,7 @@ var __create = Object.create;
 		  "恢复该 Room 到词表": "Restaurar este Room ao vocabulário",
 		  "恢复该记忆到检索面（可撤销退场）": "Restaurar esta memória para a superfície de recuperação (desfaz a retirada)",
 		  "恢复失败": "Falha na restauração",
+		  "恢复选中": "Restaurar selecionadas",
 		  "辉光": "Brilho",
 		  "回到全图": "Voltar ao grafo completo",
 		  "回灌 {p1} · 重写文件 {p2} · 退场 {p3} · 一致 {p4}": "Reingeridas {p1} · arquivos regravados {p2} · retiradas {p3} · consistentes {p4}",
@@ -37985,6 +38023,7 @@ var __create = Object.create;
 		  "会话只写": "Sessão somente escrita",
 		  "活动": "atividade",
 		  "活跃": "Ativas",
+		  "活跃时间": "Atividade",
 		  "活跃时间:": "Tempo ativo:",
 		  "活跃与已退场混排（已退场的带徽标）": "Ativas e retiradas misturadas (as retiradas com distintivo)",
 		  "获取状态失败：": "Falha ao obter estado:",
@@ -37994,9 +38033,13 @@ var __create = Object.create;
 		  "记忆 ·": "Memória · ",
 		  "记忆 (Memory)": "Memória (Memory)",
 		  "记忆概况": "Visão geral da memória",
+		  "记忆管理": "Gerenciar memórias",
 		  "记忆库": "Biblioteca de Memória",
 		  "记忆库入口": "Entrada da Biblioteca de Memória",
+		  "记忆名称": "Nome da memória",
+		  "记忆图谱": "Grafo de memórias",
 		  "记忆稳定区": "Zona de memória estável",
+		  "记忆详情": "Detalhes da memória",
 		  "记忆占用": "Uso de memória",
 		  "记忆蒸馏使用 LLM 能力": "Uso de LLM para a destilação de memória",
 		  "技能": "Habilidades",
@@ -38048,6 +38091,7 @@ var __create = Object.create;
 		  "觉得好用？": "Achou útil?",
 		  "觉得省事了？一颗 Star 让工具被更多人看见": "Economizou seu tempo? Uma estrela ajuda mais pessoas a encontrar esta ferramenta",
 		  "均衡": "equilibrado",
+		  "卡片": "Cartões",
 		  "开": "Lig.",
 		  "开发团队": "equipe de desenvolvimento",
 		  "开发者": "desenvolvedor",
@@ -38083,6 +38127,7 @@ var __create = Object.create;
 		  "来源": "Fonte",
 		  "来源 id(小写-连字符)": "id da fonte (minúsculas com hífen)",
 		  "来源记录 (": "registros de origem (",
+		  "来源锚点": "Âncoras de origem",
 		  "来源锚点:": "âncora de origem:",
 		  "来源锚点: -": "âncora de origem: -",
 		  "老化": "Envelhecimento ",
@@ -38129,6 +38174,7 @@ var __create = Object.create;
 		  "每次启动强制关闭注入（本会话仍可手动开）": "Desliga a injeção à força a cada inicialização (nesta sessão ainda pode ligar)",
 		  "每次启动强制开启提取（本会话仍可手动关）": "Liga a extração à força a cada inicialização (nesta sessão ainda pode desligar)",
 		  "每次启动强制开启注入（本会话仍可手动关）": "Liga a injeção à força a cada inicialização (nesta sessão ainda pode desligar)",
+		  "每次最多操作 200 条，请分批选择。": "Selecione até 200 memórias por vez.",
 		  "门禁未通过": "Verificação de porta falhou",
 		  "秒": " s",
 		  "名称": "Nome",
@@ -38208,6 +38254,7 @@ var __create = Object.create;
 		  "清理失败": "Falha na limpeza",
 		  "清理已中止（未删任何记录）：{p1}": "Limpeza abortada (nenhum registro excluído): {p1}",
 		  "清理预览（干跑）": "Prévia da limpeza (dry run)",
+		  "情境": "Contexto",
 		  "情境:": "Contexto:",
 		  "情境：": "Contexto:",
 		  "请先在下方下载一个本地嵌入模型，再切换到本地档。": "Baixe primeiro um modelo de embedding local abaixo, depois alterne para o modo local.",
@@ -38241,12 +38288,14 @@ var __create = Object.create;
 		  "全图": "Grafo completo",
 		  "全图星图：所有可见实体与关系一张图": "Mapa estelar completo: todas as entidades e relações visíveis num grafo",
 		  "全文档": "Documento completo",
+		  "全选已加载": "Selecionar todas as carregadas",
 		  "全栈开发者": "desenvolvedor full-stack",
 		  "确认搬走孤儿文件": "Confirmar mudança dos arquivos órfãos",
 		  "确认反刍整理？": "Confirmar ruminação?",
 		  "确认关闭隔离": "Confirmar desativação",
 		  "确认开始导入": "Confirmar início da importação",
 		  "确认删除": "Confirmar exclusão",
+		  "确认退场 {p1} 条记忆？退场后不再召回，可在「仅退场」中恢复。": "Retirar {p1} memórias? Elas deixam de ser recuperadas e podem ser restauradas no filtro de retiradas.",
 		  "确认物理删除": "Confirmar exclusão física",
 		  "确认执行": "Confirmar execução",
 		  "确认重建全部记忆？": "Confirmar reconstrução de toda a memória?",
@@ -38308,10 +38357,12 @@ var __create = Object.create;
 		  "失效条件": "quando deixa de valer",
 		  "时间": "tempo",
 		  "时间窗口总览": "Visão das janelas de tempo",
+		  "实际变更 {p1} / {p2} 条，请刷新核对。": "Alteradas {p1} de {p2}. Atualize para conferir.",
 		  "实际链": "Cadeia real",
 		  "实践规范": "Convenções de prática",
 		  "实现": "implementação",
 		  "使用": "usa",
+		  "使用场景": "Cenários de uso",
 		  "使用中": "Em uso",
 		  "事实层面直接互斥——两边不可能同时为真，必须由人给出结论。": "Mutuamente exclusivos no nível dos fatos — os dois não podem ser verdadeiros ao mesmo tempo; alguém precisa dar o veredito.",
 		  "事实源覆盖到：": "Fonte de fatos cobre até:",
@@ -38420,9 +38471,11 @@ var __create = Object.create;
 		  "退场该 Room 下全部记忆(软删,可在「已退场」区恢复)": 'Retirar todas as memórias deste Room (exclusão suave; recuperável na seção "retiradas")',
 		  "退场该条记忆？ 它会移出检索面（不再被召回），但记录仍保留 —— 可在下方「已退场」区恢复。": 'Retirar esta memória? Ela sai da superfície de recuperação (deixa de ser chamada), mas o registro permanece — restaure na seção "retiradas" abaixo.',
 		  "退场勾选的": "Retirar marcadas",
+		  "退场和恢复需要先开启高权限模式。": "Ative os privilégios elevados para retirar ou restaurar memórias.",
 		  "退场筛查": "Triagem de retiradas",
 		  "退场筛选": "Filtro de retiradas",
 		  "退场失败": "Falha na retirada",
+		  "退场选中": "Retirar selecionadas",
 		  "退出 ego 聚焦，重新渲染全图": "Sair do foco ego e renderizar o grafo completo de novo",
 		  "退役": "Descomissionar",
 		  "退役 Room:{p1} 并退场其下全部记忆?(记录为软删,可在记忆页「已退场」区逐条恢复)": 'Descomissionar Room {p1} e retirar todas as suas memórias? (exclusão suave; cada uma recuperável na seção "retiradas" da página Memória)',
@@ -38468,6 +38521,7 @@ var __create = Object.create;
 		  "未知": "desconhecido",
 		  "未知错误": "erro desconhecido",
 		  "位于": "em",
+		  "温度": "Temperatura",
 		  "文件 → 库：只有文件变过的回灌入库，`.disable` 后缀的退场；两边都变的那些两侧都不动，只挂账。会写库，因此需要高权限模式": "arquivo → repositório: só o que mudou no arquivo é reingerido; os com sufixo `.disable` são retirados; os que mudaram dos dois lados ficam intactos nos dois, apenas anotados. Grava no repositório, portanto exige privilégio elevado",
 		  "文件缺失 {p1}": "arquivo faltando {p1}",
 		  "文字": "texto",
@@ -38540,6 +38594,7 @@ var __create = Object.create;
 		  "悬停星点 = 在浮层里看完整名称与类型 · 单击星点 = 改起点继续展开 · 拖拽钉位与全图一致": "pairar sobre uma estrela = nome completo e tipo no popover · clicar numa estrela = muda a origem e continua expandindo · arrastar para fixar, igual ao grafo completo",
 		  "选 hall…": "selecionar hall…",
 		  "选定某个角（单 Wing）后，这两项才生效": "estas duas opções só valem depois de escolher um canto (Wing único)",
+		  "选择": "Selecionar",
 		  "学习": "aprendizado",
 		  "沿用上一次运行结束时的开关状态": "Reutiliza o estado do interruptor ao final da última execução",
 		  "一次点击最多更新多少个投射文件（导出写入 + 后缀改名都占额度）。“没变过”的不占额度。0 = 跟随部署默认（2000）；上限 10000。": 'quantos arquivos de projeção são atualizados por clique no máximo (gravações da exportação + renomeações por sufixo consomem cota). Os "que nunca mudaram" não consomem. 0 = seguir padrão da implantação (2000); teto de 10000.',
@@ -38569,6 +38624,7 @@ var __create = Object.create;
 		  "已关闭：不向上下文注入记忆（数据保留）": "Desativado: não injeta memória no contexto (dados retidos)",
 		  "已关闭：侧栏「记忆库」已移除；开启即时恢复，无需重启": 'desligado: a entrada "Biblioteca de Memória" da barra lateral foi removida; ligar restaura na hora, sem reiniciar',
 		  "已归档": "arquivado",
+		  "已恢复 {p1} 条": "Restauradas: {p1}",
 		  "已就绪": "pronto",
 		  "已开启：捕获对话并蒸馏为记忆": "Ativado: captura a conversa e destila em memória",
 		  "已开启：对话时注入相关记忆与画像": "Ativado: injeta memórias e perfil relevantes na conversa",
@@ -38593,6 +38649,7 @@ var __create = Object.create;
 		  "已停用 · 显示现存残留": "Desativado · exibindo resíduos existentes",
 		  "已同步": "sincronizado",
 		  "已退场": "Retiradas",
+		  "已退场 {p1} 条": "Retiradas: {p1}",
 		  "已退场（软删，可恢复）": "Retiradas (exclusão suave, recuperável)",
 		  "已退场列表加载失败": "Falha ao carregar lista de retiradas",
 		  "已退役": "Descomissionado",
@@ -38716,12 +38773,16 @@ var __create = Object.create;
 		  "这条记忆还没有被投影进图（图谱未开启，或投影尚未跑到）——所以暂时查不到它的关联。": "Esta memória ainda não foi projetada no grafo (grafo desligado, ou a projeção ainda não chegou nela) — por isso suas relações não podem ser consultadas por ora.",
 		  "蒸馏": "Destilação",
 		  "蒸馏（L1 抽取 / 场景摘要 / 画像）与全记忆重建全部异步执行，不阻塞对话；关闭「蒸馏」开关时不会调用任何 LLM。已指定本地/局域网 OpenAI 兼容端点（Ollama、LM Studio、自建 llama.cpp、vLLM、SGLang、Strata、Ninfer 等）后绝不跟随宿主；只有「跟随部署配置 / 复用宿主」才与对话共用 provider/model——宿主若是高价 API，蒸馏费用会随之上升，请谨慎。默认不建议跟随：请显式指定本地蒸馏端点。": "A destilação (extração L1 / resumos de cena / persona) e a reconstrução total da memória são totalmente assíncronas e não bloqueiam a conversa; com o interruptor «Destilação» desligado, nenhum LLM é chamado. Depois de definir explicitamente um endpoint local/LAN compatível com OpenAI (Ollama, LM Studio, llama.cpp auto-hospedado, vLLM, SGLang, Strata, Ninfer etc.), o hospedeiro nunca é seguido; apenas «Seguir a implantação / Reutilizar o hospedeiro» compartilha provider/model com a conversa — num API caro isso aumenta o custo da destilação. Seguir o hospedeiro não é recomendado como padrão: especifique um endpoint local de destilação.",
+		  "蒸馏采样温度：留空 = 跟随配置（当前生效": "Temperatura de amostragem da destilação: vazio = seguir configuração (efetiva agora",
+		  "蒸馏采样温度（留空 = 跟随配置": "Temperatura de amostragem da destilação (vazio = seguir configuração",
 		  "蒸馏参数": "Parâmetros de destilação",
 		  "蒸馏超时": "Tempo limite da destilação",
 		  "蒸馏超时须为 0 或 1000~600000 的整数（留空或 0 = 跟随配置）": "O tempo limite da destilação deve ser 0 ou inteiro entre 1000 e 600000 (vazio ou 0 = seguir configuração)",
 		  "蒸馏跟随默认模型，未配置回退链。": "A destilação segue o modelo padrão; sem cadeia de fallback configurada.",
 		  "蒸馏通道": "Canal de destilação",
 		  "蒸馏通道：{p1}": "Canal de destilação: {p1}",
+		  "蒸馏温度": "Temperatura da destilação",
+		  "蒸馏温度须为 0~2 的数值（留空 = 跟随配置；0 = 贪心解码）": "A temperatura da destilação deve ser um número entre 0 e 2 (vazio = seguir configuração; 0 = decodificação gananciosa)",
 		  "蒸馏追踪": "Rastreamento da destilação",
 		  "整形": "Modelagem",
 		  "整形完成": "Modelagem concluída",
@@ -38780,6 +38841,7 @@ var __create = Object.create;
 		  "重蒸馏整形失败": "Falha na modelagem por redestilação",
 		  "重蒸馏整形失败：": "Falha na modelagem por redestilação:",
 		  "重蒸馏整形未开启：请先在概览开关组打开重蒸馏整形": "Modelagem por redestilação desligada: ligue-a primeiro no grupo de interruptores da Visão geral",
+		  "重置": "Redefinir",
 		  "重置为跟随默认": "Redefinir para seguir o padrão",
 		  "周": "Semana",
 		  "主": "Principal",
@@ -38826,10 +38888,13 @@ var __create = Object.create;
 		  "最后同步：": "Última sincronização:",
 		  "最近 {p1} 条（{p2}）": "Últimas {p1} entradas ({p2})",
 		  "最近差异样本：": "Amostras recentes de diferenças:",
+		  "最近尝试": "Última tentativa",
 		  "最近错误:": "último erro: ",
+		  "最近使用": "Último uso",
 		  "最近一轮命中": "Acertos da última rodada",
 		  "最近蒸馏": "Última destilação",
 		  "左拖旋转 · shift 拖平移 · 滚轮缩放 · 单击聚焦成 ego · 双击开记录": "Arraste à esquerda para girar · shift+arrastar para mover · roda para zoom · clique para focar como ego · duplo clique abre o registro",
+		  "作用范围": "Escopo",
 		  "作用范围:": "Escopo:",
 		  "作用范围：用户默认（global，任何工作区可见）": "Escopo: padrão do usuário (global, visível em qualquer espaço de trabalho)",
 		  "作用范围：指定工作区（仅归属工作区可见）": "Escopo: espaço de trabalho específico (visível só no próprio)",
@@ -38888,14 +38953,7 @@ var __create = Object.create;
 		  "type（9 家之一）": "type (um dos 9 serviços)",
 		  "wing 回填": "retroalimentação de wing",
 		  "お役に立っていますか？": "Está sendo útil para você?",
-		  "ご意見・不具合報告": "Feedback e relatórios de bugs",
-		  "温度": "Temperatura",
-		  "蒸馏温度": "Temperatura da destilação",
-		  "蒸馏采样温度（留空 = 跟随配置": "Temperatura de amostragem da destilação (vazio = seguir configuração",
-		  "；0 = 贪心）": "; 0 = ganancioso)",
-		  "蒸馏温度须为 0~2 的数值（留空 = 跟随配置；0 = 贪心解码）": "A temperatura da destilação deve ser um número entre 0 e 2 (vazio = seguir configuração; 0 = decodificação gananciosa)",
-		  "蒸馏采样温度：留空 = 跟随配置（当前生效": "Temperatura de amostragem da destilação: vazio = seguir configuração (efetiva agora",
-		  "）；0 = 贪心解码（同输入必同输出，结构化抽取推荐）；0.1~2 = 随机采样。退化端点上温度高了会输出重复坍缩文本，JSON 必解析失败——遇到蒸馏失败先把它设成 0 或留空": "); 0 = decodificação gananciosa (mesma entrada sempre gera a mesma saída; recomendado para extração estruturada); 0.1~2 = amostragem aleatória. Em um endpoint degradado uma temperatura alta emite texto repetitivo colapsado e o parse de JSON sempre falha — se a destilação falhar sempre, defina como 0 ou deixe vazio"
+		  "ご意見・不具合報告": "Feedback e relatórios de bugs"
 		};
 		
 		// client/src/locales/ru.ts
@@ -38920,6 +38978,7 @@ var __create = Object.create;
 		  "，重载后不再装配": ", после перезагрузки она больше не будет смонтирована",
 		  "、失败": ", сбой",
 		  "； 总闸开着时，同步档位与推/拉热闸不需重载即生效。 与「来源」页的外部记忆文件导入（Connect / memport）是两个子系统，互不相干。": "; когда главный выключатель включён, режимы синхронизации и горячие шлюзы push/pull действуют без перезагрузки. Это отдельная подсистема, не связанная с импортом внешних файлов памяти на странице «Источники» (Connect / memport).",
+		  "；0 = 贪心）": "; 0 = жадный выбор)",
 		  "；晚于此时刻的记忆会被原样保留、不重新蒸馏（不会丢）。": "; воспоминания позже этого момента сохраняются как есть, без повторной дистилляции (ничего не теряется).",
 		  ";最近尝试": ";последняя попытка",
 		  ";最近使用": ";последнее использование",
@@ -38961,6 +39020,7 @@ var __create = Object.create;
 		  "· 上次重建：处理": "· последняя перестройка: обработано",
 		  "· 剩余 {p1} 个文件，再点一次继续": "· осталось {p1} файлов, нажмите ещё раз, чтобы продолжить",
 		  "· 剩余 {p1} 条，再点一次继续": "· осталось {p1}, нажмите ещё раз, чтобы продолжить",
+		  "· 首屏聚焦核心枢纽,其余星点陆续补上(拉近收拢到骨架、拉远扩大范围)": "· первый кадр фокусируется на узлах-хабах, остальное появляется партиями (приближение оставляет каркас, отдаление расширяет вид)",
 		  "· 思考": "· размышление",
 		  "· 死信": " · мёртвые письма",
 		  "· 同记录多路径 {p1} 份未动（先跑孤儿归档再同步）": "· {p1} копий одной записи по разным путям не тронуты (сначала запустите архив сирот, потом синхронизацию)",
@@ -38974,7 +39034,6 @@ var __create = Object.create;
 		  "· 悬停点亮邻域并在浮层里看全名 · 单击星点即以它为中心展开邻域": "· наведите, чтобы подсветить окрестность и увидеть полные имена во всплывающем слое · щёлкните звёздную точку, чтобы раскрыть окрестность вокруг неё",
 		  "· 疑似冲突": "· возможный конфликт ",
 		  "· 已达绘制上限,核心实体打样仅画 {p1} 个(点搜索或单击星点看邻域细节)": "· достигнут предел отрисовки; выборка из {p1} ключевых сущностей по значимости (поиск или клик по звёздной точке покажет окрестность)",
-		  "· 首屏聚焦核心枢纽,其余星点陆续补上(拉近收拢到骨架、拉远扩大范围)": "· первый кадр фокусируется на узлах-хабах, остальное появляется партиями (приближение оставляет каркас, отдаление расширяет вид)",
 		  "· 已达子图上限,另有 {p1} 个连通节点未画": "· достигнут предел подграфа, ещё {p1} связных узлов не нарисовано",
 		  "· 已固定": "· закреплено",
 		  "· 已停用": "· отключено",
@@ -39032,6 +39091,7 @@ var __create = Object.create;
 		  "（重新切换嵌入源可重试）": "(переключите источник эмбеддингов заново, чтобы повторить)",
 		  "（注意：这里指的是「{p1}」开关，不是「{p2}」——后者只管模型能不能读图）": "(внимание: речь о переключателе «{p1}», а не «{p2}» — второй отвечает лишь за то, может ли модель читать изображения)",
 		  "(自生长未注册)": "(саморастущий, не зарегистрирован)",
+		  "）；0 = 贪心解码（同输入必同输出，结构化抽取推荐）；0.1~2 = 随机采样。退化端点上温度高了会输出重复坍缩文本，JSON 必解析失败——遇到蒸馏失败先把它设成 0 或留空": "); 0 = жадное декодирование (одинаковый вход всегда даёт одинаковый выход; рекомендуется для структурного извлечения); 0.1~2 = случайная выборка. На деградировавшей конечной точке высокая температура выдаёт повторяющийся «схлопнутый» текст, и разбор JSON всегда падает — если дистилляция постоянно падает, поставьте 0 или оставьте пустым",
 		  "）；思考档 high/xhigh/max 时实际限额自动 ×4": "); при уровне мышления high/xhigh/max фактический лимит автоматически ×4",
 		  "[已退场]": "[отозвано]",
 		  "[memory] type '{p1}' 不在词表，family 按旧前缀规则回落（请核对来源）": "[memory] тип '{p1}' отсутствует в словаре; семейство определяется по старому правилу префикса (проверьте источник)",
@@ -39133,6 +39193,7 @@ var __create = Object.create;
 		  "遍历端点": "endpoint обхода",
 		  "标签": "Тег",
 		  "标注校验/重标定中": "Идёт проверка меток/перекалибровка",
+		  "表格": "Таблица",
 		  "别名:": "Псевдоним:",
 		  "并行 {p1}": "Параллельно {p1}",
 		  "并行度写入失败": "Не удалось записать параллелизм",
@@ -39161,6 +39222,7 @@ var __create = Object.create;
 		  "裁决中…": "Вынесение решения…",
 		  "参考会话库暂无数据": "В хранилище референсных сессий пока нет данных",
 		  "参与": "участвует в",
+		  "操作": "Действия",
 		  "操作失败": "Операция не удалась",
 		  "侧栏「记忆库」入口": "Вход в «Хранилище памяти» на боковой панели",
 		  "测试": "Тест",
@@ -39192,6 +39254,7 @@ var __create = Object.create;
 		  "成熟·低": "Зрелость · низкая",
 		  "成熟·高": "Зрелость · высокая",
 		  "成熟·中": "Зрелость · средняя",
+		  "成熟度": "Зрелость",
 		  "成熟度 ·": "Зрелость ·",
 		  "成熟度（优先级 + 被用次数 + 新鲜度合成）：": "Зрелость (приоритет + число использований + свежесть):",
 		  "成员": "участник",
@@ -39209,6 +39272,7 @@ var __create = Object.create;
 		  "串行": "Последовательно",
 		  "创建": "создаёт",
 		  "创建:": "Создано:",
+		  "创建时间": "Создано",
 		  "创作娱乐": "Творчество и развлечения",
 		  "词表加载中": "Загрузка словаря",
 		  "次": " раз",
@@ -39373,6 +39437,7 @@ var __create = Object.create;
 		  "跟随上一次": "Как в прошлый раз",
 		  "更新": "Обновить ",
 		  "更新失败": "Не удалось обновить",
+		  "更新时间": "Обновлено",
 		  "工程师": "Инженер",
 		  "工具": "Инструменты",
 		  "工具封印": "Блокировка инструментов",
@@ -39414,6 +39479,7 @@ var __create = Object.create;
 		  "关键词回填完成": "Заполнение ключевых слов завершено",
 		  "关键词回填未开启：请先在概览开关组打开关键词回填": "Заполнение ключевых слов выключено: сначала включите его в группе переключателей обзора",
 		  "关键词回填已中止": "Заполнение ключевых слов прервано",
+		  "关键词仅检索活跃记忆": "Поиск по словам доступен только для активных записей",
 		  "关联查询失败：": "Не удалось выполнить запрос связей:",
 		  "关系清单（按跳数由近及远）": "Список связей (по числу переходов, от близких к дальним)",
 		  "管理操作需先开启高权限模式": "Для управляющих действий нужен режим высоких прав",
@@ -39444,6 +39510,7 @@ var __create = Object.create;
 		  "恢复该 Room 到词表": "Восстановить этот Room в словаре",
 		  "恢复该记忆到检索面（可撤销退场）": "Восстановить эту память в области поиска (отменяет отзыв)",
 		  "恢复失败": "Не удалось восстановить",
+		  "恢复选中": "Восстановить выбранные",
 		  "辉光": "Свечение",
 		  "回到全图": "Вернуться к полному графу",
 		  "回灌 {p1} · 重写文件 {p2} · 退场 {p3} · 一致 {p4}": "Повторно загружено {p1} · файлов перезаписано {p2} · отозвано {p3} · совпало {p4}",
@@ -39467,6 +39534,7 @@ var __create = Object.create;
 		  "会话只写": "Только запись сессии",
 		  "活动": "активность",
 		  "活跃": "Активные",
+		  "活跃时间": "Активность",
 		  "活跃时间:": "Время активности:",
 		  "活跃与已退场混排（已退场的带徽标）": "Активные и отозванные вперемешку (у отозванных есть метка)",
 		  "获取状态失败：": "Не удалось получить статус:",
@@ -39476,9 +39544,13 @@ var __create = Object.create;
 		  "记忆 ·": "Память ·",
 		  "记忆 (Memory)": "Память (Memory)",
 		  "记忆概况": "Обзор памяти",
+		  "记忆管理": "Управление памятью",
 		  "记忆库": "Хранилище памяти",
 		  "记忆库入口": "Вход в хранилище памяти",
+		  "记忆名称": "Название записи",
+		  "记忆图谱": "Граф памяти",
 		  "记忆稳定区": "Стабильная зона памяти",
+		  "记忆详情": "Детали записи",
 		  "记忆占用": "Занято памятью",
 		  "记忆蒸馏使用 LLM 能力": "Использование LLM для дистилляции памяти",
 		  "技能": "Навыки",
@@ -39530,6 +39602,7 @@ var __create = Object.create;
 		  "觉得好用？": "Полезно?",
 		  "觉得省事了？一颗 Star 让工具被更多人看见": "Сэкономило вам время? Звезда поможет большему числу людей узнать об этом инструменте",
 		  "均衡": "сбалансированная",
+		  "卡片": "Карточки",
 		  "开": "Вкл.",
 		  "开发团队": "команда разработки",
 		  "开发者": "разработчик",
@@ -39565,6 +39638,7 @@ var __create = Object.create;
 		  "来源": "Источник",
 		  "来源 id(小写-连字符)": "id источника (строчные через дефис)",
 		  "来源记录 (": "Исходные записи (",
+		  "来源锚点": "Ссылки на источник",
 		  "来源锚点:": "якорь источника:",
 		  "来源锚点: -": "якорь источника: -",
 		  "老化": "Старение ",
@@ -39611,6 +39685,7 @@ var __create = Object.create;
 		  "每次启动强制关闭注入（本会话仍可手动开）": "Принудительно выключать внедрение при каждом запуске (в текущей сессии можно включить)",
 		  "每次启动强制开启提取（本会话仍可手动关）": "Принудительно включать извлечение при каждом запуске (в текущей сессии можно выключить)",
 		  "每次启动强制开启注入（本会话仍可手动关）": "Принудительно включать внедрение при каждом запуске (в текущей сессии можно выключить)",
+		  "每次最多操作 200 条，请分批选择。": "Выбирайте не более 200 записей за раз.",
 		  "门禁未通过": "Проверка шлюза не пройдена",
 		  "秒": " с",
 		  "名称": "Название",
@@ -39690,6 +39765,7 @@ var __create = Object.create;
 		  "清理失败": "Ошибка очистки",
 		  "清理已中止（未删任何记录）：{p1}": "Очистка прервана (ни одна запись не удалена): {p1}",
 		  "清理预览（干跑）": "Предпросмотр очистки (пробный прогон)",
+		  "情境": "Контекст",
 		  "情境:": "Контекст:",
 		  "情境：": "Контекст:",
 		  "请先在下方下载一个本地嵌入模型，再切换到本地档。": "Сначала скачайте локальную модель эмбеддингов ниже, затем переключитесь на локальный режим.",
@@ -39723,12 +39799,14 @@ var __create = Object.create;
 		  "全图": "Весь граф",
 		  "全图星图：所有可见实体与关系一张图": "Полная карта: все видимые сущности и связи на одном графе",
 		  "全文档": "Весь документ",
+		  "全选已加载": "Выбрать все загруженные",
 		  "全栈开发者": "фулстек-разработчик",
 		  "确认搬走孤儿文件": "Подтвердить перенос файлов-сирот",
 		  "确认反刍整理？": "Подтвердить руминацию?",
 		  "确认关闭隔离": "Подтвердить отключение",
 		  "确认开始导入": "Подтвердить запуск импорта",
 		  "确认删除": "Подтвердить удаление",
+		  "确认退场 {p1} 条记忆？退场后不再召回，可在「仅退场」中恢复。": "Вывести из поиска записи ({p1})? Их можно восстановить с помощью фильтра выведенных записей.",
 		  "确认物理删除": "Подтвердить физическое удаление",
 		  "确认执行": "Подтвердить выполнение",
 		  "确认重建全部记忆？": "Подтвердить перестроение всей памяти?",
@@ -39790,10 +39868,12 @@ var __create = Object.create;
 		  "失效条件": "когда не действует",
 		  "时间": "время",
 		  "时间窗口总览": "Обзор временного окна",
+		  "实际变更 {p1} / {p2} 条，请刷新核对。": "Изменено {p1} из {p2}. Обновите для проверки.",
 		  "实际链": "Фактическая цепочка",
 		  "实践规范": "Соглашения по практике",
 		  "实现": "реализация",
 		  "使用": "использует",
+		  "使用场景": "Сценарии использования",
 		  "使用中": "Используется",
 		  "事实层面直接互斥——两边不可能同时为真，必须由人给出结论。": "Прямо взаимоисключающие на уровне фактов — оба не могут быть истинны одновременно, решение должен принять человек.",
 		  "事实源覆盖到：": "Источник фактов охватывает до:",
@@ -39902,9 +39982,11 @@ var __create = Object.create;
 		  "退场该 Room 下全部记忆(软删,可在「已退场」区恢复)": "Отозвать все записи этого Room (мягкое удаление; восстановимы в разделе «отозвано»)",
 		  "退场该条记忆？ 它会移出检索面（不再被召回），但记录仍保留 —— 可在下方「已退场」区恢复。": "Отозвать эту запись? Она убирается из области поиска (больше не извлекается), но запись сохраняется — её можно восстановить в разделе «отозвано» ниже.",
 		  "退场勾选的": "Отозвать выбранные",
+		  "退场和恢复需要先开启高权限模式。": "Для вывода из поиска и восстановления нужны повышенные права.",
 		  "退场筛查": "Отбор для отзыва",
 		  "退场筛选": "Фильтр отзыва",
 		  "退场失败": "Не удалось отозвать",
+		  "退场选中": "Вывести выбранные",
 		  "退出 ego 聚焦，重新渲染全图": "Выйти из фокуса ego и перерисовать весь граф",
 		  "退役": "Вывести из эксплуатации",
 		  "退役 Room:{p1} 并退场其下全部记忆?(记录为软删,可在记忆页「已退场」区逐条恢复)": "Вывести из эксплуатации Room {p1} и отозвать все его записи? (записи удаляются мягко; каждую можно восстановить в разделе «отозвано» на странице «Память»)",
@@ -39950,6 +40032,7 @@ var __create = Object.create;
 		  "未知": "неизвестно",
 		  "未知错误": "неизвестная ошибка",
 		  "位于": "находится в",
+		  "温度": "Температура",
 		  "文件 → 库：只有文件变过的回灌入库，`.disable` 后缀的退场；两边都变的那些两侧都不动，只挂账。会写库，因此需要高权限模式": "файл → хранилище: в хранилище попадают только изменённые файлы, с суффиксом `.disable` отзываются; изменённые с обеих сторон не трогаются ни с одной стороны, только фиксируются. Пишет в хранилище, поэтому нужен режим с высокими правами",
 		  "文件缺失 {p1}": "файл отсутствует {p1}",
 		  "文字": "текст",
@@ -40022,6 +40105,7 @@ var __create = Object.create;
 		  "悬停星点 = 在浮层里看完整名称与类型 · 单击星点 = 改起点继续展开 · 拖拽钉位与全图一致": "наведение на звезду = полное имя и тип во всплывающем окне · клик по звезде = сменить точку отсчёта и продолжить раскрытие · перетаскивание закрепляет, как и на всём графе",
 		  "选 hall…": "выбрать hall…",
 		  "选定某个角（单 Wing）后，这两项才生效": "эти два параметра действуют только после выбора угла (одного Wing)",
+		  "选择": "Выбрать",
 		  "学习": "обучение",
 		  "沿用上一次运行结束时的开关状态": "Использовать состояние переключателя на момент завершения прошлого запуска",
 		  "一次点击最多更新多少个投射文件（导出写入 + 后缀改名都占额度）。“没变过”的不占额度。0 = 跟随部署默认（2000）；上限 10000。": "сколько файлов проекций обновляется за один клик максимум (запись при экспорте и переименование по суффиксу расходуют квоту). «Не менявшиеся» квоту не расходуют. 0 = как в конфигурации развёртывания (2000); предел 10000.",
@@ -40051,6 +40135,7 @@ var __create = Object.create;
 		  "已关闭：不向上下文注入记忆（数据保留）": "Выключено: не внедряет память в контекст (данные сохранены)",
 		  "已关闭：侧栏「记忆库」已移除；开启即时恢复，无需重启": "выкл.: пункт «хранилище памяти» в боковой панели убран; включение возвращает его сразу, перезапуск не нужен",
 		  "已归档": "в архиве",
+		  "已恢复 {p1} 条": "Восстановлено: {p1}",
 		  "已就绪": "готово",
 		  "已开启：捕获对话并蒸馏为记忆": "Включено: захватывает диалог и дистиллирует в память",
 		  "已开启：对话时注入相关记忆与画像": "Включено: внедряет релевантные воспоминания и профиль в диалог",
@@ -40075,6 +40160,7 @@ var __create = Object.create;
 		  "已停用 · 显示现存残留": "Отключено · показаны оставшиеся следы",
 		  "已同步": "синхронизировано",
 		  "已退场": "Отозвано",
+		  "已退场 {p1} 条": "Выведено из поиска: {p1}",
 		  "已退场（软删，可恢复）": "Отозвано (мягкое удаление, можно восстановить)",
 		  "已退场列表加载失败": "Не удалось загрузить список отозванных",
 		  "已退役": "Отозвано",
@@ -40198,12 +40284,16 @@ var __create = Object.create;
 		  "这条记忆还没有被投影进图（图谱未开启，或投影尚未跑到）——所以暂时查不到它的关联。": "Эта память ещё не спроецирована в граф (граф не включён или проекция ещё не отработала) — поэтому её связи пока не находятся.",
 		  "蒸馏": "Дистилляция",
 		  "蒸馏（L1 抽取 / 场景摘要 / 画像）与全记忆重建全部异步执行，不阻塞对话；关闭「蒸馏」开关时不会调用任何 LLM。已指定本地/局域网 OpenAI 兼容端点（Ollama、LM Studio、自建 llama.cpp、vLLM、SGLang、Strata、Ninfer 等）后绝不跟随宿主；只有「跟随部署配置 / 复用宿主」才与对话共用 provider/model——宿主若是高价 API，蒸馏费用会随之上升，请谨慎。默认不建议跟随：请显式指定本地蒸馏端点。": "Дистилляция (извлечение L1 / сводки сцен / портрет) и полная пересборка памяти выполняются полностью асинхронно и не блокируют диалог; при выключенном переключателе «Дистилляция» LLM не вызывается вовсе. После явного указания локальной/LAN-точки OpenAI-совместимого эндпоинта (Ollama, LM Studio, собственный llama.cpp, vLLM, SGLang, Strata, Ninfer и т. п.) хост-модель не используется; только «Следовать конфигурации развёртывания / Использовать хост» делит provider/model с диалогом — на дорогом API это увеличивает стоимость дистилляции. Следование хосту не рекомендуется как значение по умолчанию: укажите локальный эндпоинт дистилляции явно.",
+		  "蒸馏采样温度：留空 = 跟随配置（当前生效": "Температура сэмплинга дистилляции: пусто = следовать конфигурации (сейчас действует",
+		  "蒸馏采样温度（留空 = 跟随配置": "Температура сэмплинга дистилляции (пусто = следовать конфигурации",
 		  "蒸馏参数": "Параметры дистилляции",
 		  "蒸馏超时": "Таймаут дистилляции",
 		  "蒸馏超时须为 0 或 1000~600000 的整数（留空或 0 = 跟随配置）": "Таймаут дистилляции должен быть 0 или целым от 1000 до 600000 (пусто или 0 = следовать конфигурации)",
 		  "蒸馏跟随默认模型，未配置回退链。": "Дистилляция следует модели по умолчанию, цепочка деградации не настроена.",
 		  "蒸馏通道": "Канал дистилляции",
 		  "蒸馏通道：{p1}": "Канал дистилляции: {p1}",
+		  "蒸馏温度": "Температура дистилляции",
+		  "蒸馏温度须为 0~2 的数值（留空 = 跟随配置；0 = 贪心解码）": "Температура дистилляции должна быть числом от 0 до 2 (пусто = следовать конфигурации; 0 = жадное декодирование)",
 		  "蒸馏追踪": "Трассировка дистилляции",
 		  "整形": "Переформирование",
 		  "整形完成": "Переформирование завершено",
@@ -40262,6 +40352,7 @@ var __create = Object.create;
 		  "重蒸馏整形失败": "Ошибка переформирования при передистилляции",
 		  "重蒸馏整形失败：": "Ошибка переформирования при передистилляции:",
 		  "重蒸馏整形未开启：请先在概览开关组打开重蒸馏整形": "Переформирование при передистилляции отключено: сначала включите его в группе переключателей обзора",
+		  "重置": "Сбросить",
 		  "重置为跟随默认": "Сбросить на следование по умолчанию",
 		  "周": "Неделя",
 		  "主": "Основной",
@@ -40308,10 +40399,13 @@ var __create = Object.create;
 		  "最后同步：": "Последняя синхронизация:",
 		  "最近 {p1} 条（{p2}）": "Последние {p1} записей ({p2})",
 		  "最近差异样本：": "Последние образцы расхождений:",
+		  "最近尝试": "Последняя попытка",
 		  "最近错误:": "последняя ошибка: ",
+		  "最近使用": "Последнее использование",
 		  "最近一轮命中": "Попадания последнего раунда",
 		  "最近蒸馏": "Последняя дистилляция",
 		  "左拖旋转 · shift 拖平移 · 滚轮缩放 · 单击聚焦成 ego · 双击开记录": "Перетаскивание мышью — вращение · shift + перетаскивание — панорама · колесо — масштаб · клик — фокус на ego · двойной клик — открыть запись",
+		  "作用范围": "Область действия",
 		  "作用范围:": "Область:",
 		  "作用范围：用户默认（global，任何工作区可见）": "Область: по умолчанию (global, видно в любой рабочей области)",
 		  "作用范围：指定工作区（仅归属工作区可见）": "Область: указанная рабочая область (видно только в ней)",
@@ -40370,14 +40464,7 @@ var __create = Object.create;
 		  "type（9 家之一）": "type (один из 9 сервисов)",
 		  "wing 回填": "Заполнение wing",
 		  "お役に立っていますか？": "Приносится пользу?",
-		  "ご意見・不具合報告": "Отзывы и сообщения об ошибках",
-		  "温度": "Температура",
-		  "蒸馏温度": "Температура дистилляции",
-		  "蒸馏采样温度（留空 = 跟随配置": "Температура сэмплинга дистилляции (пусто = следовать конфигурации",
-		  "；0 = 贪心）": "; 0 = жадный выбор)",
-		  "蒸馏温度须为 0~2 的数值（留空 = 跟随配置；0 = 贪心解码）": "Температура дистилляции должна быть числом от 0 до 2 (пусто = следовать конфигурации; 0 = жадное декодирование)",
-		  "蒸馏采样温度：留空 = 跟随配置（当前生效": "Температура сэмплинга дистилляции: пусто = следовать конфигурации (сейчас действует",
-		  "）；0 = 贪心解码（同输入必同输出，结构化抽取推荐）；0.1~2 = 随机采样。退化端点上温度高了会输出重复坍缩文本，JSON 必解析失败——遇到蒸馏失败先把它设成 0 或留空": "); 0 = жадное декодирование (одинаковый вход всегда даёт одинаковый выход; рекомендуется для структурного извлечения); 0.1~2 = случайная выборка. На деградировавшей конечной точке высокая температура выдаёт повторяющийся «схлопнутый» текст, и разбор JSON всегда падает — если дистилляция постоянно падает, поставьте 0 или оставьте пустым"
+		  "ご意見・不具合報告": "Отзывы и сообщения об ошибках"
 		};
 		
 		// client/src/i18n.ts
@@ -40460,7 +40547,7 @@ var __create = Object.create;
 		}
 		
 		// client/src/panel.tsx
-		var import_react31 = require("react");
+		var import_react32 = require("react");
 		
 		// client/src/sidebar-icon.ts
 		var BOOK_ICON_SVG = '<svg data-mem-icon="1" viewBox="0 0 16 16" width="16" height="16" fill="none" xmlns="http://www.w3.org/2000/svg" style="flex-shrink:0"><path d="M8 3.4C6.6 2.5 4.6 2.4 2.9 3.1v9.3c1.7-.7 3.7-.6 5.1.3 1.4-.9 3.4-1 5.1-.3V3.1C11.4 2.4 9.4 2.5 8 3.4Z" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round"/><path d="M8 3.4v9.3" stroke="currentColor" stroke-width="1.2"/></svg>';
@@ -41345,6 +41432,137 @@ var __create = Object.create;
 		  ] });
 		}
 		
+		// client/src/explorer/library-style.ts
+		var LIBRARY_CSS = `
+		.dsh-mem-library {
+		  container: memory / inline-size;
+		  position: relative;
+		  flex: 1;
+		  min-height: 0;
+		  color: var(--dsh-mem-text-1);
+		  font-size: 13px;
+		}
+		.dsh-mem-manager, .dsh-mem-inspector {
+		  display: flex;
+		  flex-direction: column;
+		  min-width: 0;
+		  min-height: 0;
+		  overflow: auto;
+		}
+		.dsh-mem-manager { flex: 1; padding: 4px 2px; }
+		.dsh-mem-manager > div:not(.dsh-mem-results) { flex-shrink: 0; }
+		.dsh-mem-manager .dsh-mem-pop-opt-label { white-space: normal; overflow-wrap: anywhere; }
+		.dsh-mem-manager input[readonly] { cursor: default; }
+		.dsh-mem-library input[type=checkbox] { accent-color: var(--dsh-mem-accent-fill); margin: 3px; vertical-align: middle; cursor: pointer; }
+		.dsh-mem-results { flex: 1; min-height: 140px; overflow: auto; padding: 2px; }
+		.dsh-mem-switch {
+		  display: inline-flex;
+		  border: 1px solid var(--dsh-mem-border);
+		  padding: 2px;
+		  border-radius: 8px;
+		  background: var(--dsh-mem-bg-hover);
+		}
+		.dsh-mem-switch button {
+		  font: inherit;
+		  font-size: 12px;
+		  cursor: pointer;
+		  background: transparent;
+		  border-radius: 6px;
+		  padding: 4px 12px;
+		  border: 0;
+		  color: var(--dsh-mem-text-2);
+		}
+		.dsh-mem-switch button[aria-pressed=true] {
+		  color: white;
+		  background: var(--dsh-mem-accent-fill);
+		}
+		.dsh-mem-row {
+		  display: grid;
+		  grid-template-columns: auto minmax(0,1fr) auto;
+		  align-items: start;
+		  gap: 10px;
+		  border: 1px solid var(--dsh-mem-border);
+		  border-radius: 12px;
+		  padding: 14px;
+		  margin-bottom: 10px;
+		}
+		.dsh-mem-row:hover, .dsh-mem-grid tbody tr:hover { background: var(--dsh-mem-bg-hover); }
+		.dsh-mem-row[data-current=true], .dsh-mem-grid tr[aria-selected=true] {
+		  border-color: var(--dsh-mem-accent);
+		  background: var(--dsh-mem-accent-weak);
+		}
+		.dsh-mem-read {
+		  display: block;
+		  padding: 0;
+		  width: 100%;
+		  text-align: left;
+		  cursor: pointer;
+		  font: inherit;
+		  color: inherit;
+		  background: transparent;
+		  border: 0;
+		  overflow-wrap: anywhere;
+		}
+		.dsh-mem-fields {
+		  display: flex;
+		  gap: 4px 12px;
+		  flex-wrap: wrap;
+		  align-items: center;
+		  color: var(--dsh-mem-text-2);
+		  font-size: 12px;
+		}
+		.dsh-mem-read strong, .dsh-mem-record strong { font-size: 14px; color: var(--dsh-mem-text-1); }
+		.dsh-mem-preview {
+		  display: -webkit-box;
+		  -webkit-box-orient: vertical;
+		  -webkit-line-clamp: 3;
+		  line-height: 1.65;
+		  margin: 8px 0;
+		  overflow: hidden;
+		  white-space: pre-wrap;
+		}
+		.dsh-mem-grid { width: 100%; border-spacing: 0; font-size: 12px; }
+		.dsh-mem-grid th, .dsh-mem-grid td {
+		  padding: 10px 8px;
+		  text-align: left;
+		  white-space: nowrap;
+		  border-bottom: 1px solid var(--dsh-mem-border);
+		}
+		.dsh-mem-grid th { position: sticky; top: 0; background: var(--dsh-mem-bg-pop-base); color: var(--dsh-mem-text-2); }
+		.dsh-mem-grid td:nth-child(2) { min-width: 180px; width: 100%; white-space: normal; }
+		.dsh-mem-grid .dsh-mem-preview { -webkit-line-clamp: 2; margin: 4px 0 0; color: var(--dsh-mem-text-2); }
+		.dsh-mem-split { width: 9px; margin: 0 3px; cursor: col-resize; display: grid; }
+		.dsh-mem-split::after { content: ''; margin: 0 4px; background: var(--dsh-mem-border); }
+		.dsh-mem-split:hover::after { background: var(--dsh-mem-accent); }
+		.dsh-mem-inspector { box-sizing: border-box; max-width: 55%; gap: 10px; flex-shrink: 0; padding: 4px 8px; }
+		.dsh-mem-links { flex: 1; min-height: 0; overflow: auto; overflow-wrap: anywhere; font-size: 13px; }
+		.dsh-mem-record { line-height: 1.65; user-select: text; padding: 6px; }
+		.dsh-mem-record dl {
+		  margin: 0;
+		  display: grid;
+		  grid-template-columns: minmax(68px, 26%) 1fr;
+		  gap: 6px 10px;
+		  font-size: 12px;
+		  padding: 12px 0;
+		  border-bottom: 1px solid var(--dsh-mem-border);
+		}
+		.dsh-mem-record dt { color: var(--dsh-mem-text-2); }
+		.dsh-mem-record dd { margin: 0; }
+		@container memory (max-width: 760px) {
+		  .dsh-mem-split { display: none; }
+		  .dsh-mem-inspector {
+		    position: absolute;
+		    inset: 0 0 0 auto;
+		    width: min(100%, 420px) !important;
+		    max-width: 100%;
+		    background: var(--dsh-mem-bg-pop-base);
+		    border-left: 1px solid var(--dsh-mem-border);
+		    z-index: 100;
+		    padding: 12px;
+		  }
+		}
+		`;
+
 		// src/memory-types.ts
 		var HOST_MEMORY_TYPES = [
 		  // —— 个人可见（chat 族）：用户画像的四类 ——
@@ -41536,6 +41754,7 @@ var __create = Object.create;
 		  `body[data-ds-dark-theme] .dsh-mem-tag-${UNCLASSIFIED_DIR} { --dsh-mem-tag-c: #9aa4b2; }`
 		);
 		var COMPONENT_CSS = [
+		  LIBRARY_CSS,
 		  // conic 角度要 @property 注册才能插值动画；不支持 @property 的浏览器里
 		  // var(--dsh-mem-angle) 无定义 → conic 层失效 → background 整条退化为无背景
 		  //（光带边框与内底一起消失，只剩文字色）。2026 常青浏览器均已支持，仅作记录。
@@ -43643,8 +43862,8 @@ var __create = Object.create;
 		  const data = props.data;
 		  const setData = props.setData;
 		  const onError = props.onError;
-		  const scope = props.scope ?? "all";
-		  const layers = scope === "all" || scope === "input" ? LAYERS : LAYERS.filter((l) => SCOPE_KEYS[scope].includes(l[0]));
+		  const scope2 = props.scope ?? "all";
+		  const layers = scope2 === "all" || scope2 === "input" ? LAYERS : LAYERS.filter((l) => SCOPE_KEYS[scope2].includes(l[0]));
 		  const [draft, setDraft] = (0, import_react13.useState)(null);
 		  if (!data || !data.budgets) return null;
 		  const cur = data.budgets.current || {};
@@ -43817,8 +44036,8 @@ var __create = Object.create;
 		      key
 		    );
 		  };
-		  const showOutputs = scope !== "input";
-		  const showInput = scope === "all" || scope === "input";
+		  const showOutputs = scope2 !== "input";
+		  const showInput = scope2 === "all" || scope2 === "input";
 		  const effNote = layers.map((l) => eff[l[0]] || "?").join(" / ");
 		  const rowLabel = (key) => key === "extract" ? tr("抽取输出") : key === "dedup" ? tr("去重输出") : key === "l2" ? tr("L2 输出") : tr("L3 输出");
 		  const rowStyle = { display: "flex", alignItems: "center", gap: 8 };
@@ -43828,7 +44047,7 @@ var __create = Object.create;
 		        "div",
 		        {
 		          style: S.switchLabel,
-		          title: (scope === "l1" ? tr("L1 的抽取与去重是两次独立调用，输出限额各自设置（路由共用同一条链）。") : "") + tr("留空或 0 = 跟随默认（当前生效") + effNote + tr("）；思考档 high/xhigh/max 时实际限额自动 ×4"),
+		          title: (scope2 === "l1" ? tr("L1 的抽取与去重是两次独立调用，输出限额各自设置（路由共用同一条链）。") : "") + tr("留空或 0 = 跟随默认（当前生效") + effNote + tr("）；思考档 high/xhigh/max 时实际限额自动 ×4"),
 		          children: [
 		            tr("输出预算"),
 		            " "
@@ -44249,8 +44468,8 @@ var __create = Object.create;
 		function RouteChainEditor(props) {
 		  const rpc = props.rpc;
 		  const disabled = !!props.disabled;
-		  const scope = props.scope ?? "global";
-		  const isLayer = scope !== "global";
+		  const scope2 = props.scope ?? "global";
+		  const isLayer = scope2 !== "global";
 		  const [info, setInfo] = (0, import_react16.useState)(null);
 		  const [rows, setRows] = (0, import_react16.useState)(null);
 		  const [rowErrs, setRowErrs] = (0, import_react16.useState)({});
@@ -44280,7 +44499,7 @@ var __create = Object.create;
 		      });
 		    });
 		  }, [rpc, info]);
-		  const layerView = isLayer && info && info.layerChains ? info.layerChains[scope] : null;
+		  const layerView = isLayer && info && info.layerChains ? info.layerChains[scope2] : null;
 		  const savedRows = isLayer ? layerView?.runtime ?? [] : info && info.chain ? info.chain.current : [];
 		  (0, import_react16.useEffect)(() => {
 		    if (rows === null && info && savedRows.length) {
@@ -44375,7 +44594,7 @@ var __create = Object.create;
 		        ...info,
 		        layerChains: {
 		          ...info.layerChains,
-		          [scope]: { ...info.layerChains[scope], runtime: rows.map(copyRow), source: "runtime" }
+		          [scope2]: { ...info.layerChains[scope2], runtime: rows.map(copyRow), source: "runtime" }
 		        }
 		      });
 		    } else {
@@ -44384,7 +44603,7 @@ var __create = Object.create;
 		        chain: { ...info.chain, current: rows.map(copyRow), source: "runtime" }
 		      });
 		    }
-		    const payload = isLayer ? { distillLayerChains: { [scope]: rows } } : { distillChain: rows };
+		    const payload = isLayer ? { distillLayerChains: { [scope2]: rows } } : { distillChain: rows };
 		    rpc("dsh-memory/settings-set", payload).then((r) => {
 		      pendingWrites.current -= 1;
 		      setErr(!r || r.ok ? null : tr("路由链保存失败：") + (r && r.error && r.error.message || tr("未知错误")));
@@ -44398,7 +44617,7 @@ var __create = Object.create;
 		  function clearToFollow() {
 		    pendingWrites.current += 1;
 		    if (isLayer) {
-		      rpc("dsh-memory/settings-set", { distillLayerChains: { [scope]: [] } }).then((r) => {
+		      rpc("dsh-memory/settings-set", { distillLayerChains: { [scope2]: [] } }).then((r) => {
 		        pendingWrites.current -= 1;
 		        setRows(null);
 		        setRowErrs({});
@@ -46534,11 +46753,183 @@ var __create = Object.create;
 		  ] });
 		}
 		
+		// client/src/explorer/RecordPane.tsx
+		var import_react24 = require("react");
+		var import_jsx_runtime23 = require("react/jsx-runtime");
+		function maturity(m) {
+		  if (!m.maturity) return "—";
+		  return m.maturity === "high" ? tr("高") : m.maturity === "mid" ? tr("中") : tr("低");
+		}
+		function weight(m) {
+		  return m.agingWeight == null ? "—" : Math.round(m.agingWeight * 100) + "%";
+		}
+		function scope(m) {
+		  return m.scope === "workspace" ? tr("工作区") : tr("用户默认");
+		}
+		function status(m) {
+		  if (!m.retired) return tr("活跃");
+		  const labels = {
+		    manual: tr("人工退场"),
+		    superseded: tr("被取代"),
+		    conflict: tr("裁决退场"),
+		    obsolete: tr("声明过时")
+		  };
+		  return labels[m.retiredReason || ""] || tr("已退场");
+		}
+		function RecordPane(props) {
+		  const { items, table, activeId, selected, onPick, onToggle, wing } = props;
+		  if (!items.length) return props.empty ? /* @__PURE__ */ (0, import_jsx_runtime23.jsx)("p", { children: tr("没有符合条件的记忆。") }) : null;
+		  const rows = items.map((m) => {
+		    const title = m.name || typeLabel(m.type) + " · " + m.id.slice(-8);
+		    const check = /* @__PURE__ */ (0, import_jsx_runtime23.jsx)(
+		      "input",
+		      {
+		        type: "checkbox",
+		        "aria-label": tr("选择") + " " + title,
+		        checked: selected.has(m.id),
+		        onChange: () => onToggle(m.id)
+		      }
+		    );
+		    const action = /* @__PURE__ */ (0, import_jsx_runtime23.jsx)(
+		      NButton,
+		      {
+		        disabled: props.disabled,
+		        onClick: () => props.onChange(m),
+		        title: !props.hiPriv ? tr("退场和恢复需要先开启高权限模式。") : void 0,
+		        children: m.retired ? tr("恢复") : tr("退场")
+		      }
+		    );
+		    const badge = /* @__PURE__ */ (0, import_jsx_runtime23.jsx)("span", { className: tagClass(m.type), children: typeLabel(m.type) });
+		    const state = /* @__PURE__ */ (0, import_jsx_runtime23.jsx)("span", { style: { color: m.retired ? "var(--dsh-mem-text-2)" : "var(--dsh-mem-accent-text)" }, children: status(m) });
+		    const current = activeId === m.id;
+		    if (table) return /* @__PURE__ */ (0, import_jsx_runtime23.jsxs)("tr", { "aria-selected": current, children: [
+		      /* @__PURE__ */ (0, import_jsx_runtime23.jsx)("td", { children: check }),
+		      /* @__PURE__ */ (0, import_jsx_runtime23.jsx)("td", { children: /* @__PURE__ */ (0, import_jsx_runtime23.jsxs)("button", { type: "button", className: "dsh-mem-read", onClick: () => onPick(m.id), children: [
+		        /* @__PURE__ */ (0, import_jsx_runtime23.jsx)("strong", { children: title }),
+		        /* @__PURE__ */ (0, import_jsx_runtime23.jsx)("span", { className: "dsh-mem-preview", children: m.content })
+		      ] }) }),
+		      /* @__PURE__ */ (0, import_jsx_runtime23.jsx)("td", { children: badge }),
+		      /* @__PURE__ */ (0, import_jsx_runtime23.jsx)("td", { children: wing(m) || "—" }),
+		      /* @__PURE__ */ (0, import_jsx_runtime23.jsx)("td", { children: m.priority }),
+		      /* @__PURE__ */ (0, import_jsx_runtime23.jsx)("td", { children: maturity(m) }),
+		      /* @__PURE__ */ (0, import_jsx_runtime23.jsx)("td", { children: weight(m) }),
+		      /* @__PURE__ */ (0, import_jsx_runtime23.jsx)("td", { children: state }),
+		      /* @__PURE__ */ (0, import_jsx_runtime23.jsx)("td", { children: action })
+		    ] }, m.id);
+		    return /* @__PURE__ */ (0, import_jsx_runtime23.jsxs)("article", { className: "dsh-mem-row", "data-current": current, children: [
+		      check,
+		      /* @__PURE__ */ (0, import_jsx_runtime23.jsxs)("button", { type: "button", className: "dsh-mem-read", onClick: () => onPick(m.id), "aria-expanded": current, children: [
+		        /* @__PURE__ */ (0, import_jsx_runtime23.jsxs)("span", { className: "dsh-mem-fields", children: [
+		          /* @__PURE__ */ (0, import_jsx_runtime23.jsx)("strong", { children: title }),
+		          badge,
+		          m.hall && /* @__PURE__ */ (0, import_jsx_runtime23.jsx)("span", { children: wing(m) }),
+		          /* @__PURE__ */ (0, import_jsx_runtime23.jsx)("span", { children: scope(m) }),
+		          state
+		        ] }),
+		        /* @__PURE__ */ (0, import_jsx_runtime23.jsx)("span", { className: "dsh-mem-preview", children: m.content }),
+		        /* @__PURE__ */ (0, import_jsx_runtime23.jsxs)("span", { className: "dsh-mem-fields", children: [
+		          /* @__PURE__ */ (0, import_jsx_runtime23.jsxs)("span", { children: [
+		            tr("优先级"),
+		            " ",
+		            m.priority
+		          ] }),
+		          m.maturity && /* @__PURE__ */ (0, import_jsx_runtime23.jsxs)("span", { children: [
+		            tr("成熟度"),
+		            " ",
+		            maturity(m)
+		          ] }),
+		          m.agingWeight != null && /* @__PURE__ */ (0, import_jsx_runtime23.jsxs)("span", { children: [
+		            tr("老化权重"),
+		            " ",
+		            weight(m)
+		          ] }),
+		          m.usage && /* @__PURE__ */ (0, import_jsx_runtime23.jsxs)("span", { children: [
+		            tr("召回使用"),
+		            " ",
+		            m.usage.used,
+		            "/",
+		            m.usage.attempts
+		          ] }),
+		          /* @__PURE__ */ (0, import_jsx_runtime23.jsx)("span", { children: fmtTime(m.updatedAt) })
+		        ] })
+		      ] }),
+		      action
+		    ] }, m.id);
+		  });
+		  if (!table) return /* @__PURE__ */ (0, import_jsx_runtime23.jsx)(import_jsx_runtime23.Fragment, { children: rows });
+		  return /* @__PURE__ */ (0, import_jsx_runtime23.jsxs)("table", { className: "dsh-mem-grid", children: [
+		    /* @__PURE__ */ (0, import_jsx_runtime23.jsx)("thead", { children: /* @__PURE__ */ (0, import_jsx_runtime23.jsxs)("tr", { children: [
+		      /* @__PURE__ */ (0, import_jsx_runtime23.jsx)("th", { "aria-label": tr("选择") }),
+		      /* @__PURE__ */ (0, import_jsx_runtime23.jsx)("th", { children: tr("记忆名称") }),
+		      /* @__PURE__ */ (0, import_jsx_runtime23.jsx)("th", { children: tr("类型") }),
+		      /* @__PURE__ */ (0, import_jsx_runtime23.jsx)("th", { children: "Wing" }),
+		      /* @__PURE__ */ (0, import_jsx_runtime23.jsx)("th", { children: tr("优先级") }),
+		      /* @__PURE__ */ (0, import_jsx_runtime23.jsx)("th", { children: tr("成熟度") }),
+		      /* @__PURE__ */ (0, import_jsx_runtime23.jsx)("th", { children: tr("老化权重") }),
+		      /* @__PURE__ */ (0, import_jsx_runtime23.jsx)("th", { children: tr("状态") }),
+		      /* @__PURE__ */ (0, import_jsx_runtime23.jsx)("th", { children: tr("操作") })
+		    ] }) }),
+		    /* @__PURE__ */ (0, import_jsx_runtime23.jsx)("tbody", { children: rows })
+		  ] });
+		}
+		function RecordDetail({ item: m, wing }) {
+		  const [copyStatus, setCopyStatus] = (0, import_react24.useState)("");
+		  async function copyText() {
+		    try {
+		      await navigator.clipboard.writeText(m.content);
+		      setCopyStatus(tr("已复制"));
+		    } catch {
+		      setCopyStatus(tr("操作失败"));
+		    }
+		  }
+		  const field = (label, value) => /* @__PURE__ */ (0, import_jsx_runtime23.jsxs)(import_jsx_runtime23.Fragment, { children: [
+		    /* @__PURE__ */ (0, import_jsx_runtime23.jsx)("dt", { children: label }),
+		    /* @__PURE__ */ (0, import_jsx_runtime23.jsx)("dd", { children: value === "" || value == null ? "—" : value })
+		  ] });
+		  return /* @__PURE__ */ (0, import_jsx_runtime23.jsxs)("section", { className: "dsh-mem-record", children: [
+		    /* @__PURE__ */ (0, import_jsx_runtime23.jsxs)("div", { className: "dsh-mem-fields", children: [
+		      /* @__PURE__ */ (0, import_jsx_runtime23.jsx)("strong", { style: { flex: 1 }, children: m.name || tr("未命名") }),
+		      /* @__PURE__ */ (0, import_jsx_runtime23.jsx)(NButton, { onClick: copyText, children: tr("复制") }),
+		      copyStatus && /* @__PURE__ */ (0, import_jsx_runtime23.jsx)("span", { role: "status", children: copyStatus })
+		    ] }),
+		    /* @__PURE__ */ (0, import_jsx_runtime23.jsx)("p", { style: { whiteSpace: "pre-wrap" }, children: m.content }),
+		    /* @__PURE__ */ (0, import_jsx_runtime23.jsxs)("dl", { children: [
+		      field(tr("状态"), status(m)),
+		      field(tr("类型"), typeLabel(m.type)),
+		      field("Wing", wing || m.hall),
+		      field(tr("情境"), m.scene),
+		      field(tr("关键词"), m.keywords?.join(" · ")),
+		      field(tr("作用范围"), scope(m)),
+		      m.workspaceId && field(tr("工作区"), m.workspaceId),
+		      m.usageScenario?.length ? field(tr("使用场景"), m.usageScenario.join(" · ")) : null
+		    ] }),
+		    /* @__PURE__ */ (0, import_jsx_runtime23.jsxs)("dl", { children: [
+		      field(tr("优先级"), m.priority),
+		      field(tr("成熟度"), maturity(m)),
+		      field(tr("老化权重"), weight(m)),
+		      m.score != null && field(tr("相关度"), m.score.toFixed(2)),
+		      m.usage && /* @__PURE__ */ (0, import_jsx_runtime23.jsxs)(import_jsx_runtime23.Fragment, { children: [
+		        field(tr("召回使用"), m.usage.used + " / " + m.usage.attempts),
+		        m.usage.lastUsedAt != null && field(tr("最近使用"), fmtTime(new Date(m.usage.lastUsedAt).toISOString())),
+		        m.usage.lastAttemptAt != null && field(tr("最近尝试"), fmtTime(new Date(m.usage.lastAttemptAt).toISOString()))
+		      ] })
+		    ] }),
+		    /* @__PURE__ */ (0, import_jsx_runtime23.jsxs)("dl", { children: [
+		      field("ID", m.id),
+		      field(tr("版本"), m.version),
+		      field(tr("创建时间"), fmtTime(m.createdAt)),
+		      field(tr("更新时间"), fmtTime(m.updatedAt)),
+		      field(tr("活跃时间"), m.timestamps?.map(fmtTime).join(" → ")),
+		      field(tr("来源锚点"), m.sourceAnchors?.join(", "))
+		    ] })
+		  ] });
+		}
+
 		// client/src/tabs/RecordsTab.tsx
-		var import_react25 = require("react");
+		var import_react26 = require("react");
 		
 		// client/src/ui/MarkdownBody.tsx
-		var import_react24 = require("react");
+		var import_react25 = require("react");
 		var H_STYLES = [
 		  { fontSize: 15, fontWeight: 700, margin: "8px 0 4px", color: "var(--dsh-mem-text-1)" },
 		  { fontSize: 14, fontWeight: 600, margin: "6px 0 3px", color: "var(--dsh-mem-text-1)" },
@@ -46569,9 +46960,9 @@ var __create = Object.create;
 		    }
 		    if (m.index > 0) nodes.push(rest.slice(0, m.index));
 		    if (m[1] !== void 0) {
-		      nodes.push((0, import_react24.createElement)("strong", { key: `${key}-b${i++}` }, m[1]));
+		      nodes.push((0, import_react25.createElement)("strong", { key: `${key}-b${i++}` }, m[1]));
 		    } else {
-		      nodes.push((0, import_react24.createElement)("code", { key: `${key}-c${i++}`, style: CODE }, m[2]));
+		      nodes.push((0, import_react25.createElement)("code", { key: `${key}-c${i++}`, style: CODE }, m[2]));
 		    }
 		    rest = rest.slice(m.index + m[0].length);
 		  }
@@ -46587,30 +46978,30 @@ var __create = Object.create;
 		    const h = /^(#{1,6})\s+(.+)/.exec(t);
 		    if (h) {
 		      const lv = h[1].length;
-		      out.push((0, import_react24.createElement)(`h${lv}`, { key: `h${idx}`, style: H_STYLES[lv - 1] }, ...inline(h[2], `h${idx}`)));
+		      out.push((0, import_react25.createElement)(`h${lv}`, { key: `h${idx}`, style: H_STYLES[lv - 1] }, ...inline(h[2], `h${idx}`)));
 		      idx++;
 		      continue;
 		    }
 		    const ul = /^[-*]\s+(.+)/.exec(t);
 		    if (ul) {
-		      out.push((0, import_react24.createElement)("div", { key: `li${idx}`, style: LI }, "• ", ...inline(ul[1], `li${idx}`)));
+		      out.push((0, import_react25.createElement)("div", { key: `li${idx}`, style: LI }, "• ", ...inline(ul[1], `li${idx}`)));
 		      idx++;
 		      continue;
 		    }
 		    const ol = /^\d+\.\s+(.+)/.exec(t);
 		    if (ol) {
-		      out.push((0, import_react24.createElement)("div", { key: `li${idx}`, style: LI }, t.slice(0, t.indexOf(".") + 2), ...inline(ol[1], `li${idx}`)));
+		      out.push((0, import_react25.createElement)("div", { key: `li${idx}`, style: LI }, t.slice(0, t.indexOf(".") + 2), ...inline(ol[1], `li${idx}`)));
 		      idx++;
 		      continue;
 		    }
-		    out.push((0, import_react24.createElement)("div", { key: `p${idx}`, style: P2 }, ...inline(t, `p${idx}`)));
+		    out.push((0, import_react25.createElement)("div", { key: `p${idx}`, style: P2 }, ...inline(t, `p${idx}`)));
 		    idx++;
 		  }
-		  return (0, import_react24.createElement)(import_react24.Fragment, null, ...out);
+		  return (0, import_react25.createElement)(import_react25.Fragment, null, ...out);
 		}
 		
 		// client/src/tabs/RecordsTab.tsx
-		var import_jsx_runtime23 = require("react/jsx-runtime");
+		var import_jsx_runtime24 = require("react/jsx-runtime");
 		function retiredSelOf(r) {
 		  if (r === "active") return false;
 		  if (r === "retired") return true;
@@ -46618,37 +47009,49 @@ var __create = Object.create;
 		}
 		var DELETE_LIMIT = 200;
 		function RecordsTab(props) {
+		  const { explorer } = props;
+		  const explorerRef = (0, import_react26.useRef)(explorer);
+		  explorerRef.current = explorer;
+		  const [table, setTable] = (0, import_react26.useState)(false);
+		  const [writing, setWriting] = (0, import_react26.useState)(false);
+		  const [notice, setNotice] = (0, import_react26.useState)("");
+		  const listRef = (0, import_react26.useRef)(null);
 		  const rpc = props.rpc;
 		  const limit = 50;
-		  const [items, setItems] = (0, import_react25.useState)([]);
-		  const [hasMore, setHasMore] = (0, import_react25.useState)(false);
-		  const [total, setTotal] = (0, import_react25.useState)(null);
-		  const [sceneOptions, setSceneOptions] = (0, import_react25.useState)([]);
-		  const [loading, setLoading] = (0, import_react25.useState)(false);
-		  const [truncated, setTruncated] = (0, import_react25.useState)(false);
-		  const [error, setError] = (0, import_react25.useState)(null);
-		  const [expandedId, setExpandedId] = (0, import_react25.useState)(null);
-		  const [sel, setSel] = (0, import_react25.useState)(/* @__PURE__ */ new Set());
-		  const [hiPriv, setHiPriv] = (0, import_react25.useState)(false);
-		  const [hiPrivBusy, setHiPrivBusy] = (0, import_react25.useState)(false);
-		  const [query, setQuery] = (0, import_react25.useState)("");
-		  const [typeFilter, setTypeFilter] = (0, import_react25.useState)("");
-		  const [sceneFilter, setSceneFilter] = (0, import_react25.useState)("");
-		  const [hallFilter, setHallFilter] = (0, import_react25.useState)([]);
-		  const [tagFilter, setTagFilter] = (0, import_react25.useState)("");
-		  const [untaggedOnly, setUntaggedOnly] = (0, import_react25.useState)(false);
-		  const [orphanCount, setOrphanCount] = (0, import_react25.useState)(0);
-		  const [retiredFilter, setRetiredFilter] = (0, import_react25.useState)("");
-		  const [wingCatalog, setHallCatalog] = (0, import_react25.useState)(null);
-		  const [last, setLast] = (0, import_react25.useState)({ query: "", type: "", scene: "", halls: [], tag: "", untagged: false, retired: "" });
-		  const seqRef = (0, import_react25.useRef)(0);
-		  const fetchPage = (0, import_react25.useCallback)(
+		  const [items, setItems] = (0, import_react26.useState)([]);
+		  const [hasMore, setHasMore] = (0, import_react26.useState)(false);
+		  const [total, setTotal] = (0, import_react26.useState)(null);
+		  const [sceneOptions, setSceneOptions] = (0, import_react26.useState)([]);
+		  const [loading, setLoading] = (0, import_react26.useState)(false);
+		  const [truncated, setTruncated] = (0, import_react26.useState)(false);
+		  const [error, setError] = (0, import_react26.useState)(null);
+		  const [expandedId, setExpandedId] = (0, import_react26.useState)(null);
+		  const [sel, setSel] = (0, import_react26.useState)(/* @__PURE__ */ new Set());
+		  const [hiPriv, setHiPriv] = (0, import_react26.useState)(false);
+		  const [hiPrivBusy, setHiPrivBusy] = (0, import_react26.useState)(false);
+		  const [query, setQuery] = (0, import_react26.useState)("");
+		  const [typeFilter, setTypeFilter] = (0, import_react26.useState)("");
+		  const [sceneFilter, setSceneFilter] = (0, import_react26.useState)("");
+		  const [hallFilter, setHallFilter] = (0, import_react26.useState)([]);
+		  const [tagFilter, setTagFilter] = (0, import_react26.useState)("");
+		  const [untaggedOnly, setUntaggedOnly] = (0, import_react26.useState)(false);
+		  const [orphanCount, setOrphanCount] = (0, import_react26.useState)(0);
+		  const [retiredFilter, setRetiredFilter] = (0, import_react26.useState)("");
+		  const [wingCatalog, setHallCatalog] = (0, import_react26.useState)(null);
+		  const [last, setLast] = (0, import_react26.useState)({ query: "", type: "", scene: "", halls: [], tag: "", untagged: false, retired: "" });
+		  const seqRef = (0, import_react26.useRef)(0);
+		  const fetchPage = (0, import_react26.useCallback)(
 		    (conds, offset, append) => {
 		      setLoading(true);
+		      if (!append) {
+		        setNotice("");
+		        if (listRef.current) listRef.current.scrollTop = 0;
+		      }
 		      setError(null);
 		      const token2 = ++seqRef.current;
+		      const inspected = explorerRef.current?.activeId;
 		      const payload = { limit, offset };
-		      if (conds.query) payload.query = conds.query;
+		      if (conds.query && conds.retired !== "retired") payload.query = conds.query;
 		      if (conds.type) payload.type = conds.type;
 		      if (conds.scene) payload.scene = conds.scene;
 		      if (conds.halls.length > 0) payload.halls = conds.halls;
@@ -46666,7 +47069,13 @@ var __create = Object.create;
 		        const v = r.value;
 		        setItems((prev) => append ? prev.concat(v.items) : v.items);
 		        if (v.usageSummary) setUsageSummary(v.usageSummary);
-		        if (!append) setSel(/* @__PURE__ */ new Set());
+		        if (!append) {
+		          if (inspected && inspected === explorerRef.current?.activeId && !v.items.some((m) => m.id === inspected)) {
+		            explorerRef.current.onDismiss();
+		          }
+		          setLast(conds);
+		          setSel(/* @__PURE__ */ new Set());
+		        }
 		        setHasMore(!!v.hasMore);
 		        setTotal(v.total === void 0 || v.total === null ? null : v.total);
 		        setTruncated(!!v.truncated);
@@ -46683,32 +47092,41 @@ var __create = Object.create;
 		  );
 		  const search = () => {
 		    const conds = { query: query.trim(), type: typeFilter, scene: sceneFilter, halls: hallFilter, tag: tagFilter, untagged: untaggedOnly, retired: retiredFilter };
-		    setLast(conds);
 		    fetchPage(conds, 0, false);
+		  };
+		  const reset = () => {
+		    setQuery("");
+		    setTypeFilter("");
+		    setSceneFilter("");
+		    setHallFilter([]);
+		    setTagFilter("");
+		    setUntaggedOnly(false);
+		    setRetiredFilter("");
+		    fetchPage({ query: "", type: "", scene: "", halls: [], tag: "", untagged: false, retired: "" }, 0, false);
 		  };
 		  const applyRetiredFilter = (next) => {
 		    setRetiredFilter(next);
-		    const conds = { query: query.trim(), type: typeFilter, scene: sceneFilter, halls: hallFilter, tag: tagFilter, untagged: untaggedOnly, retired: next };
-		    setLast(conds);
+		    if (next === "retired") setQuery("");
+		    const conds = { query: next === "retired" ? "" : query.trim(), type: typeFilter, scene: sceneFilter, halls: hallFilter, tag: tagFilter, untagged: untaggedOnly, retired: next };
 		    fetchPage(conds, 0, false);
 		  };
-		  const loadRooms = (0, import_react25.useCallback)(() => {
+		  const loadRooms = (0, import_react26.useCallback)(() => {
 		    rpc("dsh-memory/rooms-get", {}).then((r) => {
 		      if (r && r.ok) setOrphanCount(r.value.orphanCount ?? 0);
 		    }).catch(() => {
 		    });
 		  }, [rpc]);
-		  (0, import_react25.useEffect)(() => {
+		  (0, import_react26.useEffect)(() => {
 		    fetchPage({ query: "", type: "", scene: "", halls: [], tag: "", untagged: false, retired: "" }, 0, false);
 		    loadRooms();
 		  }, [fetchPage, loadRooms]);
-		  const loadHiPriv = (0, import_react25.useCallback)(() => {
+		  const loadHiPriv = (0, import_react26.useCallback)(() => {
 		    rpc("dsh-memory/settings-get", {}).then((r) => {
 		      if (r && r.ok && r.value) setHiPriv(!!r.value.settings.memoryMutate);
 		    }).catch(() => {
 		    });
 		  }, [rpc]);
-		  (0, import_react25.useEffect)(() => {
+		  (0, import_react26.useEffect)(() => {
 		    loadHiPriv();
 		  }, [loadHiPriv]);
 		  const toggleHiPriv = () => {
@@ -46733,50 +47151,11 @@ var __create = Object.create;
 		      return next;
 		    });
 		  };
-		  const deleteSelected = () => {
-		    const ids = Array.from(sel);
-		    if (ids.length === 0) return;
-		    if (!hiPriv) {
-		      setError(tr("高权限模式未开启：请在右上「高权限：关」或概览页开关中开启后，再退场记忆。"));
-		      return;
-		    }
-		    if (ids.length > DELETE_LIMIT) {
-		      setError(tr("一次最多退场") + DELETE_LIMIT + tr("条（当前勾选") + ids.length + tr("条），请分批操作。"));
-		      return;
-		    }
-		    if (!window.confirm(tr("退场勾选的") + ids.length + tr("条记忆？ 它们会移出检索面（不再被召回），但记录仍保留 —— 可在下方「已退场」区恢复。"))) return;
-		    rpc("dsh-memory/records-delete", { ids }).then((r) => {
-		      if (r && r.ok) {
-		        setSel(/* @__PURE__ */ new Set());
-		        if (expandedId && ids.indexOf(expandedId) >= 0) setExpandedId(null);
-		        const removed = r.value?.deleted ?? ids.length;
-		        setItems((prev) => prev.filter((m) => !ids.includes(m.id)));
-		        setTotal((t) => t === null ? null : Math.max(0, t - removed));
-		        if (showRetired) loadRetired();
-		      } else if (r) setError(r.error ? r.error.message : tr("退场失败"));
-		    }).catch((e) => setError(String(e && e.message || e)));
-		  };
-		  const deleteRecord = (id) => {
-		    if (!window.confirm(tr("退场该条记忆？ 它会移出检索面（不再被召回），但记录仍保留 —— 可在下方「已退场」区恢复。"))) return;
-		    rpc("dsh-memory/records-delete", { ids: [id] }).then((r) => {
-		      if (r && r.ok) {
-		        setSel((prev) => {
-		          const next = new Set(prev);
-		          next.delete(id);
-		          return next;
-		        });
-		        if (expandedId === id) setExpandedId(null);
-		        setItems((prev) => prev.filter((m) => m.id !== id));
-		        setTotal((t) => t === null ? null : Math.max(0, t - 1));
-		        if (showRetired) loadRetired();
-		      } else if (r) setError(r.error ? r.error.message : tr("退场失败"));
-		    }).catch((e) => setError(String(e && e.message || e)));
-		  };
-		  const [retired, setRetired] = (0, import_react25.useState)([]);
-		  const [retiredTotal, setRetiredTotal] = (0, import_react25.useState)(0);
-		  const [showRetired, setShowRetired] = (0, import_react25.useState)(false);
-		  const [retiredBusy, setRetiredBusy] = (0, import_react25.useState)(false);
-		  const loadRetired = (0, import_react25.useCallback)(() => {
+		  const [retired, setRetired] = (0, import_react26.useState)([]);
+		  const [retiredTotal, setRetiredTotal] = (0, import_react26.useState)(0);
+		  const [showRetired, setShowRetired] = (0, import_react26.useState)(false);
+		  const [retiredBusy, setRetiredBusy] = (0, import_react26.useState)(false);
+		  const loadRetired = (0, import_react26.useCallback)(() => {
 		    setRetiredBusy(true);
 		    rpc("dsh-memory/records-retired", { limit: 100, offset: 0 }).then((r) => {
 		      if (r && r.ok) {
@@ -46785,22 +47164,53 @@ var __create = Object.create;
 		      } else if (r) setError(r.error ? r.error.message : tr("已退场列表加载失败"));
 		    }).catch((e) => setError(String(e && e.message || e))).finally(() => setRetiredBusy(false));
 		  }, [rpc]);
-		  (0, import_react25.useEffect)(() => {
+		  (0, import_react26.useEffect)(() => {
 		    if (showRetired) loadRetired();
 		  }, [showRetired, loadRetired]);
-		  const restoreRecords = (ids) => {
-		    if (ids.length === 0) return;
-		    setRetiredBusy(true);
-		    rpc("dsh-memory/records-restore", { ids }).then((r) => {
-		      if (r && r.ok) {
-		        loadRetired();
-		        const restored = new Set(ids);
-		        setItems(
-		          (prev) => prev.map((m) => restored.has(m.id) ? { ...m, retired: false, retiredReason: void 0 } : m)
-		        );
-		      } else if (r) setError(r.error ? r.error.message : tr("恢复失败"));
-		    }).catch((e) => setError(String(e && e.message || e))).finally(() => setRetiredBusy(false));
+		  const changeStatus = async (ids, retire) => {
+		    if (writing || loading || hiPrivBusy || !ids.length) return;
+		    if (!hiPriv) return setError(tr("退场和恢复需要先开启高权限模式。"));
+		    if (ids.length > DELETE_LIMIT) return setError(tr("每次最多操作 200 条，请分批选择。"));
+		    if (retire && !window.confirm(tr("确认退场 {p1} 条记忆？退场后不再召回，可在「仅退场」中恢复。", { p1: ids.length }))) return;
+		    setWriting(true);
+		    setError(null);
+		    setNotice("");
+		    try {
+		      const request = seqRef.current;
+		      const result = retire ? await rpc("dsh-memory/records-delete", { ids }) : await rpc("dsh-memory/records-restore", { ids });
+		      if (!result.ok) throw new Error(result.error.message);
+		      const n = "deleted" in result.value ? result.value.deleted : result.value.restored;
+		      const changed = new Set(ids);
+		      setSel(/* @__PURE__ */ new Set());
+		      if (expandedId && changed.has(expandedId)) setExpandedId(null);
+		      if (request !== seqRef.current || n !== ids.length) {
+		        setNotice(tr("实际变更 {p1} / {p2} 条，请刷新核对。", { p1: n, p2: ids.length }));
+		      } else {
+		        const removed = items.filter((m) => changed.has(m.id)).length;
+		        setItems((prev) => last.retired || last.query ? prev.filter((m) => !changed.has(m.id)) : prev.map((m) => changed.has(m.id) ? { ...m, retired: retire, retiredReason: retire ? "manual" : null } : m));
+		        if (last.retired || last.query) setTotal((t) => t == null ? null : Math.max(0, t - removed));
+		        setNotice(retire ? tr("已退场 {p1} 条", { p1: n }) : tr("已恢复 {p1} 条", { p1: n }));
+		      }
+		      const current = explorerRef.current;
+		      if (current?.activeId && changed.has(current.activeId)) {
+		        if (last.retired || last.query) current.onDismiss();
+		        else current.onRefresh(current.activeId);
+		      }
+		      loadRooms();
+		      if (showRetired) loadRetired();
+		    } catch (e) {
+		      setError(e instanceof Error ? e.message : String(e));
+		      loadHiPriv();
+		    } finally {
+		      setWriting(false);
+		    }
 		  };
+		  const selected = sel.size ? items.filter((m) => sel.has(m.id)) : [];
+		  const toRetire = selected.filter((m) => !m.retired).map((m) => m.id);
+		  const toRestore = selected.filter((m) => m.retired).map((m) => m.id);
+		  const active = items.find((m) => m.id === explorer?.activeId);
+		  const wing = (m) => wingCatalog?.find((h) => h.id === m.hall)?.label || m.hall || "";
+		  const writeDisabled = !hiPriv || writing || loading || hiPrivBusy;
 		  const RETIRE_REASON_LABEL = {
 		    conflict: tr("裁决退场"),
 		    superseded: tr("被取代"),
@@ -46809,429 +47219,495 @@ var __create = Object.create;
 		    unknown: tr("已退场")
 		  };
 		  const countText = total !== null ? tr("共") + total + tr("条") : items.length + tr("条") + (hasMore ? "+" : "");
-		  const [usageSummary, setUsageSummary] = (0, import_react25.useState)(null);
+		  const [usageSummary, setUsageSummary] = (0, import_react26.useState)(null);
 		  const selCount = sel.size;
-		  return /* @__PURE__ */ (0, import_jsx_runtime23.jsxs)("div", { children: [
-		    /* @__PURE__ */ (0, import_jsx_runtime23.jsxs)("div", { style: S.toolbar, children: [
-		      /* @__PURE__ */ (0, import_jsx_runtime23.jsx)(
-		        NInput,
-		        {
-		          style: { flex: 1, minWidth: 160 },
-		          placeholder: tr("搜索记忆内容（BM25 关键词）…"),
-		          value: query,
-		          onChange: (e) => {
-		            setQuery(e.target.value);
-		          },
-		          onKeyDown: (e) => {
-		            if (e.key === "Enter") search();
-		            else if (e.key === "Escape" || e.key === "Backspace" && (e.ctrlKey || e.metaKey)) {
-		              if (query.length > 0) {
-		                e.preventDefault();
-		                setQuery("");
-		                const conds = { query: "", type: typeFilter, scene: sceneFilter, halls: hallFilter, tag: tagFilter, untagged: untaggedOnly, retired: retiredFilter };
-		                setLast(conds);
-		                fetchPage(conds, 0, false);
+		  return /* @__PURE__ */ (0, import_jsx_runtime24.jsxs)(import_jsx_runtime24.Fragment, { children: [
+		    /* @__PURE__ */ (0, import_jsx_runtime24.jsxs)("div", { className: explorer ? "dsh-mem-manager" : void 0, children: [
+		      /* @__PURE__ */ (0, import_jsx_runtime24.jsxs)("div", { style: S.toolbar, children: [
+		        /* @__PURE__ */ (0, import_jsx_runtime24.jsx)(
+		          NInput,
+		          {
+		            style: { flex: explorer ? "1 1 240px" : 1, minWidth: 160 },
+		            readOnly: retiredFilter === "retired",
+		            placeholder: retiredFilter === "retired" ? tr("关键词仅检索活跃记忆") : tr("搜索记忆内容（BM25 关键词）…"),
+		            value: query,
+		            onChange: (e) => {
+		              setQuery(e.target.value);
+		            },
+		            onKeyDown: (e) => {
+		              if (e.nativeEvent.isComposing) return;
+		              if (e.key === "Enter") search();
+		              else if (e.key === "Escape" || e.key === "Backspace" && (e.ctrlKey || e.metaKey)) {
+		                if (query.length > 0) {
+		                  e.preventDefault();
+		                  setQuery("");
+		                  const conds = { query: "", type: typeFilter, scene: sceneFilter, halls: hallFilter, tag: tagFilter, untagged: untaggedOnly, retired: retiredFilter };
+		                  fetchPage(conds, 0, false);
+		                }
 		              }
 		            }
 		          }
-		        }
-		      ),
-		      /* @__PURE__ */ (0, import_jsx_runtime23.jsx)(
-		        NSel,
-		        {
-		          style: { maxWidth: 200 },
-		          options: [{ id: "", label: tr("全部类型") }].concat(
-		            (typeCatalogIds().length > 0 ? typeCatalogIds() : [...new Set(items.map((m) => m.type))]).map((t) => {
-		              return { id: t, label: typeLabel(t) };
-		            })
-		          ),
-		          value: typeFilter,
-		          onChange: setTypeFilter
-		        }
-		      ),
-		      /* @__PURE__ */ (0, import_jsx_runtime23.jsx)(
-		        NSel,
-		        {
-		          style: { maxWidth: 220 },
-		          options: [{ id: "", label: tr("全部情境") }].concat(
-		            sceneOptions.map((s) => {
-		              return { id: s, label: s.length > 24 ? s.slice(0, 24) + "…" : s };
-		            })
-		          ),
-		          value: sceneFilter,
-		          onChange: setSceneFilter
-		        }
-		      ),
-		      /* @__PURE__ */ (0, import_jsx_runtime23.jsx)(
-		        WingMultiSelect,
-		        {
-		          options: wingCatalog ?? Array.from(new Set(items.map((m) => m.hall).filter((h) => !!h))).map((id) => ({ id, label: id })),
-		          selected: hallFilter,
-		          onChange: setHallFilter
-		        }
-		      ),
-		      /* @__PURE__ */ (0, import_jsx_runtime23.jsx)(NButton, { onClick: search, children: tr("搜索") }),
-		      /* @__PURE__ */ (0, import_jsx_runtime23.jsx)(
-		        NButton,
-		        {
-		          style: {
-		            color: hiPriv ? "var(--dsh-mem-danger)" : void 0,
-		            border: hiPriv ? "1px solid var(--dsh-mem-danger)" : void 0
-		          },
-		          disabled: hiPrivBusy,
-		          title: hiPriv ? tr("关闭高权限模式（收回模型写删工具与删除权限）") : tr("开启高权限模式以写删记忆"),
-		          onClick: toggleHiPriv,
-		          children: hiPriv ? tr("高权限：开") : tr("高权限：关")
-		        }
-		      )
-		    ] }),
-		    /* @__PURE__ */ (0, import_jsx_runtime23.jsxs)("div", { style: { marginBottom: 10, display: "flex", alignItems: "center", gap: 8, flexWrap: "wrap" }, children: [
-		      /* @__PURE__ */ (0, import_jsx_runtime23.jsx)(
-		        "button",
-		        {
-		          type: "button",
-		          title: untaggedOnly ? tr("取消孤儿筛选") : tr("只看没有任何 Room 绑定的记忆"),
-		          onClick: () => {
-		            const next = !untaggedOnly;
-		            setUntaggedOnly(next);
-		            if (next) setTagFilter("");
-		            const retiredNext = next ? "active" : retiredFilter;
-		            if (next) setRetiredFilter("active");
-		            const conds = { query: query.trim(), type: typeFilter, scene: sceneFilter, halls: hallFilter, tag: next ? "" : tagFilter, untagged: next, retired: retiredNext };
-		            setLast(conds);
-		            fetchPage(conds, 0, false);
-		          },
-		          style: {
-		            cursor: "pointer",
-		            fontSize: 12,
-		            padding: "2px 8px",
-		            borderRadius: 999,
-		            border: untaggedOnly ? "1px solid var(--dsh-mem-accent)" : "1px solid var(--dsh-mem-border)",
-		            background: untaggedOnly ? "var(--dsh-mem-bg-inset)" : "transparent",
-		            color: untaggedOnly ? "var(--dsh-mem-accent)" : "var(--dsh-mem-text-2)"
-		          },
-		          children: tr("无绑定 ·") + orphanCount
-		        }
-		      ),
-		      (tagFilter || untaggedOnly) && /* @__PURE__ */ (0, import_jsx_runtime23.jsxs)("span", { style: S.muted, children: [
-		        tr("筛选中:"),
-		        untaggedOnly ? tr("无绑定") : tagFilter,
-		        /* @__PURE__ */ (0, import_jsx_runtime23.jsxs)(
+		        ),
+		        /* @__PURE__ */ (0, import_jsx_runtime24.jsx)(
+		          NSel,
+		          {
+		            style: { maxWidth: 200 },
+		            options: [{ id: "", label: tr("全部类型") }].concat(
+		              (typeCatalogIds().length > 0 ? typeCatalogIds() : [...new Set(items.map((m) => m.type))]).map((t) => {
+		                return { id: t, label: typeLabel(t) };
+		              })
+		            ),
+		            value: typeFilter,
+		            onChange: setTypeFilter
+		          }
+		        ),
+		        /* @__PURE__ */ (0, import_jsx_runtime24.jsx)(
+		          NSel,
+		          {
+		            style: { maxWidth: 220 },
+		            options: [{ id: "", label: tr("全部情境") }].concat(
+		              sceneOptions.map((s) => {
+		                return { id: s, label: !explorer && s.length > 24 ? s.slice(0, 24) + "…" : s };
+		              })
+		            ),
+		            value: sceneFilter,
+		            onChange: setSceneFilter
+		          }
+		        ),
+		        /* @__PURE__ */ (0, import_jsx_runtime24.jsx)(
+		          WingMultiSelect,
+		          {
+		            options: wingCatalog ?? Array.from(new Set(items.map((m) => m.hall).filter((h) => !!h))).map((id) => ({ id, label: id })),
+		            selected: hallFilter,
+		            onChange: setHallFilter
+		          }
+		        ),
+		        /* @__PURE__ */ (0, import_jsx_runtime24.jsx)(NButton, { onClick: search, children: tr("搜索") }),
+		        explorer && /* @__PURE__ */ (0, import_jsx_runtime24.jsx)(NButton, { onClick: reset, children: tr("重置") }),
+		        /* @__PURE__ */ (0, import_jsx_runtime24.jsx)(
+		          NButton,
+		          {
+		            style: {
+		              color: hiPriv ? "var(--dsh-mem-danger)" : void 0,
+		              border: hiPriv ? "1px solid var(--dsh-mem-danger)" : void 0
+		            },
+		            disabled: hiPrivBusy || writing,
+		            title: hiPriv ? tr("关闭高权限模式（收回模型写删工具与删除权限）") : tr("开启高权限模式以写删记忆"),
+		            onClick: toggleHiPriv,
+		            children: hiPriv ? tr("高权限：开") : tr("高权限：关")
+		          }
+		        )
+		      ] }),
+		      /* @__PURE__ */ (0, import_jsx_runtime24.jsxs)("div", { style: { marginBottom: 10, display: "flex", alignItems: "center", gap: 8, flexWrap: "wrap" }, children: [
+		        /* @__PURE__ */ (0, import_jsx_runtime24.jsx)(
 		          "button",
 		          {
 		            type: "button",
-		            title: tr("清除 Room/孤儿筛选"),
+		            title: untaggedOnly ? tr("取消孤儿筛选") : tr("只看没有任何 Room 绑定的记忆"),
 		            onClick: () => {
-		              setTagFilter("");
-		              setUntaggedOnly(false);
-		              const conds = { query: query.trim(), type: typeFilter, scene: sceneFilter, halls: hallFilter, tag: "", untagged: false, retired: retiredFilter };
-		              setLast(conds);
+		              const next = !untaggedOnly;
+		              setUntaggedOnly(next);
+		              if (next) setTagFilter("");
+		              const retiredNext = next ? "active" : retiredFilter;
+		              if (next) setRetiredFilter("active");
+		              const conds = { query: query.trim(), type: typeFilter, scene: sceneFilter, halls: hallFilter, tag: next ? "" : tagFilter, untagged: next, retired: retiredNext };
 		              fetchPage(conds, 0, false);
 		            },
-		            style: { cursor: "pointer", marginLeft: 6, background: "transparent", border: "none", color: "var(--dsh-mem-accent)", fontSize: 12 },
+		            style: {
+		              cursor: "pointer",
+		              fontSize: 12,
+		              padding: "2px 8px",
+		              borderRadius: 999,
+		              border: untaggedOnly ? "1px solid var(--dsh-mem-accent)" : "1px solid var(--dsh-mem-border)",
+		              background: untaggedOnly ? "var(--dsh-mem-bg-inset)" : "transparent",
+		              color: untaggedOnly ? "var(--dsh-mem-accent)" : "var(--dsh-mem-text-2)"
+		            },
+		            children: tr("无绑定 ·") + orphanCount
+		          }
+		        ),
+		        (tagFilter || untaggedOnly) && /* @__PURE__ */ (0, import_jsx_runtime24.jsxs)("span", { style: S.muted, children: [
+		          tr("筛选中:"),
+		          untaggedOnly ? tr("无绑定") : tagFilter,
+		          /* @__PURE__ */ (0, import_jsx_runtime24.jsxs)(
+		            "button",
+		            {
+		              type: "button",
+		              title: tr("清除 Room/孤儿筛选"),
+		              onClick: () => {
+		                setTagFilter("");
+		                setUntaggedOnly(false);
+		                const conds = { query: query.trim(), type: typeFilter, scene: sceneFilter, halls: hallFilter, tag: "", untagged: false, retired: retiredFilter };
+		                fetchPage(conds, 0, false);
+		              },
+		              style: { cursor: "pointer", marginLeft: 6, background: "transparent", border: "none", color: "var(--dsh-mem-accent)", fontSize: 12 },
+		              children: [
+		                tr("×清除"),
+		                " "
+		              ]
+		            }
+		          )
+		        ] }),
+		        /* @__PURE__ */ (0, import_jsx_runtime24.jsxs)(
+		          "button",
+		          {
+		            type: "button",
+		            title: tr("导出无 Room 绑定的孤儿清单 CSV(含候选)"),
+		            onClick: () => {
+		              rpc("dsh-memory/rooms-export", { kind: "orphans" }).then((r) => {
+		                if (!r || !r.ok || !r.value?.csv) return;
+		                const blob = new Blob([r.value.csv], { type: "text/csv;charset=utf-8" });
+		                const url = URL.createObjectURL(blob);
+		                const a = document.createElement("a");
+		                a.href = url;
+		                a.download = "dsh-memory-room-orphans.csv";
+		                a.click();
+		                URL.revokeObjectURL(url);
+		              }).catch(() => void 0);
+		            },
+		            style: {
+		              cursor: "pointer",
+		              fontSize: 12,
+		              padding: "2px 8px",
+		              borderRadius: 6,
+		              border: "1px solid var(--dsh-mem-border)",
+		              background: "transparent",
+		              color: "var(--dsh-mem-text-2)"
+		            },
 		            children: [
-		              tr("×清除"),
+		              tr("导出孤儿"),
+		              " "
+		            ]
+		          }
+		        ),
+		        explorer ? /* @__PURE__ */ (0, import_jsx_runtime24.jsxs)(import_jsx_runtime24.Fragment, { children: [
+		          /* @__PURE__ */ (0, import_jsx_runtime24.jsx)("span", { style: S.grow }),
+		          /* @__PURE__ */ (0, import_jsx_runtime24.jsxs)("div", { className: "dsh-mem-switch", children: [
+		            /* @__PURE__ */ (0, import_jsx_runtime24.jsx)("button", { type: "button", "aria-pressed": !table, onClick: () => setTable(false), children: tr("卡片") }),
+		            /* @__PURE__ */ (0, import_jsx_runtime24.jsx)("button", { type: "button", "aria-pressed": table, onClick: () => setTable(true), children: tr("表格") })
+		          ] })
+		        ] }) : /* @__PURE__ */ (0, import_jsx_runtime24.jsx)("span", { style: S.muted, children: tr("Room 标签/分类管理:见「Hall」「Room」标签页。") })
+		      ] }),
+		      /* @__PURE__ */ (0, import_jsx_runtime24.jsxs)("div", { style: { ...S.flexRow, marginBottom: 10 }, children: [
+		        /* @__PURE__ */ (0, import_jsx_runtime24.jsx)("span", { style: S.muted, children: loading ? tr("加载中…") : countText }),
+		        usageSummary ? /* @__PURE__ */ (0, import_jsx_runtime24.jsx)("span", { style: S.muted, title: tr("老化权重效果口径:参与召回尝试的记忆中,进 topN(被注入上下文)的比例"), children: tr("召回使用") + usageSummary.used + "/" + usageSummary.attempted + "(" + usageSummary.rate + "%)" }) : null,
+		        /* @__PURE__ */ (0, import_jsx_runtime24.jsx)("span", { style: S.muted, children: last.query ? tr("关键词仅检索活跃记忆") : tr("退场筛查") }),
+		        [["", tr("全部")], ["active", tr("仅活跃")], ["retired", tr("仅退场")]].map(([val, label]) => {
+		          const on = retiredFilter === val;
+		          return /* @__PURE__ */ (0, import_jsx_runtime24.jsx)(
+		            "button",
+		            {
+		              type: "button",
+		              title: val === "" ? tr("活跃与已退场混排（已退场的带徽标）") : val === "active" ? tr("只看未退场的记忆") : tr("只看已退场（软删）的记忆，可在此恢复"),
+		              onClick: () => applyRetiredFilter(val),
+		              style: {
+		                cursor: "pointer",
+		                fontSize: 12,
+		                padding: "2px 10px",
+		                borderRadius: 999,
+		                border: on ? "1px solid var(--dsh-mem-accent)" : "1px solid var(--dsh-mem-border)",
+		                background: on ? "var(--dsh-mem-bg-inset)" : "transparent",
+		                color: on ? "var(--dsh-mem-accent)" : "var(--dsh-mem-text-2)"
+		              },
+		              children: label
+		            },
+		            val
+		          );
+		        }),
+		        explorer && /* @__PURE__ */ (0, import_jsx_runtime24.jsxs)("label", { style: S.muted, children: [
+		          /* @__PURE__ */ (0, import_jsx_runtime24.jsx)(
+		            "input",
+		            {
+		              type: "checkbox",
+		              disabled: !items.length || loading,
+		              checked: items.length > 0 && items.length === selCount,
+		              onChange: (e) => setSel(new Set(e.target.checked ? items.map((m) => m.id) : []))
+		            }
+		          ),
+		          tr("全选已加载"),
+		          " (",
+		          items.length,
+		          ")"
+		        ] }),
+		        (!explorer || selCount > 0) && /* @__PURE__ */ (0, import_jsx_runtime24.jsxs)(import_jsx_runtime24.Fragment, { children: [
+		          /* @__PURE__ */ (0, import_jsx_runtime24.jsxs)(
+		            NButton,
+		            {
+		              disabled: writeDisabled || !toRetire.length,
+		              onClick: () => changeStatus(toRetire, true),
+		              children: [
+		                tr("退场选中"),
+		                " (",
+		                toRetire.length,
+		                ")"
+		              ]
+		            }
+		          ),
+		          toRestore.length > 0 && /* @__PURE__ */ (0, import_jsx_runtime24.jsxs)(
+		            NButton,
+		            {
+		              disabled: writeDisabled,
+		              onClick: () => changeStatus(toRestore, false),
+		              children: [
+		                tr("恢复选中"),
+		                " (",
+		                toRestore.length,
+		                ")"
+		              ]
+		            }
+		          )
+		        ] }),
+		        selCount > 0 ? /* @__PURE__ */ (0, import_jsx_runtime24.jsxs)(
+		          NButton,
+		          {
+		            onClick: () => {
+		              setSel(/* @__PURE__ */ new Set());
+		            },
+		            children: [
+		              tr("清空选择"),
+		              " "
+		            ]
+		          }
+		        ) : null,
+		        /* @__PURE__ */ (0, import_jsx_runtime24.jsx)("div", { style: S.grow }),
+		        /* @__PURE__ */ (0, import_jsx_runtime24.jsxs)(
+		          NButton,
+		          {
+		            onClick: () => {
+		              search();
+		              loadRooms();
+		              loadHiPriv();
+		              if (active) explorer?.onRefresh(active.id);
+		            },
+		            children: [
+		              tr("刷新"),
 		              " "
 		            ]
 		          }
 		        )
 		      ] }),
-		      /* @__PURE__ */ (0, import_jsx_runtime23.jsxs)(
-		        "button",
-		        {
-		          type: "button",
-		          title: tr("导出无 Room 绑定的孤儿清单 CSV(含候选)"),
-		          onClick: () => {
-		            rpc("dsh-memory/rooms-export", { kind: "orphans" }).then((r) => {
-		              if (!r || !r.ok || !r.value?.csv) return;
-		              const blob = new Blob([r.value.csv], { type: "text/csv;charset=utf-8" });
-		              const url = URL.createObjectURL(blob);
-		              const a = document.createElement("a");
-		              a.href = url;
-		              a.download = "dsh-memory-room-orphans.csv";
-		              a.click();
-		              URL.revokeObjectURL(url);
-		            }).catch(() => void 0);
-		          },
-		          style: {
-		            cursor: "pointer",
-		            fontSize: 12,
-		            padding: "2px 8px",
-		            borderRadius: 6,
-		            border: "1px solid var(--dsh-mem-border)",
-		            background: "transparent",
-		            color: "var(--dsh-mem-text-2)"
-		          },
-		          children: [
-		            tr("导出孤儿"),
-		            " "
-		          ]
-		        }
-		      ),
-		      /* @__PURE__ */ (0, import_jsx_runtime23.jsx)("span", { style: S.muted, children: tr("Room 标签/分类管理:见「Hall」「Room」标签页。") })
-		    ] }),
-		    /* @__PURE__ */ (0, import_jsx_runtime23.jsxs)("div", { style: { ...S.flexRow, marginBottom: 10 }, children: [
-		      /* @__PURE__ */ (0, import_jsx_runtime23.jsx)("span", { style: S.muted, children: loading ? tr("加载中…") : countText }),
-		      usageSummary ? /* @__PURE__ */ (0, import_jsx_runtime23.jsx)("span", { style: S.muted, title: tr("老化权重效果口径:参与召回尝试的记忆中,进 topN(被注入上下文)的比例"), children: tr("召回使用") + usageSummary.used + "/" + usageSummary.attempted + "(" + usageSummary.rate + "%)" }) : null,
-		      /* @__PURE__ */ (0, import_jsx_runtime23.jsx)("span", { style: S.muted, children: tr("退场筛查") }),
-		      [["", tr("全部")], ["active", tr("仅活跃")], ["retired", tr("仅退场")]].map(([val, label]) => {
-		        const on = retiredFilter === val;
-		        return /* @__PURE__ */ (0, import_jsx_runtime23.jsx)(
-		          "button",
+		      !hiPriv && (!explorer || selCount > 0) && /* @__PURE__ */ (0, import_jsx_runtime24.jsx)("div", { style: S.muted, children: tr("退场和恢复需要先开启高权限模式。") }),
+		      notice && /* @__PURE__ */ (0, import_jsx_runtime24.jsx)("div", { role: "status", style: S.muted, children: notice }),
+		      error ? /* @__PURE__ */ (0, import_jsx_runtime24.jsx)("div", { style: S.error, children: error }) : null,
+		      truncated ? /* @__PURE__ */ (0, import_jsx_runtime24.jsx)("div", { style: S.hint, children: tr("搜索分页已达检索上限（200 条），更早的结果未显示。请用更精确的关键词或类型/情境过滤。") }) : null,
+		      /* @__PURE__ */ (0, import_jsx_runtime24.jsxs)("div", { ref: listRef, className: explorer ? "dsh-mem-results" : void 0, children: [
+		        explorer ? /* @__PURE__ */ (0, import_jsx_runtime24.jsx)(
+		          RecordPane,
 		          {
-		            type: "button",
-		            title: val === "" ? tr("活跃与已退场混排（已退场的带徽标）") : val === "active" ? tr("只看未退场的记忆") : tr("只看已退场（软删）的记忆，可在此恢复"),
-		            onClick: () => applyRetiredFilter(val),
-		            style: {
-		              cursor: "pointer",
-		              fontSize: 12,
-		              padding: "2px 10px",
-		              borderRadius: 999,
-		              border: on ? "1px solid var(--dsh-mem-accent)" : "1px solid var(--dsh-mem-border)",
-		              background: on ? "var(--dsh-mem-bg-inset)" : "transparent",
-		              color: on ? "var(--dsh-mem-accent)" : "var(--dsh-mem-text-2)"
-		            },
-		            children: label
-		          },
-		          val
-		        );
-		      }),
-		      /* @__PURE__ */ (0, import_jsx_runtime23.jsx)(
-		        NButton,
-		        {
-		          style: selCount > 0 ? { color: "var(--dsh-mem-danger)" } : void 0,
-		          disabled: selCount === 0,
-		          title: hiPriv ? tr("删除勾选的记忆（一次最多") + DELETE_LIMIT + tr("条）") : tr("高权限模式未开启，删除不可用"),
-		          onClick: deleteSelected,
-		          children: tr("删除选中") + (selCount > 0 ? "（" + selCount + "）" : "")
-		        }
-		      ),
-		      selCount > 0 ? /* @__PURE__ */ (0, import_jsx_runtime23.jsxs)(
-		        NButton,
-		        {
-		          onClick: () => {
-		            setSel(/* @__PURE__ */ new Set());
-		          },
-		          children: [
-		            tr("清空选择"),
-		            " "
-		          ]
-		        }
-		      ) : null,
-		      /* @__PURE__ */ (0, import_jsx_runtime23.jsx)("div", { style: S.grow }),
-		      /* @__PURE__ */ (0, import_jsx_runtime23.jsxs)(
-		        NButton,
-		        {
-		          onClick: () => {
-		            fetchPage(last, 0, false);
-		            loadRooms();
-		          },
-		          children: [
-		            tr("刷新"),
-		            " "
-		          ]
-		        }
-		      )
-		    ] }),
-		    !hiPriv ? /* @__PURE__ */ (0, import_jsx_runtime23.jsx)("div", { style: S.hint, children: tr("提示：删除记忆需先开启高权限模式（右上开关或概览页「高权限模式」），关闭时删除按钮不可用。") }) : null,
-		    error ? /* @__PURE__ */ (0, import_jsx_runtime23.jsx)("div", { style: S.error, children: error }) : null,
-		    truncated ? /* @__PURE__ */ (0, import_jsx_runtime23.jsx)("div", { style: S.hint, children: tr("搜索分页已达检索上限（200 条），更早的结果未显示。请用更精确的关键词或类型/情境过滤。") }) : null,
-		    items.length === 0 && !loading && !error ? /* @__PURE__ */ (0, import_jsx_runtime23.jsx)("p", { style: S.intro, children: tr("暂无记忆。对话几轮后，蒸馏管线会自动抽取记忆。") }) : items.map((m) => {
-		      const open = expandedId === m.id;
-		      const checked = sel.has(m.id);
-		      return /* @__PURE__ */ (0, import_jsx_runtime23.jsxs)(
-		        "div",
-		        {
-		          className: "dsh-mem-card dsh-mem-card-hover",
-		          style: { ...S.card, cursor: "pointer", ...checked ? { borderLeft: "3px solid var(--dsh-mem-danger)" } : null, ...m.retired ? { opacity: 0.62 } : null },
-		          onClick: () => {
-		            setExpandedId(open ? null : m.id);
-		          },
-		          children: [
-		            /* @__PURE__ */ (0, import_jsx_runtime23.jsxs)("div", { style: S.cardHead, children: [
-		              /* @__PURE__ */ (0, import_jsx_runtime23.jsx)(
-		                "input",
-		                {
-		                  type: "checkbox",
-		                  checked,
-		                  style: { margin: 0, cursor: "pointer", flexShrink: 0 },
-		                  title: tr("勾选以批量删除"),
-		                  onClick: (e) => {
-		                    e.stopPropagation();
-		                  },
-		                  onChange: () => {
-		                    toggleSel(m.id);
-		                  }
-		                }
-		              ),
-		              /* @__PURE__ */ (0, import_jsx_runtime23.jsx)("span", { className: tagClass(m.type), children: typeLabel(m.type) }),
-		              m.hall ? /* @__PURE__ */ (0, import_jsx_runtime23.jsx)("span", { className: "dsh-mem-tag dsh-mem-tag-work-fact", children: "Wing · " + (wingCatalog?.find((h) => h.id === m.hall)?.label || m.hall) }) : null,
-		              m.retired ? /* @__PURE__ */ (0, import_jsx_runtime23.jsx)(
-		                "span",
-		                {
-		                  title: tr("该记忆已退场（软删）：移出检索面但仍可恢复，并未真正删除"),
-		                  style: {
-		                    fontSize: 11,
-		                    padding: "1px 6px",
-		                    borderRadius: 999,
-		                    border: "1px solid var(--dsh-mem-danger)",
-		                    color: "var(--dsh-mem-danger)",
-		                    whiteSpace: "nowrap"
-		                  },
-		                  children: tr("已退场") + (m.retiredReason ? " · " + tr(RETIRE_REASON_LABEL[m.retiredReason] || m.retiredReason) : "")
-		                }
-		              ) : null,
-		              /* @__PURE__ */ (0, import_jsx_runtime23.jsx)("span", { style: S.muted, children: tr("优先级") + m.priority }),
-		              m.maturity ? /* @__PURE__ */ (0, import_jsx_runtime23.jsx)(
-		                "span",
-		                {
-		                  title: tr("成熟度（优先级 + 被用次数 + 新鲜度合成）：") + m.maturity,
-		                  style: {
-		                    fontSize: 11,
-		                    padding: "1px 6px",
-		                    borderRadius: 999,
-		                    whiteSpace: "nowrap",
-		                    border: "1px solid var(--dsh-mem-border)",
-		                    color: "var(--dsh-mem-text-2)"
-		                  },
-		                  children: m.maturity === "high" ? tr("成熟·高") : m.maturity === "mid" ? tr("成熟·中") : tr("成熟·低")
-		                }
-		              ) : null,
-		              m.agingWeight != null ? /* @__PURE__ */ (0, import_jsx_runtime23.jsx)(
-		                "span",
-		                {
-		                  style: {
-		                    fontSize: 11,
-		                    padding: "1px 6px",
-		                    borderRadius: 999,
-		                    whiteSpace: "nowrap",
-		                    border: "1px solid " + (m.agingWeight <= 0.6 ? "var(--dsh-mem-danger)" : "var(--dsh-mem-border)"),
-		                    color: m.agingWeight <= 0.6 ? "var(--dsh-mem-danger)" : "var(--dsh-mem-text-2)"
-		                  },
-		                  title: tr("老化权重") + Math.round(m.agingWeight * 100) + tr("%(读路径衰减系数 max(0.5, 0.5^(Δ天/半衰期)));越低越老"),
-		                  children: tr("老化") + Math.round(m.agingWeight * 100) + "%"
-		                }
-		              ) : null,
-		              m.usage ? /* @__PURE__ */ (0, import_jsx_runtime23.jsx)(
-		                "span",
-		                {
-		                  style: S.muted,
-		                  title: tr("召回使用") + m.usage.used + "/" + m.usage.attempts + tr("(进 topN 才算 used)") + (m.usage.lastUsedAt ? tr(";最近使用") + fmtTime(new Date(m.usage.lastUsedAt).toISOString()) : "") + (m.usage.lastAttemptAt ? tr(";最近尝试") + fmtTime(new Date(m.usage.lastAttemptAt).toISOString()) : ""),
-		                  children: tr("用") + m.usage.used + "/" + m.usage.attempts
-		                }
-		              ) : null,
-		              /* @__PURE__ */ (0, import_jsx_runtime23.jsx)(
-		                "span",
-		                {
-		                  title: m.name && m.name.length > 0 ? tr("名称（名称蒸馏产物；投射文件的命名取它）：") + m.name : tr("尚未命名（名称蒸馏未产出）；投射回落 mem-") + m.id.slice(-8),
-		                  style: {
-		                    fontSize: 11,
-		                    padding: "1px 6px",
-		                    borderRadius: 999,
-		                    whiteSpace: "nowrap",
-		                    maxWidth: 220,
-		                    overflow: "hidden",
-		                    textOverflow: "ellipsis",
-		                    border: "1px solid " + (m.name && m.name.length > 0 ? "var(--dsh-mem-border)" : "var(--dsh-mem-danger)"),
-		                    color: m.name && m.name.length > 0 ? "var(--dsh-mem-text-2)" : "var(--dsh-mem-danger)"
-		                  },
-		                  children: tr("名称") + (m.name && m.name.length > 0 ? m.name : tr("未命名"))
-		                }
-		              ),
-		              /* @__PURE__ */ (0, import_jsx_runtime23.jsx)(
-		                "span",
-		                {
-		                  title: m.scope === "workspace" ? tr("作用范围：指定工作区（仅归属工作区可见）") + (m.workspaceId ? "：" + m.workspaceId : "") : tr("作用范围：用户默认（global，任何工作区可见）"),
-		                  style: {
-		                    fontSize: 11,
-		                    padding: "1px 6px",
-		                    borderRadius: 999,
-		                    whiteSpace: "nowrap",
-		                    border: "1px solid var(--dsh-mem-border)",
-		                    color: "var(--dsh-mem-text-2)"
-		                  },
-		                  children: m.scope === "workspace" ? tr("工作区") : tr("用户默认")
-		                }
-		              ),
-		              m.score !== null && m.score !== void 0 ? /* @__PURE__ */ (0, import_jsx_runtime23.jsx)("span", { style: S.muted, children: tr("相关度") + Number(m.score).toFixed(2) }) : null,
-		              /* @__PURE__ */ (0, import_jsx_runtime23.jsx)("div", { style: S.grow }),
-		              /* @__PURE__ */ (0, import_jsx_runtime23.jsx)("span", { style: S.muted, children: fmtTime(m.updatedAt) }),
-		              m.retired ? /* @__PURE__ */ (0, import_jsx_runtime23.jsxs)(
-		                NButton,
-		                {
-		                  style: { padding: "0 7px", minWidth: 26, height: 26, fontSize: 12, color: "var(--dsh-mem-accent)" },
-		                  title: tr("恢复该记忆到检索面（可撤销退场）"),
-		                  onClick: (e) => {
-		                    e.stopPropagation();
-		                    restoreRecords([m.id]);
-		                  },
-		                  children: [
-		                    tr("恢复"),
-		                    " "
-		                  ]
-		                }
-		              ) : hiPriv ? /* @__PURE__ */ (0, import_jsx_runtime23.jsx)(
-		                NButton,
-		                {
-		                  style: { padding: "0 7px", minWidth: 26, height: 26, fontSize: 12, color: "var(--dsh-mem-danger)" },
-		                  title: tr("删除该记忆（高权限）"),
-		                  onClick: (e) => {
-		                    e.stopPropagation();
-		                    deleteRecord(m.id);
-		                  },
-		                  children: "✕"
-		                }
-		              ) : null
-		            ] }),
-		            /* @__PURE__ */ (0, import_jsx_runtime23.jsx)("div", { style: S.content, children: /* @__PURE__ */ (0, import_jsx_runtime23.jsx)(MarkdownBody, { text: m.content }) }),
-		            open ? /* @__PURE__ */ (0, import_jsx_runtime23.jsx)("div", { style: S.detail, children: "id: " + m.id + "\n" + tr("名称:") + (m.name && m.name.length > 0 ? m.name : tr("（未命名，投射回落 mem-") + m.id.slice(-8) + "）") + "\n" + tr("情境:") + (m.scene || "-") + "\n" + // 关键词：预留的检索轴（待关键词蒸馏上线）。当前无产出方 ⇒ 通常为空；
-		            // “空白字段”本身就是如实陈述，所以照显示，不做隐藏。
-		            tr("关键词:") + (m.keywords && m.keywords.length > 0 ? m.keywords.join("，") : tr("（暂无 · 预留检索轴）")) + "\n" + tr("作用范围:") + (m.scope === "workspace" ? tr("指定工作区") + (m.workspaceId ? "：" + m.workspaceId : tr("（未记录路径）")) : tr("用户默认（global，任何工作区可见）")) + "\n" + tr("版本: v") + m.version + tr("（去重合并次数") + m.version + "）\n" + tr("创建:") + fmtTime(m.createdAt) + "\n" + tr("活跃时间:") + (m.timestamps && m.timestamps.length > 0 ? m.timestamps.map(fmtTime).join(" → ") : "-") + "\n" + (m.sourceAnchors && m.sourceAnchors.length > 0 ? tr("来源锚点:") + m.sourceAnchors.join(", ") : tr("来源锚点: -")) }) : null
-		          ]
-		        },
-		        m.id
-		      );
-		    }),
-		    /* @__PURE__ */ (0, import_jsx_runtime23.jsxs)("div", { style: { ...S.flexRow, marginTop: 12 }, children: [
-		      /* @__PURE__ */ (0, import_jsx_runtime23.jsx)(NButton, { onClick: () => setShowRetired((v) => !v), children: (showRetired ? tr("收起") : tr("展开")) + tr("「已退场」（可恢复）") }),
-		      showRetired && retiredBusy ? /* @__PURE__ */ (0, import_jsx_runtime23.jsx)("span", { style: S.muted, children: tr("加载中…") }) : null,
-		      showRetired && !retiredBusy && retiredTotal > 0 ? /* @__PURE__ */ (0, import_jsx_runtime23.jsx)("span", { style: S.muted, children: tr("共") + retiredTotal + tr("条可恢复") }) : null
-		    ] }),
-		    showRetired ? /* @__PURE__ */ (0, import_jsx_runtime23.jsx)("div", { style: { marginTop: 8 }, children: retired.length === 0 ? /* @__PURE__ */ (0, import_jsx_runtime23.jsx)("p", { style: S.hint, children: retiredBusy ? " " : tr("没有已退场的记忆。") }) : /* @__PURE__ */ (0, import_jsx_runtime23.jsxs)("div", { children: [
-		      retired.map((m) => /* @__PURE__ */ (0, import_jsx_runtime23.jsxs)("div", { className: "dsh-mem-card", style: S.card, children: [
-		        /* @__PURE__ */ (0, import_jsx_runtime23.jsxs)("div", { style: S.cardHead, children: [
-		          /* @__PURE__ */ (0, import_jsx_runtime23.jsx)("span", { style: S.muted, children: tr(RETIRE_REASON_LABEL[m.retiredReason] || m.retiredReason) }),
-		          m.verdict ? /* @__PURE__ */ (0, import_jsx_runtime23.jsx)("span", { style: S.muted, children: tr("结论") + m.verdict }) : null,
-		          /* @__PURE__ */ (0, import_jsx_runtime23.jsx)("div", { style: S.grow }),
-		          /* @__PURE__ */ (0, import_jsx_runtime23.jsx)("span", { style: S.muted, children: fmtTime(m.retiredAt) }),
-		          /* @__PURE__ */ (0, import_jsx_runtime23.jsxs)(NButton, { disabled: retiredBusy, title: tr("恢复到检索面"), onClick: () => restoreRecords([m.id]), children: [
-		            tr("恢复"),
-		            " "
-		          ] })
+		            items,
+		            table,
+		            activeId: explorer.activeId,
+		            onPick: explorer.onPick,
+		            selected: sel,
+		            onToggle: toggleSel,
+		            disabled: writeDisabled,
+		            hiPriv,
+		            onChange: (m) => changeStatus([m.id], !m.retired),
+		            wing,
+		            empty: !loading && !error && !hasMore
+		          }
+		        ) : /* @__PURE__ */ (0, import_jsx_runtime24.jsxs)(import_jsx_runtime24.Fragment, { children: [
+		          items.length === 0 && !loading && !error ? /* @__PURE__ */ (0, import_jsx_runtime24.jsx)("p", { style: S.intro, children: tr("暂无记忆。对话几轮后，蒸馏管线会自动抽取记忆。") }) : items.map((m) => {
+		            const open = expandedId === m.id;
+		            const checked = sel.has(m.id);
+		            return /* @__PURE__ */ (0, import_jsx_runtime24.jsxs)(
+		              "div",
+		              {
+		                className: "dsh-mem-card dsh-mem-card-hover",
+		                style: { ...S.card, cursor: "pointer", ...checked ? { borderLeft: "3px solid var(--dsh-mem-danger)" } : null, ...m.retired ? { opacity: 0.62 } : null },
+		                onClick: () => {
+		                  setExpandedId(open ? null : m.id);
+		                },
+		                children: [
+		                  /* @__PURE__ */ (0, import_jsx_runtime24.jsxs)("div", { style: { ...S.cardHead, flexWrap: "wrap" }, children: [
+		                    /* @__PURE__ */ (0, import_jsx_runtime24.jsx)(
+		                      "input",
+		                      {
+		                        type: "checkbox",
+		                        checked,
+		                        style: { margin: 0, cursor: "pointer", flexShrink: 0 },
+		                        title: tr("选择"),
+		                        onClick: (e) => {
+		                          e.stopPropagation();
+		                        },
+		                        onChange: () => {
+		                          toggleSel(m.id);
+		                        }
+		                      }
+		                    ),
+		                    /* @__PURE__ */ (0, import_jsx_runtime24.jsx)("span", { className: tagClass(m.type), children: typeLabel(m.type) }),
+		                    m.hall ? /* @__PURE__ */ (0, import_jsx_runtime24.jsx)("span", { className: "dsh-mem-tag dsh-mem-tag-work-fact", children: "Wing · " + (wingCatalog?.find((h) => h.id === m.hall)?.label || m.hall) }) : null,
+		                    m.retired ? /* @__PURE__ */ (0, import_jsx_runtime24.jsx)(
+		                      "span",
+		                      {
+		                        title: tr("该记忆已退场（软删）：移出检索面但仍可恢复，并未真正删除"),
+		                        style: {
+		                          fontSize: 11,
+		                          padding: "1px 6px",
+		                          borderRadius: 999,
+		                          border: "1px solid var(--dsh-mem-danger)",
+		                          color: "var(--dsh-mem-danger)",
+		                          whiteSpace: "nowrap"
+		                        },
+		                        children: tr("已退场") + (m.retiredReason ? " · " + tr(RETIRE_REASON_LABEL[m.retiredReason] || m.retiredReason) : "")
+		                      }
+		                    ) : null,
+		                    /* @__PURE__ */ (0, import_jsx_runtime24.jsx)("span", { style: S.muted, children: tr("优先级") + m.priority }),
+		                    m.maturity ? /* @__PURE__ */ (0, import_jsx_runtime24.jsx)(
+		                      "span",
+		                      {
+		                        title: tr("成熟度（优先级 + 被用次数 + 新鲜度合成）：") + m.maturity,
+		                        style: {
+		                          fontSize: 11,
+		                          padding: "1px 6px",
+		                          borderRadius: 999,
+		                          whiteSpace: "nowrap",
+		                          border: "1px solid var(--dsh-mem-border)",
+		                          color: "var(--dsh-mem-text-2)"
+		                        },
+		                        children: m.maturity === "high" ? tr("成熟·高") : m.maturity === "mid" ? tr("成熟·中") : tr("成熟·低")
+		                      }
+		                    ) : null,
+		                    m.agingWeight != null ? /* @__PURE__ */ (0, import_jsx_runtime24.jsx)(
+		                      "span",
+		                      {
+		                        style: {
+		                          fontSize: 11,
+		                          padding: "1px 6px",
+		                          borderRadius: 999,
+		                          whiteSpace: "nowrap",
+		                          border: "1px solid " + (m.agingWeight <= 0.6 ? "var(--dsh-mem-danger)" : "var(--dsh-mem-border)"),
+		                          color: m.agingWeight <= 0.6 ? "var(--dsh-mem-danger)" : "var(--dsh-mem-text-2)"
+		                        },
+		                        title: tr("老化权重") + Math.round(m.agingWeight * 100) + tr("%(读路径衰减系数 max(0.5, 0.5^(Δ天/半衰期)));越低越老"),
+		                        children: tr("老化") + Math.round(m.agingWeight * 100) + "%"
+		                      }
+		                    ) : null,
+		                    m.usage ? /* @__PURE__ */ (0, import_jsx_runtime24.jsx)(
+		                      "span",
+		                      {
+		                        style: S.muted,
+		                        title: tr("召回使用") + m.usage.used + "/" + m.usage.attempts + tr("(进 topN 才算 used)") + (m.usage.lastUsedAt ? tr(";最近使用") + fmtTime(new Date(m.usage.lastUsedAt).toISOString()) : "") + (m.usage.lastAttemptAt ? tr(";最近尝试") + fmtTime(new Date(m.usage.lastAttemptAt).toISOString()) : ""),
+		                        children: tr("用") + m.usage.used + "/" + m.usage.attempts
+		                      }
+		                    ) : null,
+		                    /* @__PURE__ */ (0, import_jsx_runtime24.jsx)(
+		                      "span",
+		                      {
+		                        title: m.name && m.name.length > 0 ? tr("名称（名称蒸馏产物；投射文件的命名取它）：") + m.name : tr("尚未命名（名称蒸馏未产出）；投射回落 mem-") + m.id.slice(-8),
+		                        style: {
+		                          fontSize: 11,
+		                          padding: "1px 6px",
+		                          borderRadius: 999,
+		                          whiteSpace: "nowrap",
+		                          maxWidth: 220,
+		                          overflow: "hidden",
+		                          textOverflow: "ellipsis",
+		                          border: "1px solid " + (m.name && m.name.length > 0 ? "var(--dsh-mem-border)" : "var(--dsh-mem-danger)"),
+		                          color: m.name && m.name.length > 0 ? "var(--dsh-mem-text-2)" : "var(--dsh-mem-danger)"
+		                        },
+		                        children: tr("名称") + (m.name && m.name.length > 0 ? m.name : tr("未命名"))
+		                      }
+		                    ),
+		                    /* @__PURE__ */ (0, import_jsx_runtime24.jsx)(
+		                      "span",
+		                      {
+		                        title: m.scope === "workspace" ? tr("作用范围：指定工作区（仅归属工作区可见）") + (m.workspaceId ? "：" + m.workspaceId : "") : tr("作用范围：用户默认（global，任何工作区可见）"),
+		                        style: {
+		                          fontSize: 11,
+		                          padding: "1px 6px",
+		                          borderRadius: 999,
+		                          whiteSpace: "nowrap",
+		                          border: "1px solid var(--dsh-mem-border)",
+		                          color: "var(--dsh-mem-text-2)"
+		                        },
+		                        children: m.scope === "workspace" ? tr("工作区") : tr("用户默认")
+		                      }
+		                    ),
+		                    m.score !== null && m.score !== void 0 ? /* @__PURE__ */ (0, import_jsx_runtime24.jsx)("span", { style: S.muted, children: tr("相关度") + Number(m.score).toFixed(2) }) : null,
+		                    /* @__PURE__ */ (0, import_jsx_runtime24.jsx)("div", { style: S.grow }),
+		                    /* @__PURE__ */ (0, import_jsx_runtime24.jsx)("span", { style: S.muted, children: fmtTime(m.updatedAt) }),
+		                    m.retired ? /* @__PURE__ */ (0, import_jsx_runtime24.jsxs)(
+		                      NButton,
+		                      {
+		                        style: { padding: "0 7px", minWidth: 26, height: 26, fontSize: 12, color: "var(--dsh-mem-accent)" },
+		                        disabled: writeDisabled,
+		                        title: tr("恢复该记忆到检索面（可撤销退场）"),
+		                        onClick: (e) => {
+		                          e.stopPropagation();
+		                          changeStatus([m.id], false);
+		                        },
+		                        children: [
+		                          tr("恢复"),
+		                          " "
+		                        ]
+		                      }
+		                    ) : hiPriv ? /* @__PURE__ */ (0, import_jsx_runtime24.jsx)(
+		                      NButton,
+		                      {
+		                        style: { padding: "0 7px", minWidth: 26, height: 26, fontSize: 12, color: "var(--dsh-mem-danger)" },
+		                        disabled: writeDisabled,
+		                        title: tr("退场"),
+		                        onClick: (e) => {
+		                          e.stopPropagation();
+		                          changeStatus([m.id], true);
+		                        },
+		                        children: tr("退场")
+		                      }
+		                    ) : null
+		                  ] }),
+		                  /* @__PURE__ */ (0, import_jsx_runtime24.jsx)("div", { style: S.content, children: /* @__PURE__ */ (0, import_jsx_runtime24.jsx)(MarkdownBody, { text: m.content }) }),
+		                  open ? /* @__PURE__ */ (0, import_jsx_runtime24.jsx)("div", { style: S.detail, children: "id: " + m.id + "\n" + tr("名称:") + (m.name && m.name.length > 0 ? m.name : tr("（未命名，投射回落 mem-") + m.id.slice(-8) + "）") + "\n" + tr("情境:") + (m.scene || "-") + "\n" + // 关键词：预留的检索轴（待关键词蒸馏上线）。当前无产出方 ⇒ 通常为空；
+		                  // “空白字段”本身就是如实陈述，所以照显示，不做隐藏。
+		                  tr("关键词:") + (m.keywords && m.keywords.length > 0 ? m.keywords.join("，") : tr("（暂无 · 预留检索轴）")) + "\n" + tr("作用范围:") + (m.scope === "workspace" ? tr("指定工作区") + (m.workspaceId ? "：" + m.workspaceId : tr("（未记录路径）")) : tr("用户默认（global，任何工作区可见）")) + "\n" + tr("版本: v") + m.version + tr("（去重合并次数") + m.version + "）\n" + tr("创建:") + fmtTime(m.createdAt) + "\n" + tr("活跃时间:") + (m.timestamps && m.timestamps.length > 0 ? m.timestamps.map(fmtTime).join(" → ") : "-") + "\n" + (m.sourceAnchors && m.sourceAnchors.length > 0 ? tr("来源锚点:") + m.sourceAnchors.join(", ") : tr("来源锚点: -")) }) : null
+		                ]
+		              },
+		              m.id
+		            );
+		          }),
+		          /* @__PURE__ */ (0, import_jsx_runtime24.jsxs)("div", { style: { ...S.flexRow, marginTop: 12 }, children: [
+		            /* @__PURE__ */ (0, import_jsx_runtime24.jsx)(NButton, { onClick: () => setShowRetired((v) => !v), children: (showRetired ? tr("收起") : tr("展开")) + tr("「已退场」（可恢复）") }),
+		            showRetired && retiredBusy ? /* @__PURE__ */ (0, import_jsx_runtime24.jsx)("span", { style: S.muted, children: tr("加载中…") }) : null,
+		            showRetired && !retiredBusy && retiredTotal > 0 ? /* @__PURE__ */ (0, import_jsx_runtime24.jsx)("span", { style: S.muted, children: tr("共") + retiredTotal + tr("条可恢复") }) : null
+		          ] }),
+		          showRetired ? /* @__PURE__ */ (0, import_jsx_runtime24.jsx)("div", { style: { marginTop: 8 }, children: retired.length === 0 ? /* @__PURE__ */ (0, import_jsx_runtime24.jsx)("p", { style: S.hint, children: retiredBusy ? " " : tr("没有已退场的记忆。") }) : /* @__PURE__ */ (0, import_jsx_runtime24.jsxs)("div", { children: [
+		            retired.map((m) => /* @__PURE__ */ (0, import_jsx_runtime24.jsxs)("div", { className: "dsh-mem-card", style: S.card, children: [
+		              /* @__PURE__ */ (0, import_jsx_runtime24.jsxs)("div", { style: S.cardHead, children: [
+		                /* @__PURE__ */ (0, import_jsx_runtime24.jsx)("span", { style: S.muted, children: tr(RETIRE_REASON_LABEL[m.retiredReason] || m.retiredReason) }),
+		                m.verdict ? /* @__PURE__ */ (0, import_jsx_runtime24.jsx)("span", { style: S.muted, children: tr("结论") + m.verdict }) : null,
+		                /* @__PURE__ */ (0, import_jsx_runtime24.jsx)("div", { style: S.grow }),
+		                /* @__PURE__ */ (0, import_jsx_runtime24.jsx)("span", { style: S.muted, children: fmtTime(m.retiredAt) }),
+		                /* @__PURE__ */ (0, import_jsx_runtime24.jsxs)(NButton, { disabled: retiredBusy || writeDisabled, title: tr("恢复到检索面"), onClick: () => changeStatus([m.id], false), children: [
+		                  tr("恢复"),
+		                  " "
+		                ] })
+		              ] }),
+		              /* @__PURE__ */ (0, import_jsx_runtime24.jsx)("div", { style: S.content, children: /* @__PURE__ */ (0, import_jsx_runtime24.jsx)(MarkdownBody, { text: m.content }) })
+		            ] }, m.id)),
+		            retiredTotal > retired.length ? /* @__PURE__ */ (0, import_jsx_runtime24.jsx)("p", { style: S.hint, children: tr("共") + retiredTotal + tr("条，此处显示") + retired.length + tr("条") }) : null
+		          ] }) }) : null
 		        ] }),
-		        /* @__PURE__ */ (0, import_jsx_runtime23.jsx)("div", { style: S.content, children: /* @__PURE__ */ (0, import_jsx_runtime23.jsx)(MarkdownBody, { text: m.content }) })
-		      ] }, m.id)),
-		      retiredTotal > retired.length ? /* @__PURE__ */ (0, import_jsx_runtime23.jsx)("p", { style: S.hint, children: tr("共") + retiredTotal + tr("条，此处显示") + retired.length + tr("条") }) : null
-		    ] }) }) : null,
-		    hasMore ? /* @__PURE__ */ (0, import_jsx_runtime23.jsxs)("div", { style: S.flexRow, children: [
-		      /* @__PURE__ */ (0, import_jsx_runtime23.jsx)("div", { style: S.grow }),
-		      /* @__PURE__ */ (0, import_jsx_runtime23.jsx)(
-		        NButton,
-		        {
-		          disabled: loading,
-		          onClick: () => {
-		            if (!loading) fetchPage(last, items.length, true);
-		          },
-		          children: loading ? tr("加载中…") : tr("加载更多")
-		        }
-		      )
-		    ] }) : null
+		        hasMore ? /* @__PURE__ */ (0, import_jsx_runtime24.jsxs)("div", { style: S.flexRow, children: [
+		          /* @__PURE__ */ (0, import_jsx_runtime24.jsx)("div", { style: S.grow }),
+		          /* @__PURE__ */ (0, import_jsx_runtime24.jsx)(
+		            NButton,
+		            {
+		              disabled: loading || writing,
+		              onClick: () => {
+		                if (!loading) fetchPage(last, items.length, true);
+		              },
+		              children: loading ? tr("加载中…") : tr("加载更多")
+		            }
+		          )
+		        ] }) : null
+		      ] })
+		    ] }),
+		    explorer?.detail(active, active ? wing(active) : void 0)
 		  ] });
 		}
 		function WingMultiSelect(props) {
-		  const [open, setOpen] = (0, import_react25.useState)(false);
-		  const wrapRef = (0, import_react25.useRef)(null);
-		  (0, import_react25.useEffect)(() => {
+		  const [open, setOpen] = (0, import_react26.useState)(false);
+		  const wrapRef = (0, import_react26.useRef)(null);
+		  (0, import_react26.useEffect)(() => {
 		    if (!open) return;
 		    const onDown = (e) => {
 		      if (wrapRef.current && !wrapRef.current.contains(e.target)) setOpen(false);
@@ -47251,8 +47727,8 @@ var __create = Object.create;
 		  const toggle = (id) => {
 		    props.onChange(props.selected.includes(id) ? props.selected.filter((x) => x !== id) : [...props.selected, id]);
 		  };
-		  return /* @__PURE__ */ (0, import_jsx_runtime23.jsxs)("div", { ref: wrapRef, style: { position: "relative", maxWidth: 150 }, children: [
-		    /* @__PURE__ */ (0, import_jsx_runtime23.jsxs)(
+		  return /* @__PURE__ */ (0, import_jsx_runtime24.jsxs)("div", { ref: wrapRef, style: { position: "relative", maxWidth: 150 }, children: [
+		    /* @__PURE__ */ (0, import_jsx_runtime24.jsxs)(
 		      "button",
 		      {
 		        type: "button",
@@ -47261,31 +47737,31 @@ var __create = Object.create;
 		        "aria-expanded": open,
 		        onClick: () => setOpen(!open),
 		        children: [
-		          /* @__PURE__ */ (0, import_jsx_runtime23.jsx)("span", { className: "dsh-mem-select-label", title: summary, children: summary }),
-		          /* @__PURE__ */ (0, import_jsx_runtime23.jsx)("span", { className: "dsh-mem-sel-chev" + (open ? " dsh-mem-sel-chev-open" : "") })
+		          /* @__PURE__ */ (0, import_jsx_runtime24.jsx)("span", { className: "dsh-mem-select-label", title: summary, children: summary }),
+		          /* @__PURE__ */ (0, import_jsx_runtime24.jsx)("span", { className: "dsh-mem-sel-chev" + (open ? " dsh-mem-sel-chev-open" : "") })
 		        ]
 		      }
 		    ),
-		    open ? /* @__PURE__ */ (0, import_jsx_runtime23.jsxs)("div", { className: "dsh-mem-pop", role: "listbox", style: { left: 0, right: "auto", minWidth: 150 }, children: [
-		      props.options.length === 0 ? /* @__PURE__ */ (0, import_jsx_runtime23.jsx)("div", { className: "dsh-mem-pop-empty", children: tr("暂无可筛 Hall") }) : null,
+		    open ? /* @__PURE__ */ (0, import_jsx_runtime24.jsxs)("div", { className: "dsh-mem-pop", role: "listbox", style: { left: 0, right: "auto", minWidth: 150 }, children: [
+		      props.options.length === 0 ? /* @__PURE__ */ (0, import_jsx_runtime24.jsx)("div", { className: "dsh-mem-pop-empty", children: tr("暂无可筛 Hall") }) : null,
 		      props.options.map((o) => {
 		        const active = props.selected.includes(o.id);
-		        return /* @__PURE__ */ (0, import_jsx_runtime23.jsxs)("button", { type: "button", className: "dsh-mem-pop-opt", onClick: () => toggle(o.id), "aria-selected": active, children: [
-		          /* @__PURE__ */ (0, import_jsx_runtime23.jsx)("span", { className: "dsh-mem-pop-check", children: active ? "✓" : "" }),
-		          /* @__PURE__ */ (0, import_jsx_runtime23.jsx)("span", { className: "dsh-mem-pop-label", children: o.label })
+		        return /* @__PURE__ */ (0, import_jsx_runtime24.jsxs)("button", { type: "button", className: "dsh-mem-pop-opt", onClick: () => toggle(o.id), "aria-selected": active, children: [
+		          /* @__PURE__ */ (0, import_jsx_runtime24.jsx)("span", { className: "dsh-mem-pop-check", children: active ? "✓" : "" }),
+		          /* @__PURE__ */ (0, import_jsx_runtime24.jsx)("span", { className: "dsh-mem-pop-label", children: o.label })
 		        ] }, o.id);
 		      }),
-		      props.selected.length > 0 ? /* @__PURE__ */ (0, import_jsx_runtime23.jsxs)("button", { type: "button", className: "dsh-mem-pop-opt", onClick: () => props.onChange([]), children: [
-		        /* @__PURE__ */ (0, import_jsx_runtime23.jsx)("span", { className: "dsh-mem-pop-check" }),
-		        /* @__PURE__ */ (0, import_jsx_runtime23.jsx)("span", { className: "dsh-mem-pop-label", children: tr("清除筛选") })
+		      props.selected.length > 0 ? /* @__PURE__ */ (0, import_jsx_runtime24.jsxs)("button", { type: "button", className: "dsh-mem-pop-opt", onClick: () => props.onChange([]), children: [
+		        /* @__PURE__ */ (0, import_jsx_runtime24.jsx)("span", { className: "dsh-mem-pop-check" }),
+		        /* @__PURE__ */ (0, import_jsx_runtime24.jsx)("span", { className: "dsh-mem-pop-label", children: tr("清除筛选") })
 		      ] }) : null
 		    ] }) : null
 		  ] });
 		}
 		
 		// client/src/tabs/RoomsTab.tsx
-		var import_react26 = require("react");
-		var import_jsx_runtime24 = require("react/jsx-runtime");
+		var import_react27 = require("react");
+		var import_jsx_runtime25 = require("react/jsx-runtime");
 		function majorOf(slug) {
 		  const i = slug.indexOf("/");
 		  return i === -1 ? slug : slug.slice(0, i);
@@ -47314,26 +47790,26 @@ var __create = Object.create;
 		};
 		function RoomsTab(props) {
 		  const rpc = props.rpc;
-		  const [registry, setRegistry] = (0, import_react26.useState)([]);
-		  const [rooms, setRooms] = (0, import_react26.useState)([]);
-		  const [orphanCount, setOrphanCount] = (0, import_react26.useState)(0);
-		  const [busy, setBusy] = (0, import_react26.useState)(false);
-		  const [msg, setMsg] = (0, import_react26.useState)(null);
-		  const [error, setError] = (0, import_react26.useState)(null);
-		  const [hiPriv, setHiPriv] = (0, import_react26.useState)(false);
-		  const [hiPrivBusy, setHiPrivBusy] = (0, import_react26.useState)(false);
-		  const [regSlug, setRegSlug] = (0, import_react26.useState)("");
-		  const [regLabel, setRegLabel] = (0, import_react26.useState)("");
-		  const [regDesc, setRegDesc] = (0, import_react26.useState)("");
-		  const [form, setForm] = (0, import_react26.useState)(null);
-		  const [preview, setPreview] = (0, import_react26.useState)(null);
-		  const [grownOpen, setGrownOpen] = (0, import_react26.useState)(false);
-		  const [dragOverHall, setDragOverHall] = (0, import_react26.useState)(null);
-		  const [picking, setPicking] = (0, import_react26.useState)(null);
-		  const [editing, setEditing] = (0, import_react26.useState)(null);
-		  const [expandedRooms, setExpandedRooms] = (0, import_react26.useState)(/* @__PURE__ */ new Set());
-		  const [roomRecords, setRoomRecords] = (0, import_react26.useState)({});
-		  const [expandedHalls, setExpandedHalls] = (0, import_react26.useState)(() => {
+		  const [registry, setRegistry] = (0, import_react27.useState)([]);
+		  const [rooms, setRooms] = (0, import_react27.useState)([]);
+		  const [orphanCount, setOrphanCount] = (0, import_react27.useState)(0);
+		  const [busy, setBusy] = (0, import_react27.useState)(false);
+		  const [msg, setMsg] = (0, import_react27.useState)(null);
+		  const [error, setError] = (0, import_react27.useState)(null);
+		  const [hiPriv, setHiPriv] = (0, import_react27.useState)(false);
+		  const [hiPrivBusy, setHiPrivBusy] = (0, import_react27.useState)(false);
+		  const [regSlug, setRegSlug] = (0, import_react27.useState)("");
+		  const [regLabel, setRegLabel] = (0, import_react27.useState)("");
+		  const [regDesc, setRegDesc] = (0, import_react27.useState)("");
+		  const [form, setForm] = (0, import_react27.useState)(null);
+		  const [preview, setPreview] = (0, import_react27.useState)(null);
+		  const [grownOpen, setGrownOpen] = (0, import_react27.useState)(false);
+		  const [dragOverHall, setDragOverHall] = (0, import_react27.useState)(null);
+		  const [picking, setPicking] = (0, import_react27.useState)(null);
+		  const [editing, setEditing] = (0, import_react27.useState)(null);
+		  const [expandedRooms, setExpandedRooms] = (0, import_react27.useState)(/* @__PURE__ */ new Set());
+		  const [roomRecords, setRoomRecords] = (0, import_react27.useState)({});
+		  const [expandedHalls, setExpandedHalls] = (0, import_react27.useState)(() => {
 		    try {
 		      const v = window.localStorage.getItem("dsh.memory.halls.open");
 		      return v ? new Set(JSON.parse(v)) : /* @__PURE__ */ new Set();
@@ -47341,9 +47817,9 @@ var __create = Object.create;
 		      return /* @__PURE__ */ new Set();
 		    }
 		  });
-		  const [filter, setFilter] = (0, import_react26.useState)("");
-		  const dragRef = (0, import_react26.useRef)(null);
-		  const [ghost, setGhost] = (0, import_react26.useState)(null);
+		  const [filter, setFilter] = (0, import_react27.useState)("");
+		  const dragRef = (0, import_react27.useRef)(null);
+		  const [ghost, setGhost] = (0, import_react27.useState)(null);
 		  const onDragLabelDown = (ev, slug) => {
 		    if (!hiPriv || busy || ev.button !== 0) return;
 		    ev.currentTarget.setPointerCapture(ev.pointerId);
@@ -47368,7 +47844,7 @@ var __create = Object.create;
 		    setDragOverHall(null);
 		    if (hall) beginReclass(d.from, hall);
 		  };
-		  const loadAll = (0, import_react26.useCallback)(() => {
+		  const loadAll = (0, import_react27.useCallback)(() => {
 		    rpc("dsh-memory/rooms-get", {}).then((r) => {
 		      if (r && r.ok) {
 		        setRooms(r.value.rooms ?? []);
@@ -47377,13 +47853,13 @@ var __create = Object.create;
 		      }
 		    }).catch(() => void 0);
 		  }, [rpc]);
-		  const loadHiPriv = (0, import_react26.useCallback)(() => {
+		  const loadHiPriv = (0, import_react27.useCallback)(() => {
 		    rpc("dsh-memory/settings-get", {}).then((r) => {
 		      if (r && r.ok && r.value) setHiPriv(!!r.value.settings.memoryMutate);
 		    }).catch(() => {
 		    });
 		  }, [rpc]);
-		  (0, import_react26.useEffect)(() => {
+		  (0, import_react27.useEffect)(() => {
 		    loadAll();
 		    loadHiPriv();
 		  }, [loadAll, loadHiPriv]);
@@ -47538,7 +48014,7 @@ var __create = Object.create;
 		    if (r.value.csv) downloadCsv(r.value.csv, `dsh-memory-room-${slug.replace(/\//g, "-")}-records.csv`);
 		    else setError(tr("导出为空"));
 		  });
-		  const groups = (0, import_react26.useMemo)(() => {
+		  const groups = (0, import_react27.useMemo)(() => {
 		    const countOf = new Map(rooms.map((r) => [r.room, r.count]));
 		    const byHall = /* @__PURE__ */ new Map();
 		    for (const e of registry) {
@@ -47555,7 +48031,7 @@ var __create = Object.create;
 		      total: entries.reduce((s2, e) => s2 + (countOf.get(e.slug) ?? 0), 0)
 		    })).sort((a, b) => a.hall.localeCompare(b.hall));
 		  }, [registry, rooms]);
-		  const grownOnly = (0, import_react26.useMemo)(() => rooms.filter((r) => !registry.some((e) => e.slug === r.room)), [rooms, registry]);
+		  const grownOnly = (0, import_react27.useMemo)(() => rooms.filter((r) => !registry.some((e) => e.slug === r.room)), [rooms, registry]);
 		  const persistHalls = (next) => {
 		    try {
 		      window.localStorage.setItem("dsh.memory.halls.open", JSON.stringify([...next]));
@@ -47575,7 +48051,7 @@ var __create = Object.create;
 		    persistHalls(next);
 		  };
 		  const normFilter = filter.trim().toLowerCase();
-		  const visibleGroups = (0, import_react26.useMemo)(() => {
+		  const visibleGroups = (0, import_react27.useMemo)(() => {
 		    if (!normFilter) return groups;
 		    return groups.map((g) => {
 		      const hallHit = g.hall.toLowerCase().includes(normFilter) || (g.label ?? "").toLowerCase().includes(normFilter);
@@ -47585,15 +48061,15 @@ var __create = Object.create;
 		      return { ...g, entries };
 		    }).filter((g) => g.entries.length > 0);
 		  }, [groups, normFilter]);
-		  const visibleGrown = (0, import_react26.useMemo)(
+		  const visibleGrown = (0, import_react27.useMemo)(
 		    () => normFilter ? grownOnly.filter((r) => r.room.toLowerCase().includes(normFilter)) : grownOnly,
 		    [grownOnly, normFilter]
 		  );
-		  return /* @__PURE__ */ (0, import_jsx_runtime24.jsxs)("div", { children: [
-		    /* @__PURE__ */ (0, import_jsx_runtime24.jsxs)("div", { style: { ...S.flexRow, marginBottom: 8 }, children: [
-		      /* @__PURE__ */ (0, import_jsx_runtime24.jsx)("span", { style: S.muted, children: tr("Hall = Room 大类 · 大类上限 200,小类「大类/小类」细分不占额度 · 与 Wing(域)筛选无关") }),
-		      /* @__PURE__ */ (0, import_jsx_runtime24.jsx)("div", { style: S.grow }),
-		      /* @__PURE__ */ (0, import_jsx_runtime24.jsx)(
+		  return /* @__PURE__ */ (0, import_jsx_runtime25.jsxs)("div", { children: [
+		    /* @__PURE__ */ (0, import_jsx_runtime25.jsxs)("div", { style: { ...S.flexRow, marginBottom: 8 }, children: [
+		      /* @__PURE__ */ (0, import_jsx_runtime25.jsx)("span", { style: S.muted, children: tr("Hall = Room 大类 · 大类上限 200,小类「大类/小类」细分不占额度 · 与 Wing(域)筛选无关") }),
+		      /* @__PURE__ */ (0, import_jsx_runtime25.jsx)("div", { style: S.grow }),
+		      /* @__PURE__ */ (0, import_jsx_runtime25.jsx)(
 		        "button",
 		        {
 		          type: "button",
@@ -47610,7 +48086,7 @@ var __create = Object.create;
 		          children: tr("导出词表")
 		        }
 		      ),
-		      /* @__PURE__ */ (0, import_jsx_runtime24.jsxs)(
+		      /* @__PURE__ */ (0, import_jsx_runtime25.jsxs)(
 		        "button",
 		        {
 		          type: "button",
@@ -47631,7 +48107,7 @@ var __create = Object.create;
 		          ]
 		        }
 		      ),
-		      /* @__PURE__ */ (0, import_jsx_runtime24.jsx)(
+		      /* @__PURE__ */ (0, import_jsx_runtime25.jsx)(
 		        "button",
 		        {
 		          type: "button",
@@ -47646,10 +48122,10 @@ var __create = Object.create;
 		          children: hiPriv ? tr("高权限:开") : tr("高权限:关")
 		        }
 		      ),
-		      /* @__PURE__ */ (0, import_jsx_runtime24.jsx)("button", { type: "button", style: btn, onClick: loadAll, title: tr("重拉注册表与计数"), children: tr("刷新") })
+		      /* @__PURE__ */ (0, import_jsx_runtime25.jsx)("button", { type: "button", style: btn, onClick: loadAll, title: tr("重拉注册表与计数"), children: tr("刷新") })
 		    ] }),
-		    /* @__PURE__ */ (0, import_jsx_runtime24.jsxs)("div", { style: { display: "flex", gap: 6, alignItems: "center", marginBottom: 8, flexWrap: "wrap" }, children: [
-		      /* @__PURE__ */ (0, import_jsx_runtime24.jsx)(
+		    /* @__PURE__ */ (0, import_jsx_runtime25.jsxs)("div", { style: { display: "flex", gap: 6, alignItems: "center", marginBottom: 8, flexWrap: "wrap" }, children: [
+		      /* @__PURE__ */ (0, import_jsx_runtime25.jsx)(
 		        "input",
 		        {
 		          value: filter,
@@ -47658,14 +48134,14 @@ var __create = Object.create;
 		          style: { ...S.input, width: 250, fontSize: 12 }
 		        }
 		      ),
-		      filter ? /* @__PURE__ */ (0, import_jsx_runtime24.jsx)("button", { type: "button", style: btn, onClick: () => setFilter(""), children: tr("清除") }) : null,
-		      /* @__PURE__ */ (0, import_jsx_runtime24.jsx)("span", { style: S.muted, children: tr("匹配 {p1} room / {p2} hall", { p1: visibleGroups.reduce((s2, g) => s2 + g.entries.length, 0), p2: visibleGroups.length }) }),
-		      /* @__PURE__ */ (0, import_jsx_runtime24.jsx)("div", { style: S.grow }),
-		      /* @__PURE__ */ (0, import_jsx_runtime24.jsx)("button", { type: "button", style: btn, title: tr("展开全部 hall 的子 room"), onClick: () => setAllHalls(true), children: tr("展开全部") }),
-		      /* @__PURE__ */ (0, import_jsx_runtime24.jsx)("button", { type: "button", style: btn, title: tr("收起全部 hall(只留 hall 头)"), onClick: () => setAllHalls(false), children: tr("收起全部") })
+		      filter ? /* @__PURE__ */ (0, import_jsx_runtime25.jsx)("button", { type: "button", style: btn, onClick: () => setFilter(""), children: tr("清除") }) : null,
+		      /* @__PURE__ */ (0, import_jsx_runtime25.jsx)("span", { style: S.muted, children: tr("匹配 {p1} room / {p2} hall", { p1: visibleGroups.reduce((s2, g) => s2 + g.entries.length, 0), p2: visibleGroups.length }) }),
+		      /* @__PURE__ */ (0, import_jsx_runtime25.jsx)("div", { style: S.grow }),
+		      /* @__PURE__ */ (0, import_jsx_runtime25.jsx)("button", { type: "button", style: btn, title: tr("展开全部 hall 的子 room"), onClick: () => setAllHalls(true), children: tr("展开全部") }),
+		      /* @__PURE__ */ (0, import_jsx_runtime25.jsx)("button", { type: "button", style: btn, title: tr("收起全部 hall(只留 hall 头)"), onClick: () => setAllHalls(false), children: tr("收起全部") })
 		    ] }),
-		    /* @__PURE__ */ (0, import_jsx_runtime24.jsxs)("div", { style: { display: "flex", flexWrap: "wrap", gap: 6, alignItems: "center", marginBottom: 10 }, children: [
-		      /* @__PURE__ */ (0, import_jsx_runtime24.jsx)(
+		    /* @__PURE__ */ (0, import_jsx_runtime25.jsxs)("div", { style: { display: "flex", flexWrap: "wrap", gap: 6, alignItems: "center", marginBottom: 10 }, children: [
+		      /* @__PURE__ */ (0, import_jsx_runtime25.jsx)(
 		        "input",
 		        {
 		          value: regSlug,
@@ -47675,7 +48151,7 @@ var __create = Object.create;
 		          style: { ...S.input, width: 210, fontSize: 12 }
 		        }
 		      ),
-		      /* @__PURE__ */ (0, import_jsx_runtime24.jsx)(
+		      /* @__PURE__ */ (0, import_jsx_runtime25.jsx)(
 		        "input",
 		        {
 		          value: regLabel,
@@ -47685,7 +48161,7 @@ var __create = Object.create;
 		          style: { ...S.input, width: 110, fontSize: 12 }
 		        }
 		      ),
-		      /* @__PURE__ */ (0, import_jsx_runtime24.jsx)(
+		      /* @__PURE__ */ (0, import_jsx_runtime25.jsx)(
 		        "input",
 		        {
 		          value: regDesc,
@@ -47695,7 +48171,7 @@ var __create = Object.create;
 		          style: { ...S.input, width: 170, fontSize: 12 }
 		        }
 		      ),
-		      /* @__PURE__ */ (0, import_jsx_runtime24.jsx)(
+		      /* @__PURE__ */ (0, import_jsx_runtime25.jsx)(
 		        "button",
 		        {
 		          type: "button",
@@ -47705,27 +48181,27 @@ var __create = Object.create;
 		          children: tr("注册")
 		        }
 		      ),
-		      !hiPriv && /* @__PURE__ */ (0, import_jsx_runtime24.jsx)("span", { style: S.muted, children: tr("管理操作需先开启高权限模式") })
+		      !hiPriv && /* @__PURE__ */ (0, import_jsx_runtime25.jsx)("span", { style: S.muted, children: tr("管理操作需先开启高权限模式") })
 		    ] }),
-		    editing ? /* @__PURE__ */ (0, import_jsx_runtime24.jsxs)("div", { style: { position: "sticky", top: 0, zIndex: 5, background: "var(--dsh-mem-bg-inset)", display: "flex", alignItems: "center", gap: 6, marginBottom: 8, flexWrap: "wrap", padding: "6px 8px", border: "1px solid var(--dsh-mem-accent)", borderRadius: 8 }, children: [
-		      /* @__PURE__ */ (0, import_jsx_runtime24.jsxs)("span", { style: S.muted, children: [
+		    editing ? /* @__PURE__ */ (0, import_jsx_runtime25.jsxs)("div", { style: { position: "sticky", top: 0, zIndex: 5, background: "var(--dsh-mem-bg-inset)", display: "flex", alignItems: "center", gap: 6, marginBottom: 8, flexWrap: "wrap", padding: "6px 8px", border: "1px solid var(--dsh-mem-accent)", borderRadius: 8 }, children: [
+		      /* @__PURE__ */ (0, import_jsx_runtime25.jsxs)("span", { style: S.muted, children: [
 		        tr("编辑"),
 		        " ",
 		        editing.slug
 		      ] }),
-		      /* @__PURE__ */ (0, import_jsx_runtime24.jsx)("input", { value: editing.label, onChange: (ev) => setEditing({ ...editing, label: ev.target.value }), placeholder: tr("显示名(可中文)"), disabled: busy, style: { ...S.input, width: 140, fontSize: 12 } }),
-		      /* @__PURE__ */ (0, import_jsx_runtime24.jsx)("input", { value: editing.description, onChange: (ev) => setEditing({ ...editing, description: ev.target.value }), placeholder: tr("归类说明(喂标注器)"), disabled: busy, style: { ...S.input, width: 200, fontSize: 12 } }),
-		      /* @__PURE__ */ (0, import_jsx_runtime24.jsx)("button", { type: "button", disabled: busy, onClick: saveEditing, style: { ...btn, color: "var(--dsh-mem-accent)", borderColor: "var(--dsh-mem-accent)" }, children: tr("保存") }),
-		      /* @__PURE__ */ (0, import_jsx_runtime24.jsx)("button", { type: "button", disabled: busy, onClick: () => setEditing(null), style: btn, children: tr("取消") })
+		      /* @__PURE__ */ (0, import_jsx_runtime25.jsx)("input", { value: editing.label, onChange: (ev) => setEditing({ ...editing, label: ev.target.value }), placeholder: tr("显示名(可中文)"), disabled: busy, style: { ...S.input, width: 140, fontSize: 12 } }),
+		      /* @__PURE__ */ (0, import_jsx_runtime25.jsx)("input", { value: editing.description, onChange: (ev) => setEditing({ ...editing, description: ev.target.value }), placeholder: tr("归类说明(喂标注器)"), disabled: busy, style: { ...S.input, width: 200, fontSize: 12 } }),
+		      /* @__PURE__ */ (0, import_jsx_runtime25.jsx)("button", { type: "button", disabled: busy, onClick: saveEditing, style: { ...btn, color: "var(--dsh-mem-accent)", borderColor: "var(--dsh-mem-accent)" }, children: tr("保存") }),
+		      /* @__PURE__ */ (0, import_jsx_runtime25.jsx)("button", { type: "button", disabled: busy, onClick: () => setEditing(null), style: btn, children: tr("取消") })
 		    ] }) : null,
-		    form ? /* @__PURE__ */ (0, import_jsx_runtime24.jsxs)("div", { style: { position: "sticky", top: 0, zIndex: 5, background: "var(--dsh-mem-bg-inset)", display: "flex", alignItems: "center", gap: 6, marginBottom: 8, flexWrap: "wrap", padding: "6px 8px", border: "1px solid var(--dsh-mem-accent)", borderRadius: 8 }, children: [
-		      /* @__PURE__ */ (0, import_jsx_runtime24.jsxs)("span", { style: S.muted, children: [
+		    form ? /* @__PURE__ */ (0, import_jsx_runtime25.jsxs)("div", { style: { position: "sticky", top: 0, zIndex: 5, background: "var(--dsh-mem-bg-inset)", display: "flex", alignItems: "center", gap: 6, marginBottom: 8, flexWrap: "wrap", padding: "6px 8px", border: "1px solid var(--dsh-mem-accent)", borderRadius: 8 }, children: [
+		      /* @__PURE__ */ (0, import_jsx_runtime25.jsxs)("span", { style: S.muted, children: [
 		        form.action === "merge" ? tr("合并") : tr("归类/改名"),
 		        " ",
 		        form.from,
 		        " →"
 		      ] }),
-		      /* @__PURE__ */ (0, import_jsx_runtime24.jsx)(
+		      /* @__PURE__ */ (0, import_jsx_runtime25.jsx)(
 		        "input",
 		        {
 		          value: form.to,
@@ -47735,7 +48211,7 @@ var __create = Object.create;
 		          style: { ...S.input, width: 190, fontSize: 12 }
 		        }
 		      ),
-		      form.action === "rename" ? /* @__PURE__ */ (0, import_jsx_runtime24.jsx)("span", { style: { display: "inline-flex", gap: 4, flexWrap: "wrap" }, children: groups.filter((gg) => gg.hall !== majorOf(form.from)).map((gg) => /* @__PURE__ */ (0, import_jsx_runtime24.jsx)(
+		      form.action === "rename" ? /* @__PURE__ */ (0, import_jsx_runtime25.jsx)("span", { style: { display: "inline-flex", gap: 4, flexWrap: "wrap" }, children: groups.filter((gg) => gg.hall !== majorOf(form.from)).map((gg) => /* @__PURE__ */ (0, import_jsx_runtime25.jsx)(
 		        "button",
 		        {
 		          type: "button",
@@ -47746,32 +48222,32 @@ var __create = Object.create;
 		        },
 		        gg.hall
 		      )) }) : null,
-		      /* @__PURE__ */ (0, import_jsx_runtime24.jsx)("button", { type: "button", disabled: busy, onClick: () => previewMerge(), style: { ...btn, color: "var(--dsh-mem-accent)", borderColor: "var(--dsh-mem-accent)" }, children: tr("预览") }),
-		      /* @__PURE__ */ (0, import_jsx_runtime24.jsx)("button", { type: "button", disabled: busy, onClick: () => {
+		      /* @__PURE__ */ (0, import_jsx_runtime25.jsx)("button", { type: "button", disabled: busy, onClick: () => previewMerge(), style: { ...btn, color: "var(--dsh-mem-accent)", borderColor: "var(--dsh-mem-accent)" }, children: tr("预览") }),
+		      /* @__PURE__ */ (0, import_jsx_runtime25.jsx)("button", { type: "button", disabled: busy, onClick: () => {
 		        setForm(null);
 		        setPreview(null);
 		        setPicking(null);
 		      }, style: btn, children: tr("取消") }),
-		      picking ? /* @__PURE__ */ (0, import_jsx_runtime24.jsx)("span", { style: S.muted, children: tr("挑选中:点击目标 hall 头完成归类") }) : null,
-		      /* @__PURE__ */ (0, import_jsx_runtime24.jsx)("span", { style: S.muted, children: tr("与反刍并发会互相覆盖,请在反刍空闲时执行。") })
+		      picking ? /* @__PURE__ */ (0, import_jsx_runtime25.jsx)("span", { style: S.muted, children: tr("挑选中:点击目标 hall 头完成归类") }) : null,
+		      /* @__PURE__ */ (0, import_jsx_runtime25.jsx)("span", { style: S.muted, children: tr("与反刍并发会互相覆盖,请在反刍空闲时执行。") })
 		    ] }) : null,
-		    preview ? /* @__PURE__ */ (0, import_jsx_runtime24.jsxs)("div", { style: { position: "sticky", top: 0, zIndex: 5, background: "var(--dsh-mem-bg-inset)", marginBottom: 8, padding: "6px 8px", border: "1px solid var(--dsh-mem-danger)", borderRadius: 8, fontSize: 12 }, children: [
-		      /* @__PURE__ */ (0, import_jsx_runtime24.jsx)("div", { children: preview.notice }),
-		      /* @__PURE__ */ (0, import_jsx_runtime24.jsxs)("div", { style: { display: "flex", gap: 6, marginTop: 4 }, children: [
-		        /* @__PURE__ */ (0, import_jsx_runtime24.jsxs)("button", { type: "button", disabled: busy, onClick: execMerge, style: { ...btn, color: "var(--dsh-mem-danger)", borderColor: "var(--dsh-mem-danger)" }, children: [
+		    preview ? /* @__PURE__ */ (0, import_jsx_runtime25.jsxs)("div", { style: { position: "sticky", top: 0, zIndex: 5, background: "var(--dsh-mem-bg-inset)", marginBottom: 8, padding: "6px 8px", border: "1px solid var(--dsh-mem-danger)", borderRadius: 8, fontSize: 12 }, children: [
+		      /* @__PURE__ */ (0, import_jsx_runtime25.jsx)("div", { children: preview.notice }),
+		      /* @__PURE__ */ (0, import_jsx_runtime25.jsxs)("div", { style: { display: "flex", gap: 6, marginTop: 4 }, children: [
+		        /* @__PURE__ */ (0, import_jsx_runtime25.jsxs)("button", { type: "button", disabled: busy, onClick: execMerge, style: { ...btn, color: "var(--dsh-mem-danger)", borderColor: "var(--dsh-mem-danger)" }, children: [
 		          tr("确认执行"),
 		          preview.action === "merge" ? tr("合并") : tr("归类/改名")
 		        ] }),
-		        /* @__PURE__ */ (0, import_jsx_runtime24.jsx)("button", { type: "button", disabled: busy, onClick: () => setPreview(null), style: btn, children: tr("再改改") })
+		        /* @__PURE__ */ (0, import_jsx_runtime25.jsx)("button", { type: "button", disabled: busy, onClick: () => setPreview(null), style: btn, children: tr("再改改") })
 		      ] })
 		    ] }) : null,
-		    msg ? /* @__PURE__ */ (0, import_jsx_runtime24.jsx)("div", { style: S.hint, children: msg }) : null,
-		    error ? /* @__PURE__ */ (0, import_jsx_runtime24.jsx)("div", { style: S.error, children: error }) : null,
-		    ghost ? /* @__PURE__ */ (0, import_jsx_runtime24.jsx)("div", { style: { position: "fixed", left: ghost.x + 12, top: ghost.y + 12, zIndex: 9999, pointerEvents: "none", fontSize: 12, padding: "2px 10px", borderRadius: 999, border: "1px solid var(--dsh-mem-accent)", background: "var(--dsh-mem-bg-inset)", color: "var(--dsh-mem-accent)" }, children: ghost.text }) : null,
-		    visibleGroups.length === 0 ? /* @__PURE__ */ (0, import_jsx_runtime24.jsx)("p", { style: S.intro, children: normFilter ? tr("无匹配的 hall/room。") : tr("注册表为空。在上方注册 Hall/Room(如 dsh-plugin),或把自生长 slug「收编」进词表 —— 之后候选标注器会优先把相关记忆挂到这些 slug 上。") }) : visibleGroups.map((g) => {
+		    msg ? /* @__PURE__ */ (0, import_jsx_runtime25.jsx)("div", { style: S.hint, children: msg }) : null,
+		    error ? /* @__PURE__ */ (0, import_jsx_runtime25.jsx)("div", { style: S.error, children: error }) : null,
+		    ghost ? /* @__PURE__ */ (0, import_jsx_runtime25.jsx)("div", { style: { position: "fixed", left: ghost.x + 12, top: ghost.y + 12, zIndex: 9999, pointerEvents: "none", fontSize: 12, padding: "2px 10px", borderRadius: 999, border: "1px solid var(--dsh-mem-accent)", background: "var(--dsh-mem-bg-inset)", color: "var(--dsh-mem-accent)" }, children: ghost.text }) : null,
+		    visibleGroups.length === 0 ? /* @__PURE__ */ (0, import_jsx_runtime25.jsx)("p", { style: S.intro, children: normFilter ? tr("无匹配的 hall/room。") : tr("注册表为空。在上方注册 Hall/Room(如 dsh-plugin),或把自生长 slug「收编」进词表 —— 之后候选标注器会优先把相关记忆挂到这些 slug 上。") }) : visibleGroups.map((g) => {
 		      const hallOpen = !!normFilter || expandedHalls.has(g.hall);
-		      return /* @__PURE__ */ (0, import_jsx_runtime24.jsxs)("div", { style: { marginBottom: 10, border: "1px solid var(--dsh-mem-border)", borderRadius: 8, overflow: "hidden" }, children: [
-		        /* @__PURE__ */ (0, import_jsx_runtime24.jsxs)(
+		      return /* @__PURE__ */ (0, import_jsx_runtime25.jsxs)("div", { style: { marginBottom: 10, border: "1px solid var(--dsh-mem-border)", borderRadius: 8, overflow: "hidden" }, children: [
+		        /* @__PURE__ */ (0, import_jsx_runtime25.jsxs)(
 		          "div",
 		          {
 		            "data-hall": g.hall,
@@ -47812,7 +48288,7 @@ var __create = Object.create;
 		            },
 		            title: picking ? tr("点击此 hall:把「") + picking + tr("」归入") + g.hall + tr("下(major/minor,预览后确认)") : hiPriv ? tr("拖入 room 归类到该 hall 下(major/minor;记录随迁,旧名进别名,预览后确认)") : void 0,
 		            children: [
-		              /* @__PURE__ */ (0, import_jsx_runtime24.jsx)(
+		              /* @__PURE__ */ (0, import_jsx_runtime25.jsx)(
 		                "button",
 		                {
 		                  type: "button",
@@ -47825,13 +48301,13 @@ var __create = Object.create;
 		                  children: hallOpen ? "▾" : "▸"
 		                }
 		              ),
-		              /* @__PURE__ */ (0, import_jsx_runtime24.jsxs)("span", { style: { fontSize: 12, fontWeight: 600 }, children: [
+		              /* @__PURE__ */ (0, import_jsx_runtime25.jsxs)("span", { style: { fontSize: 12, fontWeight: 600 }, children: [
 		                g.hall,
-		                g.label ? /* @__PURE__ */ (0, import_jsx_runtime24.jsx)("span", { style: S.muted, children: " (" + g.label + ")" }) : null
+		                g.label ? /* @__PURE__ */ (0, import_jsx_runtime25.jsx)("span", { style: S.muted, children: " (" + g.label + ")" }) : null
 		              ] }),
-		              /* @__PURE__ */ (0, import_jsx_runtime24.jsx)("span", { style: S.muted, children: tr("合计 {p1} 条 · {p2} 个 room", { p1: g.total, p2: g.entries.length }) }),
-		              /* @__PURE__ */ (0, import_jsx_runtime24.jsx)("div", { style: S.grow }),
-		              /* @__PURE__ */ (0, import_jsx_runtime24.jsx)(
+		              /* @__PURE__ */ (0, import_jsx_runtime25.jsx)("span", { style: S.muted, children: tr("合计 {p1} 条 · {p2} 个 room", { p1: g.total, p2: g.entries.length }) }),
+		              /* @__PURE__ */ (0, import_jsx_runtime25.jsx)("div", { style: S.grow }),
+		              /* @__PURE__ */ (0, import_jsx_runtime25.jsx)(
 		                "button",
 		                {
 		                  type: "button",
@@ -47852,10 +48328,10 @@ var __create = Object.create;
 		          const standalone = e.slug === g.hall;
 		          const count = rooms.find((r) => r.room === e.slug)?.count ?? 0;
 		          const retired = e.status === "retired";
-		          return /* @__PURE__ */ (0, import_jsx_runtime24.jsxs)("div", { style: { padding: "4px 10px", borderTop: "1px solid var(--dsh-mem-border)", opacity: retired ? 0.55 : 1 }, children: [
-		            /* @__PURE__ */ (0, import_jsx_runtime24.jsxs)("div", { style: { display: "flex", alignItems: "center", gap: 8 }, children: [
-		              /* @__PURE__ */ (0, import_jsx_runtime24.jsxs)("div", { style: { flex: 1, minWidth: 0, display: "flex", flexWrap: "wrap", gap: "2px 8px", alignItems: "baseline" }, children: [
-		                /* @__PURE__ */ (0, import_jsx_runtime24.jsx)(
+		          return /* @__PURE__ */ (0, import_jsx_runtime25.jsxs)("div", { style: { padding: "4px 10px", borderTop: "1px solid var(--dsh-mem-border)", opacity: retired ? 0.55 : 1 }, children: [
+		            /* @__PURE__ */ (0, import_jsx_runtime25.jsxs)("div", { style: { display: "flex", alignItems: "center", gap: 8 }, children: [
+		              /* @__PURE__ */ (0, import_jsx_runtime25.jsxs)("div", { style: { flex: 1, minWidth: 0, display: "flex", flexWrap: "wrap", gap: "2px 8px", alignItems: "baseline" }, children: [
+		                /* @__PURE__ */ (0, import_jsx_runtime25.jsx)(
 		                  "button",
 		                  {
 		                    type: "button",
@@ -47865,7 +48341,7 @@ var __create = Object.create;
 		                    children: expandedRooms.has(e.slug) ? "▾" : "▸"
 		                  }
 		                ),
-		                /* @__PURE__ */ (0, import_jsx_runtime24.jsxs)(
+		                /* @__PURE__ */ (0, import_jsx_runtime25.jsxs)(
 		                  "span",
 		                  {
 		                    style: { fontSize: 12, cursor: hiPriv && !busy ? "grab" : "default", touchAction: "none" },
@@ -47879,20 +48355,20 @@ var __create = Object.create;
 		                    ]
 		                  }
 		                ),
-		                e.label ? /* @__PURE__ */ (0, import_jsx_runtime24.jsx)("span", { style: S.muted, children: e.label }) : null,
-		                /* @__PURE__ */ (0, import_jsx_runtime24.jsx)("span", { style: S.muted, children: count + tr("条") }),
-		                retired ? /* @__PURE__ */ (0, import_jsx_runtime24.jsx)("span", { style: { ...S.muted, color: "var(--dsh-mem-danger)" }, children: tr("已退役") }) : null,
-		                (e.aliases ?? []).length > 0 ? /* @__PURE__ */ (0, import_jsx_runtime24.jsx)("span", { style: { ...S.muted, wordBreak: "break-all" }, children: tr("别名:") + (e.aliases ?? []).join(", ") }) : null
+		                e.label ? /* @__PURE__ */ (0, import_jsx_runtime25.jsx)("span", { style: S.muted, children: e.label }) : null,
+		                /* @__PURE__ */ (0, import_jsx_runtime25.jsx)("span", { style: S.muted, children: count + tr("条") }),
+		                retired ? /* @__PURE__ */ (0, import_jsx_runtime25.jsx)("span", { style: { ...S.muted, color: "var(--dsh-mem-danger)" }, children: tr("已退役") }) : null,
+		                (e.aliases ?? []).length > 0 ? /* @__PURE__ */ (0, import_jsx_runtime25.jsx)("span", { style: { ...S.muted, wordBreak: "break-all" }, children: tr("别名:") + (e.aliases ?? []).join(", ") }) : null
 		              ] }),
-		              /* @__PURE__ */ (0, import_jsx_runtime24.jsxs)("div", { style: { display: "flex", gap: 6, flexShrink: 0, alignItems: "center" }, children: [
-		                !hiPriv ? null : /* @__PURE__ */ (0, import_jsx_runtime24.jsxs)(import_jsx_runtime24.Fragment, { children: [
-		                  /* @__PURE__ */ (0, import_jsx_runtime24.jsx)("button", { type: "button", disabled: busy, title: tr("编辑显示名/归类说明"), onClick: () => {
+		              /* @__PURE__ */ (0, import_jsx_runtime25.jsxs)("div", { style: { display: "flex", gap: 6, flexShrink: 0, alignItems: "center" }, children: [
+		                !hiPriv ? null : /* @__PURE__ */ (0, import_jsx_runtime25.jsxs)(import_jsx_runtime25.Fragment, { children: [
+		                  /* @__PURE__ */ (0, import_jsx_runtime25.jsx)("button", { type: "button", disabled: busy, title: tr("编辑显示名/归类说明"), onClick: () => {
 		                    setEditing({ slug: e.slug, label: e.label ?? "", description: e.description ?? "" });
 		                    setForm(null);
 		                    setPreview(null);
 		                    setPicking(null);
 		                  }, style: btn, children: tr("编辑") }),
-		                  /* @__PURE__ */ (0, import_jsx_runtime24.jsx)(
+		                  /* @__PURE__ */ (0, import_jsx_runtime25.jsx)(
 		                    "button",
 		                    {
 		                      type: "button",
@@ -47913,45 +48389,45 @@ var __create = Object.create;
 		                      children: picking === e.slug ? tr("选 hall…") : tr("归类")
 		                    }
 		                  ),
-		                  /* @__PURE__ */ (0, import_jsx_runtime24.jsx)("button", { type: "button", disabled: busy, title: tr("改名(= merge 1:1 + 注册表改名)"), onClick: () => {
+		                  /* @__PURE__ */ (0, import_jsx_runtime25.jsx)("button", { type: "button", disabled: busy, title: tr("改名(= merge 1:1 + 注册表改名)"), onClick: () => {
 		                    setForm({ action: "rename", from: e.slug, to: "" });
 		                    setPreview(null);
 		                  }, style: btn, children: tr("改名") }),
-		                  /* @__PURE__ */ (0, import_jsx_runtime24.jsx)("button", { type: "button", disabled: busy, title: tr("合并到另一个 Room(dryRun 预览→确认实跑)"), onClick: () => {
+		                  /* @__PURE__ */ (0, import_jsx_runtime25.jsx)("button", { type: "button", disabled: busy, title: tr("合并到另一个 Room(dryRun 预览→确认实跑)"), onClick: () => {
 		                    setForm({ action: "merge", from: e.slug, to: "" });
 		                    setPreview(null);
 		                  }, style: btn, children: tr("合并") }),
-		                  /* @__PURE__ */ (0, import_jsx_runtime24.jsx)("button", { type: "button", disabled: busy, title: retired ? tr("恢复该 Room 到词表") : tr("退役该 Room(存量 tags 不动)"), onClick: () => retire(e.slug, retired), style: { ...btn, ...retired ? { color: "var(--dsh-mem-accent)", borderColor: "var(--dsh-mem-accent)" } : { color: "var(--dsh-mem-danger)", borderColor: "var(--dsh-mem-danger)" } }, children: retired ? tr("恢复") : tr("退役") }),
-		                  !retired ? /* @__PURE__ */ (0, import_jsx_runtime24.jsx)("button", { type: "button", disabled: busy, title: tr("退役并退场该 Room 下全部记忆(软删,可在「已退场」区恢复)"), onClick: () => retire(e.slug, false, true), style: { ...btn, color: "var(--dsh-mem-danger)", borderColor: "var(--dsh-mem-danger)" }, children: tr("退场") }) : null
+		                  /* @__PURE__ */ (0, import_jsx_runtime25.jsx)("button", { type: "button", disabled: busy, title: retired ? tr("恢复该 Room 到词表") : tr("退役该 Room(存量 tags 不动)"), onClick: () => retire(e.slug, retired), style: { ...btn, ...retired ? { color: "var(--dsh-mem-accent)", borderColor: "var(--dsh-mem-accent)" } : { color: "var(--dsh-mem-danger)", borderColor: "var(--dsh-mem-danger)" } }, children: retired ? tr("恢复") : tr("退役") }),
+		                  !retired ? /* @__PURE__ */ (0, import_jsx_runtime25.jsx)("button", { type: "button", disabled: busy, title: tr("退役并退场该 Room 下全部记忆(软删,可在「已退场」区恢复)"), onClick: () => retire(e.slug, false, true), style: { ...btn, color: "var(--dsh-mem-danger)", borderColor: "var(--dsh-mem-danger)" }, children: tr("退场") }) : null
 		                ] }),
-		                /* @__PURE__ */ (0, import_jsx_runtime24.jsx)("button", { type: "button", disabled: busy, title: tr("导出该 Room 的记录清单 CSV"), onClick: () => exportRecords(e.slug), style: btn, children: tr("导出") })
+		                /* @__PURE__ */ (0, import_jsx_runtime25.jsx)("button", { type: "button", disabled: busy, title: tr("导出该 Room 的记录清单 CSV"), onClick: () => exportRecords(e.slug), style: btn, children: tr("导出") })
 		              ] })
 		            ] }),
-		            expandedRooms.has(e.slug) ? /* @__PURE__ */ (0, import_jsx_runtime24.jsxs)("div", { style: { margin: "4px 0 2px", padding: "4px 8px", border: "1px dashed var(--dsh-mem-border)", borderRadius: 6 }, children: [
-		              (roomRecords[e.slug]?.items ?? []).map((it) => /* @__PURE__ */ (0, import_jsx_runtime24.jsxs)("div", { style: { fontSize: 11, padding: "3px 0", borderBottom: "1px solid var(--dsh-mem-border)" }, children: [
-		                /* @__PURE__ */ (0, import_jsx_runtime24.jsx)("span", { className: tagClass(it.type), children: typeLabel(it.type) }),
+		            expandedRooms.has(e.slug) ? /* @__PURE__ */ (0, import_jsx_runtime25.jsxs)("div", { style: { margin: "4px 0 2px", padding: "4px 8px", border: "1px dashed var(--dsh-mem-border)", borderRadius: 6 }, children: [
+		              (roomRecords[e.slug]?.items ?? []).map((it) => /* @__PURE__ */ (0, import_jsx_runtime25.jsxs)("div", { style: { fontSize: 11, padding: "3px 0", borderBottom: "1px solid var(--dsh-mem-border)" }, children: [
+		                /* @__PURE__ */ (0, import_jsx_runtime25.jsx)("span", { className: tagClass(it.type), children: typeLabel(it.type) }),
 		                " ",
-		                /* @__PURE__ */ (0, import_jsx_runtime24.jsx)("span", { style: S.muted, children: it.updatedAt ? fmtTime(it.updatedAt) : "" }),
-		                /* @__PURE__ */ (0, import_jsx_runtime24.jsx)("div", { style: { marginTop: 2, wordBreak: "break-all", color: "var(--dsh-mem-text-2)" }, children: it.content.length > 120 ? it.content.slice(0, 120) + "…" : it.content })
+		                /* @__PURE__ */ (0, import_jsx_runtime25.jsx)("span", { style: S.muted, children: it.updatedAt ? fmtTime(it.updatedAt) : "" }),
+		                /* @__PURE__ */ (0, import_jsx_runtime25.jsx)("div", { style: { marginTop: 2, wordBreak: "break-all", color: "var(--dsh-mem-text-2)" }, children: it.content.length > 120 ? it.content.slice(0, 120) + "…" : it.content })
 		              ] }, it.id)),
-		              (roomRecords[e.slug]?.items.length ?? 0) === 0 ? /* @__PURE__ */ (0, import_jsx_runtime24.jsx)("div", { style: S.muted, children: tr("该 Room 暂无记录。") }) : null,
-		              (roomRecords[e.slug]?.total ?? 0) > (roomRecords[e.slug]?.items.length ?? 0) ? /* @__PURE__ */ (0, import_jsx_runtime24.jsx)("div", { style: { ...S.muted, fontSize: 11 }, children: tr("共") + roomRecords[e.slug].total + tr("条,仅显示前") + roomRecords[e.slug].items.length + tr("条") }) : null
+		              (roomRecords[e.slug]?.items.length ?? 0) === 0 ? /* @__PURE__ */ (0, import_jsx_runtime25.jsx)("div", { style: S.muted, children: tr("该 Room 暂无记录。") }) : null,
+		              (roomRecords[e.slug]?.total ?? 0) > (roomRecords[e.slug]?.items.length ?? 0) ? /* @__PURE__ */ (0, import_jsx_runtime25.jsx)("div", { style: { ...S.muted, fontSize: 11 }, children: tr("共") + roomRecords[e.slug].total + tr("条,仅显示前") + roomRecords[e.slug].items.length + tr("条") }) : null
 		            ] }) : null
 		          ] }, e.slug);
 		        }) : null
 		      ] }, g.hall);
 		    }),
-		    visibleGrown.length > 0 ? /* @__PURE__ */ (0, import_jsx_runtime24.jsxs)("div", { style: { marginTop: 4 }, children: [
-		      /* @__PURE__ */ (0, import_jsx_runtime24.jsxs)("button", { type: "button", onClick: () => setGrownOpen(!grownOpen), style: btn, title: grownOpen ? tr("收起未注册自生长 Room") : tr("展开未注册自生长 Room"), children: [
+		    visibleGrown.length > 0 ? /* @__PURE__ */ (0, import_jsx_runtime25.jsxs)("div", { style: { marginTop: 4 }, children: [
+		      /* @__PURE__ */ (0, import_jsx_runtime25.jsxs)("button", { type: "button", onClick: () => setGrownOpen(!grownOpen), style: btn, title: grownOpen ? tr("收起未注册自生长 Room") : tr("展开未注册自生长 Room"), children: [
 		        grownOpen ? "▾" : "▸",
 		        " ",
 		        tr("自生长未注册 · 共"),
 		        " ",
 		        visibleGrown.length
 		      ] }),
-		      /* @__PURE__ */ (0, import_jsx_runtime24.jsx)("span", { style: S.muted, children: tr("(只在 tags 里涌现,不在词表 —— 收编后标注器才会优先挂靠)") }),
-		      grownOpen ? /* @__PURE__ */ (0, import_jsx_runtime24.jsx)("div", { style: { display: "flex", flexWrap: "wrap", gap: 6, alignItems: "center", marginTop: 6 }, children: visibleGrown.map((r) => /* @__PURE__ */ (0, import_jsx_runtime24.jsxs)("span", { style: { display: "inline-flex", alignItems: "center", gap: 4 }, children: [
-		        /* @__PURE__ */ (0, import_jsx_runtime24.jsx)(
+		      /* @__PURE__ */ (0, import_jsx_runtime25.jsx)("span", { style: S.muted, children: tr("(只在 tags 里涌现,不在词表 —— 收编后标注器才会优先挂靠)") }),
+		      grownOpen ? /* @__PURE__ */ (0, import_jsx_runtime25.jsx)("div", { style: { display: "flex", flexWrap: "wrap", gap: 6, alignItems: "center", marginTop: 6 }, children: visibleGrown.map((r) => /* @__PURE__ */ (0, import_jsx_runtime25.jsxs)("span", { style: { display: "inline-flex", alignItems: "center", gap: 4 }, children: [
+		        /* @__PURE__ */ (0, import_jsx_runtime25.jsx)(
 		          "span",
 		          {
 		            style: { ...btn, cursor: hiPriv && !busy ? "grab" : "default", borderRadius: 999, padding: "2px 8px", touchAction: "none" },
@@ -47962,8 +48438,8 @@ var __create = Object.create;
 		            children: r.room + " · " + r.count
 		          }
 		        ),
-		        /* @__PURE__ */ (0, import_jsx_runtime24.jsx)("button", { type: "button", disabled: !hiPriv || busy, title: tr("收编进注册表(source=grown,原地)"), onClick: () => adopt2(r.room), style: { ...btn, color: "var(--dsh-mem-accent)", borderColor: "var(--dsh-mem-accent)", opacity: !hiPriv || busy ? 0.5 : 1 }, children: tr("收编") }),
-		        /* @__PURE__ */ (0, import_jsx_runtime24.jsx)(
+		        /* @__PURE__ */ (0, import_jsx_runtime25.jsx)("button", { type: "button", disabled: !hiPriv || busy, title: tr("收编进注册表(source=grown,原地)"), onClick: () => adopt2(r.room), style: { ...btn, color: "var(--dsh-mem-accent)", borderColor: "var(--dsh-mem-accent)", opacity: !hiPriv || busy ? 0.5 : 1 }, children: tr("收编") }),
+		        /* @__PURE__ */ (0, import_jsx_runtime25.jsx)(
 		          "button",
 		          {
 		            type: "button",
@@ -47990,8 +48466,8 @@ var __create = Object.create;
 		}
 		
 		// client/src/tabs/RoomTab.tsx
-		var import_react27 = require("react");
-		var import_jsx_runtime25 = require("react/jsx-runtime");
+		var import_react28 = require("react");
+		var import_jsx_runtime26 = require("react/jsx-runtime");
 		var btn2 = {
 		  cursor: "pointer",
 		  fontSize: 12,
@@ -48012,22 +48488,22 @@ var __create = Object.create;
 		}
 		function RoomTab(props) {
 		  const rpc = props.rpc;
-		  const [registry, setRegistry] = (0, import_react27.useState)([]);
-		  const [counts, setCounts] = (0, import_react27.useState)([]);
-		  const [orphanCount, setOrphanCount] = (0, import_react27.useState)(0);
-		  const [busy, setBusy] = (0, import_react27.useState)(false);
-		  const [msg, setMsg] = (0, import_react27.useState)(null);
-		  const [error, setError] = (0, import_react27.useState)(null);
-		  const [hiPriv, setHiPriv] = (0, import_react27.useState)(false);
-		  const [hiPrivBusy, setHiPrivBusy] = (0, import_react27.useState)(false);
-		  const [reg, setReg] = (0, import_react27.useState)({ slug: "", label: "", description: "" });
-		  const [editing, setEditing] = (0, import_react27.useState)(null);
-		  const [renaming, setRenaming] = (0, import_react27.useState)(null);
-		  const [expanded, setExpanded] = (0, import_react27.useState)(/* @__PURE__ */ new Set());
-		  const [retiredFilter, setRetiredFilter] = (0, import_react27.useState)("");
-		  const [filter, setFilter] = (0, import_react27.useState)("");
-		  const [records, setRecords] = (0, import_react27.useState)({});
-		  const loadAll = (0, import_react27.useCallback)(() => {
+		  const [registry, setRegistry] = (0, import_react28.useState)([]);
+		  const [counts, setCounts] = (0, import_react28.useState)([]);
+		  const [orphanCount, setOrphanCount] = (0, import_react28.useState)(0);
+		  const [busy, setBusy] = (0, import_react28.useState)(false);
+		  const [msg, setMsg] = (0, import_react28.useState)(null);
+		  const [error, setError] = (0, import_react28.useState)(null);
+		  const [hiPriv, setHiPriv] = (0, import_react28.useState)(false);
+		  const [hiPrivBusy, setHiPrivBusy] = (0, import_react28.useState)(false);
+		  const [reg, setReg] = (0, import_react28.useState)({ slug: "", label: "", description: "" });
+		  const [editing, setEditing] = (0, import_react28.useState)(null);
+		  const [renaming, setRenaming] = (0, import_react28.useState)(null);
+		  const [expanded, setExpanded] = (0, import_react28.useState)(/* @__PURE__ */ new Set());
+		  const [retiredFilter, setRetiredFilter] = (0, import_react28.useState)("");
+		  const [filter, setFilter] = (0, import_react28.useState)("");
+		  const [records, setRecords] = (0, import_react28.useState)({});
+		  const loadAll = (0, import_react28.useCallback)(() => {
 		    rpc("dsh-memory/rooms-get", {}).then((r) => {
 		      if (r && r.ok) {
 		        setCounts(r.value.rooms ?? []);
@@ -48036,13 +48512,13 @@ var __create = Object.create;
 		      }
 		    }).catch(() => void 0);
 		  }, [rpc]);
-		  const loadHiPriv = (0, import_react27.useCallback)(() => {
+		  const loadHiPriv = (0, import_react28.useCallback)(() => {
 		    rpc("dsh-memory/settings-get", {}).then((r) => {
 		      if (r && r.ok && r.value) setHiPriv(!!r.value.settings.memoryMutate);
 		    }).catch(() => {
 		    });
 		  }, [rpc]);
-		  (0, import_react27.useEffect)(() => {
+		  (0, import_react28.useEffect)(() => {
 		    loadAll();
 		    loadHiPriv();
 		  }, [loadAll, loadHiPriv]);
@@ -48184,11 +48660,11 @@ var __create = Object.create;
 		  const visibleRows = normFilter ? rows.filter(
 		    (row2) => row2.slug.toLowerCase().includes(normFilter) || (row2.entry?.label ?? "").toLowerCase().includes(normFilter) || (row2.entry?.aliases ?? []).some((a) => a.toLowerCase().includes(normFilter))
 		  ) : rows;
-		  return /* @__PURE__ */ (0, import_jsx_runtime25.jsxs)("div", { children: [
-		    /* @__PURE__ */ (0, import_jsx_runtime25.jsxs)("div", { style: { ...S.flexRow, marginBottom: 8, flexWrap: "wrap" }, children: [
-		      /* @__PURE__ */ (0, import_jsx_runtime25.jsx)("span", { style: S.muted, children: tr("Room 级管理:存在(注册/收编/退役)· 名称(显示名/说明/改名)· 条目(展开浏览) · 归类到 hall 请到「Hall」页") }),
-		      /* @__PURE__ */ (0, import_jsx_runtime25.jsx)("div", { style: S.grow }),
-		      /* @__PURE__ */ (0, import_jsx_runtime25.jsxs)("button", { type: "button", style: btn2, title: tr("导出无 Room 绑定的孤儿清单(含候选)"), onClick: () => run(async () => {
+		  return /* @__PURE__ */ (0, import_jsx_runtime26.jsxs)("div", { children: [
+		    /* @__PURE__ */ (0, import_jsx_runtime26.jsxs)("div", { style: { ...S.flexRow, marginBottom: 8, flexWrap: "wrap" }, children: [
+		      /* @__PURE__ */ (0, import_jsx_runtime26.jsx)("span", { style: S.muted, children: tr("Room 级管理:存在(注册/收编/退役)· 名称(显示名/说明/改名)· 条目(展开浏览) · 归类到 hall 请到「Hall」页") }),
+		      /* @__PURE__ */ (0, import_jsx_runtime26.jsx)("div", { style: S.grow }),
+		      /* @__PURE__ */ (0, import_jsx_runtime26.jsxs)("button", { type: "button", style: btn2, title: tr("导出无 Room 绑定的孤儿清单(含候选)"), onClick: () => run(async () => {
 		        const r = await rpc("dsh-memory/rooms-export", { kind: "orphans" });
 		        if (!r.ok) {
 		          setError(r.error.message);
@@ -48200,7 +48676,7 @@ var __create = Object.create;
 		        " ",
 		        orphanCount
 		      ] }),
-		      /* @__PURE__ */ (0, import_jsx_runtime25.jsx)(
+		      /* @__PURE__ */ (0, import_jsx_runtime26.jsx)(
 		        "button",
 		        {
 		          type: "button",
@@ -48211,37 +48687,37 @@ var __create = Object.create;
 		          children: hiPriv ? tr("高权限:开") : tr("高权限:关")
 		        }
 		      ),
-		      /* @__PURE__ */ (0, import_jsx_runtime25.jsx)("button", { type: "button", style: btn2, onClick: loadAll, children: tr("刷新") })
+		      /* @__PURE__ */ (0, import_jsx_runtime26.jsx)("button", { type: "button", style: btn2, onClick: loadAll, children: tr("刷新") })
 		    ] }),
-		    editing ? /* @__PURE__ */ (0, import_jsx_runtime25.jsxs)("div", { style: { position: "sticky", top: 0, zIndex: 5, background: "var(--dsh-mem-bg-inset)", display: "flex", alignItems: "center", gap: 6, marginBottom: 8, flexWrap: "wrap", padding: "6px 8px", border: "1px solid var(--dsh-mem-accent)", borderRadius: 8 }, children: [
-		      /* @__PURE__ */ (0, import_jsx_runtime25.jsxs)("span", { style: S.muted, children: [
+		    editing ? /* @__PURE__ */ (0, import_jsx_runtime26.jsxs)("div", { style: { position: "sticky", top: 0, zIndex: 5, background: "var(--dsh-mem-bg-inset)", display: "flex", alignItems: "center", gap: 6, marginBottom: 8, flexWrap: "wrap", padding: "6px 8px", border: "1px solid var(--dsh-mem-accent)", borderRadius: 8 }, children: [
+		      /* @__PURE__ */ (0, import_jsx_runtime26.jsxs)("span", { style: S.muted, children: [
 		        tr("编辑"),
 		        " ",
 		        editing.slug
 		      ] }),
-		      /* @__PURE__ */ (0, import_jsx_runtime25.jsx)("input", { value: editing.label, onChange: (e) => setEditing({ ...editing, label: e.target.value }), placeholder: tr("显示名(可中文)"), disabled: busy, style: { ...S.input, width: 140, fontSize: 12 } }),
-		      /* @__PURE__ */ (0, import_jsx_runtime25.jsx)("input", { value: editing.description, onChange: (e) => setEditing({ ...editing, description: e.target.value }), placeholder: tr("归类说明(喂标注器)"), disabled: busy, style: { ...S.input, width: 200, fontSize: 12 } }),
-		      /* @__PURE__ */ (0, import_jsx_runtime25.jsx)("button", { type: "button", disabled: busy, onClick: saveEditing, style: { ...btn2, color: "var(--dsh-mem-accent)", borderColor: "var(--dsh-mem-accent)" }, children: tr("保存") }),
-		      /* @__PURE__ */ (0, import_jsx_runtime25.jsx)("button", { type: "button", disabled: busy, onClick: () => setEditing(null), style: btn2, children: tr("取消") })
+		      /* @__PURE__ */ (0, import_jsx_runtime26.jsx)("input", { value: editing.label, onChange: (e) => setEditing({ ...editing, label: e.target.value }), placeholder: tr("显示名(可中文)"), disabled: busy, style: { ...S.input, width: 140, fontSize: 12 } }),
+		      /* @__PURE__ */ (0, import_jsx_runtime26.jsx)("input", { value: editing.description, onChange: (e) => setEditing({ ...editing, description: e.target.value }), placeholder: tr("归类说明(喂标注器)"), disabled: busy, style: { ...S.input, width: 200, fontSize: 12 } }),
+		      /* @__PURE__ */ (0, import_jsx_runtime26.jsx)("button", { type: "button", disabled: busy, onClick: saveEditing, style: { ...btn2, color: "var(--dsh-mem-accent)", borderColor: "var(--dsh-mem-accent)" }, children: tr("保存") }),
+		      /* @__PURE__ */ (0, import_jsx_runtime26.jsx)("button", { type: "button", disabled: busy, onClick: () => setEditing(null), style: btn2, children: tr("取消") })
 		    ] }) : null,
-		    renaming ? /* @__PURE__ */ (0, import_jsx_runtime25.jsxs)("div", { style: { position: "sticky", top: 0, zIndex: 5, background: "var(--dsh-mem-bg-inset)", display: "flex", alignItems: "center", gap: 6, marginBottom: 8, flexWrap: "wrap", padding: "6px 8px", border: "1px solid var(--dsh-mem-accent)", borderRadius: 8 }, children: [
-		      /* @__PURE__ */ (0, import_jsx_runtime25.jsxs)("span", { style: S.muted, children: [
+		    renaming ? /* @__PURE__ */ (0, import_jsx_runtime26.jsxs)("div", { style: { position: "sticky", top: 0, zIndex: 5, background: "var(--dsh-mem-bg-inset)", display: "flex", alignItems: "center", gap: 6, marginBottom: 8, flexWrap: "wrap", padding: "6px 8px", border: "1px solid var(--dsh-mem-accent)", borderRadius: 8 }, children: [
+		      /* @__PURE__ */ (0, import_jsx_runtime26.jsxs)("span", { style: S.muted, children: [
 		        tr("改名"),
 		        " ",
 		        renaming.slug,
 		        " →"
 		      ] }),
-		      /* @__PURE__ */ (0, import_jsx_runtime25.jsx)("input", { value: renaming.to, onChange: (e) => setRenaming({ ...renaming, to: e.target.value }), placeholder: tr("新 slug(可两级:hall/子类)"), disabled: busy, style: { ...S.input, width: 200, fontSize: 12 } }),
-		      /* @__PURE__ */ (0, import_jsx_runtime25.jsx)("button", { type: "button", disabled: busy, onClick: previewRename, style: { ...btn2, color: "var(--dsh-mem-accent)", borderColor: "var(--dsh-mem-accent)" }, children: tr("预览") }),
-		      /* @__PURE__ */ (0, import_jsx_runtime25.jsx)("button", { type: "button", disabled: busy, onClick: execRename, style: { ...btn2, color: "var(--dsh-mem-danger)", borderColor: "var(--dsh-mem-danger)" }, children: tr("确认执行") }),
-		      /* @__PURE__ */ (0, import_jsx_runtime25.jsx)("button", { type: "button", disabled: busy, onClick: () => setRenaming(null), style: btn2, children: tr("取消") }),
-		      /* @__PURE__ */ (0, import_jsx_runtime25.jsx)("span", { style: S.muted, children: tr("记录随迁;与反刍并发会互相覆盖,请在反刍空闲时执行。") })
+		      /* @__PURE__ */ (0, import_jsx_runtime26.jsx)("input", { value: renaming.to, onChange: (e) => setRenaming({ ...renaming, to: e.target.value }), placeholder: tr("新 slug(可两级:hall/子类)"), disabled: busy, style: { ...S.input, width: 200, fontSize: 12 } }),
+		      /* @__PURE__ */ (0, import_jsx_runtime26.jsx)("button", { type: "button", disabled: busy, onClick: previewRename, style: { ...btn2, color: "var(--dsh-mem-accent)", borderColor: "var(--dsh-mem-accent)" }, children: tr("预览") }),
+		      /* @__PURE__ */ (0, import_jsx_runtime26.jsx)("button", { type: "button", disabled: busy, onClick: execRename, style: { ...btn2, color: "var(--dsh-mem-danger)", borderColor: "var(--dsh-mem-danger)" }, children: tr("确认执行") }),
+		      /* @__PURE__ */ (0, import_jsx_runtime26.jsx)("button", { type: "button", disabled: busy, onClick: () => setRenaming(null), style: btn2, children: tr("取消") }),
+		      /* @__PURE__ */ (0, import_jsx_runtime26.jsx)("span", { style: S.muted, children: tr("记录随迁;与反刍并发会互相覆盖,请在反刍空闲时执行。") })
 		    ] }) : null,
-		    /* @__PURE__ */ (0, import_jsx_runtime25.jsxs)("div", { style: { display: "flex", alignItems: "center", gap: 8, marginBottom: 8, flexWrap: "wrap" }, children: [
-		      /* @__PURE__ */ (0, import_jsx_runtime25.jsx)("span", { style: S.muted, children: tr("退场筛选") }),
+		    /* @__PURE__ */ (0, import_jsx_runtime26.jsxs)("div", { style: { display: "flex", alignItems: "center", gap: 8, marginBottom: 8, flexWrap: "wrap" }, children: [
+		      /* @__PURE__ */ (0, import_jsx_runtime26.jsx)("span", { style: S.muted, children: tr("退场筛选") }),
 		      [["", tr("全部")], ["active", tr("活跃")], ["retired", tr("已退役")]].map(([val, label]) => {
 		        const on = retiredFilter === val;
-		        return /* @__PURE__ */ (0, import_jsx_runtime25.jsx)(
+		        return /* @__PURE__ */ (0, import_jsx_runtime26.jsx)(
 		          "button",
 		          {
 		            type: "button",
@@ -48261,8 +48737,8 @@ var __create = Object.create;
 		          val
 		        );
 		      }),
-		      /* @__PURE__ */ (0, import_jsx_runtime25.jsx)("div", { style: S.grow }),
-		      /* @__PURE__ */ (0, import_jsx_runtime25.jsx)(
+		      /* @__PURE__ */ (0, import_jsx_runtime26.jsx)("div", { style: S.grow }),
+		      /* @__PURE__ */ (0, import_jsx_runtime26.jsx)(
 		        "input",
 		        {
 		          value: filter,
@@ -48271,24 +48747,24 @@ var __create = Object.create;
 		          style: { ...S.input, width: 230, fontSize: 12 }
 		        }
 		      ),
-		      filter ? /* @__PURE__ */ (0, import_jsx_runtime25.jsx)("button", { type: "button", style: btn2, onClick: () => setFilter(""), children: tr("清除") }) : null
+		      filter ? /* @__PURE__ */ (0, import_jsx_runtime26.jsx)("button", { type: "button", style: btn2, onClick: () => setFilter(""), children: tr("清除") }) : null
 		    ] }),
-		    /* @__PURE__ */ (0, import_jsx_runtime25.jsxs)("div", { style: { display: "flex", flexWrap: "wrap", gap: 6, alignItems: "center", marginBottom: 10 }, children: [
-		      /* @__PURE__ */ (0, import_jsx_runtime25.jsx)("input", { value: reg.slug, onChange: (e) => setReg({ ...reg, slug: e.target.value }), placeholder: tr("slug(如 dsh-plugin 或 dsh-plugin/merge)"), disabled: !hiPriv || busy, style: { ...S.input, width: 210, fontSize: 12 } }),
-		      /* @__PURE__ */ (0, import_jsx_runtime25.jsx)("input", { value: reg.label, onChange: (e) => setReg({ ...reg, label: e.target.value }), placeholder: tr("名称(可中文)"), disabled: !hiPriv || busy, style: { ...S.input, width: 110, fontSize: 12 } }),
-		      /* @__PURE__ */ (0, import_jsx_runtime25.jsx)("input", { value: reg.description, onChange: (e) => setReg({ ...reg, description: e.target.value }), placeholder: tr("归类说明(喂标注器)"), disabled: !hiPriv || busy, style: { ...S.input, width: 170, fontSize: 12 } }),
-		      /* @__PURE__ */ (0, import_jsx_runtime25.jsx)("button", { type: "button", disabled: !hiPriv || busy || !reg.slug.trim(), onClick: register, style: { ...btn2, color: "var(--dsh-mem-accent)", borderColor: "var(--dsh-mem-accent)", opacity: !hiPriv || busy || !reg.slug.trim() ? 0.5 : 1 }, children: tr("注册") }),
-		      !hiPriv && /* @__PURE__ */ (0, import_jsx_runtime25.jsx)("span", { style: S.muted, children: tr("管理操作需先开启高权限模式") })
+		    /* @__PURE__ */ (0, import_jsx_runtime26.jsxs)("div", { style: { display: "flex", flexWrap: "wrap", gap: 6, alignItems: "center", marginBottom: 10 }, children: [
+		      /* @__PURE__ */ (0, import_jsx_runtime26.jsx)("input", { value: reg.slug, onChange: (e) => setReg({ ...reg, slug: e.target.value }), placeholder: tr("slug(如 dsh-plugin 或 dsh-plugin/merge)"), disabled: !hiPriv || busy, style: { ...S.input, width: 210, fontSize: 12 } }),
+		      /* @__PURE__ */ (0, import_jsx_runtime26.jsx)("input", { value: reg.label, onChange: (e) => setReg({ ...reg, label: e.target.value }), placeholder: tr("名称(可中文)"), disabled: !hiPriv || busy, style: { ...S.input, width: 110, fontSize: 12 } }),
+		      /* @__PURE__ */ (0, import_jsx_runtime26.jsx)("input", { value: reg.description, onChange: (e) => setReg({ ...reg, description: e.target.value }), placeholder: tr("归类说明(喂标注器)"), disabled: !hiPriv || busy, style: { ...S.input, width: 170, fontSize: 12 } }),
+		      /* @__PURE__ */ (0, import_jsx_runtime26.jsx)("button", { type: "button", disabled: !hiPriv || busy || !reg.slug.trim(), onClick: register, style: { ...btn2, color: "var(--dsh-mem-accent)", borderColor: "var(--dsh-mem-accent)", opacity: !hiPriv || busy || !reg.slug.trim() ? 0.5 : 1 }, children: tr("注册") }),
+		      !hiPriv && /* @__PURE__ */ (0, import_jsx_runtime26.jsx)("span", { style: S.muted, children: tr("管理操作需先开启高权限模式") })
 		    ] }),
-		    msg ? /* @__PURE__ */ (0, import_jsx_runtime25.jsx)("div", { style: S.hint, children: msg }) : null,
-		    error ? /* @__PURE__ */ (0, import_jsx_runtime25.jsx)("div", { style: S.error, children: error }) : null,
-		    visibleRows.length === 0 ? normFilter ? /* @__PURE__ */ (0, import_jsx_runtime25.jsx)("p", { style: S.intro, children: tr("无匹配的 Room。") }) : /* @__PURE__ */ (0, import_jsx_runtime25.jsx)("p", { style: S.intro, children: tr("暂无 Room:对话/反刍会从标签涌现,或在上方注册。") }) : visibleRows.map((row2) => {
+		    msg ? /* @__PURE__ */ (0, import_jsx_runtime26.jsx)("div", { style: S.hint, children: msg }) : null,
+		    error ? /* @__PURE__ */ (0, import_jsx_runtime26.jsx)("div", { style: S.error, children: error }) : null,
+		    visibleRows.length === 0 ? normFilter ? /* @__PURE__ */ (0, import_jsx_runtime26.jsx)("p", { style: S.intro, children: tr("无匹配的 Room。") }) : /* @__PURE__ */ (0, import_jsx_runtime26.jsx)("p", { style: S.intro, children: tr("暂无 Room:对话/反刍会从标签涌现,或在上方注册。") }) : visibleRows.map((row2) => {
 		      const e = row2.entry;
 		      const retired = e?.status === "retired";
 		      const grownOnly = !e;
-		      return /* @__PURE__ */ (0, import_jsx_runtime25.jsxs)("div", { style: { marginBottom: 6, border: "1px solid var(--dsh-mem-border)", borderRadius: 8 }, children: [
-		        /* @__PURE__ */ (0, import_jsx_runtime25.jsxs)("div", { style: { display: "flex", alignItems: "center", gap: 8, padding: "4px 10px" }, children: [
-		          /* @__PURE__ */ (0, import_jsx_runtime25.jsx)(
+		      return /* @__PURE__ */ (0, import_jsx_runtime26.jsxs)("div", { style: { marginBottom: 6, border: "1px solid var(--dsh-mem-border)", borderRadius: 8 }, children: [
+		        /* @__PURE__ */ (0, import_jsx_runtime26.jsxs)("div", { style: { display: "flex", alignItems: "center", gap: 8, padding: "4px 10px" }, children: [
+		          /* @__PURE__ */ (0, import_jsx_runtime26.jsx)(
 		            "button",
 		            {
 		              type: "button",
@@ -48298,28 +48774,28 @@ var __create = Object.create;
 		              children: expanded.has(row2.slug) ? "▾" : "▸"
 		            }
 		          ),
-		          /* @__PURE__ */ (0, import_jsx_runtime25.jsxs)("div", { style: { flex: 1, minWidth: 0, display: "flex", flexWrap: "wrap", gap: "2px 8px", alignItems: "baseline" }, children: [
-		            /* @__PURE__ */ (0, import_jsx_runtime25.jsxs)("span", { style: { fontSize: 12, opacity: retired ? 0.6 : 1 }, children: [
+		          /* @__PURE__ */ (0, import_jsx_runtime26.jsxs)("div", { style: { flex: 1, minWidth: 0, display: "flex", flexWrap: "wrap", gap: "2px 8px", alignItems: "baseline" }, children: [
+		            /* @__PURE__ */ (0, import_jsx_runtime26.jsxs)("span", { style: { fontSize: 12, opacity: retired ? 0.6 : 1 }, children: [
 		              row2.slug,
 		              e?.source === "pre-registered" ? " ⭐" : ""
 		            ] }),
-		            e?.label ? /* @__PURE__ */ (0, import_jsx_runtime25.jsx)("span", { style: S.muted, children: e.label }) : null,
-		            /* @__PURE__ */ (0, import_jsx_runtime25.jsx)("span", { style: S.muted, children: row2.count + tr("条") }),
-		            grownOnly ? /* @__PURE__ */ (0, import_jsx_runtime25.jsx)("span", { style: S.muted, children: tr("(自生长未注册)") }) : null,
-		            retired ? /* @__PURE__ */ (0, import_jsx_runtime25.jsx)("span", { style: { ...S.muted, color: "var(--dsh-mem-danger)" }, children: tr("已退役") }) : null,
-		            (e?.aliases ?? []).length > 0 ? /* @__PURE__ */ (0, import_jsx_runtime25.jsx)("span", { style: { ...S.muted, wordBreak: "break-all" }, children: tr("别名:") + (e?.aliases ?? []).join(", ") }) : null
+		            e?.label ? /* @__PURE__ */ (0, import_jsx_runtime26.jsx)("span", { style: S.muted, children: e.label }) : null,
+		            /* @__PURE__ */ (0, import_jsx_runtime26.jsx)("span", { style: S.muted, children: row2.count + tr("条") }),
+		            grownOnly ? /* @__PURE__ */ (0, import_jsx_runtime26.jsx)("span", { style: S.muted, children: tr("(自生长未注册)") }) : null,
+		            retired ? /* @__PURE__ */ (0, import_jsx_runtime26.jsx)("span", { style: { ...S.muted, color: "var(--dsh-mem-danger)" }, children: tr("已退役") }) : null,
+		            (e?.aliases ?? []).length > 0 ? /* @__PURE__ */ (0, import_jsx_runtime26.jsx)("span", { style: { ...S.muted, wordBreak: "break-all" }, children: tr("别名:") + (e?.aliases ?? []).join(", ") }) : null
 		          ] }),
-		          /* @__PURE__ */ (0, import_jsx_runtime25.jsxs)("div", { style: { display: "flex", gap: 6, flexShrink: 0, alignItems: "center" }, children: [
-		            !hiPriv || grownOnly ? null : /* @__PURE__ */ (0, import_jsx_runtime25.jsxs)(import_jsx_runtime25.Fragment, { children: [
-		              /* @__PURE__ */ (0, import_jsx_runtime25.jsx)("button", { type: "button", disabled: busy, title: tr("编辑显示名/归类说明"), onClick: () => {
+		          /* @__PURE__ */ (0, import_jsx_runtime26.jsxs)("div", { style: { display: "flex", gap: 6, flexShrink: 0, alignItems: "center" }, children: [
+		            !hiPriv || grownOnly ? null : /* @__PURE__ */ (0, import_jsx_runtime26.jsxs)(import_jsx_runtime26.Fragment, { children: [
+		              /* @__PURE__ */ (0, import_jsx_runtime26.jsx)("button", { type: "button", disabled: busy, title: tr("编辑显示名/归类说明"), onClick: () => {
 		                setEditing({ slug: row2.slug, label: e?.label ?? "", description: e?.description ?? "" });
 		                setRenaming(null);
 		              }, style: btn2, children: tr("编辑") }),
-		              /* @__PURE__ */ (0, import_jsx_runtime25.jsx)("button", { type: "button", disabled: busy, title: tr("改名(可两级 slug;记录随迁,旧名进别名)"), onClick: () => {
+		              /* @__PURE__ */ (0, import_jsx_runtime26.jsx)("button", { type: "button", disabled: busy, title: tr("改名(可两级 slug;记录随迁,旧名进别名)"), onClick: () => {
 		                setRenaming({ slug: row2.slug, to: "" });
 		                setEditing(null);
 		              }, style: btn2, children: tr("改名") }),
-		              /* @__PURE__ */ (0, import_jsx_runtime25.jsx)(
+		              /* @__PURE__ */ (0, import_jsx_runtime26.jsx)(
 		                "button",
 		                {
 		                  type: "button",
@@ -48330,29 +48806,29 @@ var __create = Object.create;
 		                  children: retired ? tr("恢复") : tr("退役")
 		                }
 		              ),
-		              !retired ? /* @__PURE__ */ (0, import_jsx_runtime25.jsx)("button", { type: "button", disabled: busy, title: tr("退役并退场该 Room 下全部记忆(软删,可在「已退场」区恢复)"), onClick: () => retire(row2.slug, false, true), style: { ...btn2, color: "var(--dsh-mem-danger)", borderColor: "var(--dsh-mem-danger)" }, children: tr("退场") }) : null
+		              !retired ? /* @__PURE__ */ (0, import_jsx_runtime26.jsx)("button", { type: "button", disabled: busy, title: tr("退役并退场该 Room 下全部记忆(软删,可在「已退场」区恢复)"), onClick: () => retire(row2.slug, false, true), style: { ...btn2, color: "var(--dsh-mem-danger)", borderColor: "var(--dsh-mem-danger)" }, children: tr("退场") }) : null
 		            ] }),
-		            grownOnly ? /* @__PURE__ */ (0, import_jsx_runtime25.jsxs)(import_jsx_runtime25.Fragment, { children: [
-		              /* @__PURE__ */ (0, import_jsx_runtime25.jsx)("button", { type: "button", disabled: !hiPriv || busy, title: tr("收编进注册表(source=grown)"), onClick: () => adopt2(row2.slug), style: { ...btn2, color: "var(--dsh-mem-accent)", borderColor: "var(--dsh-mem-accent)", opacity: !hiPriv || busy ? 0.5 : 1 }, children: tr("收编") }),
-		              /* @__PURE__ */ (0, import_jsx_runtime25.jsx)("button", { type: "button", disabled: !hiPriv || busy, title: tr("退场该 Room 下全部记忆(软删,可在「已退场」区恢复)"), onClick: () => {
+		            grownOnly ? /* @__PURE__ */ (0, import_jsx_runtime26.jsxs)(import_jsx_runtime26.Fragment, { children: [
+		              /* @__PURE__ */ (0, import_jsx_runtime26.jsx)("button", { type: "button", disabled: !hiPriv || busy, title: tr("收编进注册表(source=grown)"), onClick: () => adopt2(row2.slug), style: { ...btn2, color: "var(--dsh-mem-accent)", borderColor: "var(--dsh-mem-accent)", opacity: !hiPriv || busy ? 0.5 : 1 }, children: tr("收编") }),
+		              /* @__PURE__ */ (0, import_jsx_runtime26.jsx)("button", { type: "button", disabled: !hiPriv || busy, title: tr("退场该 Room 下全部记忆(软删,可在「已退场」区恢复)"), onClick: () => {
 		                setRenaming(null);
 		                retire(row2.slug, false, true);
 		              }, style: { ...btn2, color: "var(--dsh-mem-danger)", borderColor: "var(--dsh-mem-danger)", opacity: !hiPriv || busy ? 0.5 : 1 }, children: tr("退场") })
 		            ] }) : null,
-		            /* @__PURE__ */ (0, import_jsx_runtime25.jsx)("button", { type: "button", disabled: busy, title: tr("导出该 Room 的记录清单 CSV"), onClick: () => exportRecords(row2.slug), style: btn2, children: tr("导出") })
+		            /* @__PURE__ */ (0, import_jsx_runtime26.jsx)("button", { type: "button", disabled: busy, title: tr("导出该 Room 的记录清单 CSV"), onClick: () => exportRecords(row2.slug), style: btn2, children: tr("导出") })
 		          ] })
 		        ] }),
-		        expanded.has(row2.slug) ? /* @__PURE__ */ (0, import_jsx_runtime25.jsxs)("div", { style: { margin: "0 10px 6px", padding: "4px 8px", border: "1px dashed var(--dsh-mem-border)", borderRadius: 6 }, children: [
-		          (records[row2.slug]?.items ?? []).map((it) => /* @__PURE__ */ (0, import_jsx_runtime25.jsxs)("div", { style: { fontSize: 11, padding: "3px 0", borderBottom: "1px solid var(--dsh-mem-border)" }, children: [
-		            /* @__PURE__ */ (0, import_jsx_runtime25.jsx)("span", { className: tagClass(it.type), children: typeLabel(it.type) }),
+		        expanded.has(row2.slug) ? /* @__PURE__ */ (0, import_jsx_runtime26.jsxs)("div", { style: { margin: "0 10px 6px", padding: "4px 8px", border: "1px dashed var(--dsh-mem-border)", borderRadius: 6 }, children: [
+		          (records[row2.slug]?.items ?? []).map((it) => /* @__PURE__ */ (0, import_jsx_runtime26.jsxs)("div", { style: { fontSize: 11, padding: "3px 0", borderBottom: "1px solid var(--dsh-mem-border)" }, children: [
+		            /* @__PURE__ */ (0, import_jsx_runtime26.jsx)("span", { className: tagClass(it.type), children: typeLabel(it.type) }),
 		            " ",
-		            it.retired ? /* @__PURE__ */ (0, import_jsx_runtime25.jsx)("span", { style: { ...S.muted, color: "var(--dsh-mem-danger)" }, children: tr("[已退场]") }) : null,
+		            it.retired ? /* @__PURE__ */ (0, import_jsx_runtime26.jsx)("span", { style: { ...S.muted, color: "var(--dsh-mem-danger)" }, children: tr("[已退场]") }) : null,
 		            " ",
-		            /* @__PURE__ */ (0, import_jsx_runtime25.jsx)("span", { style: S.muted, children: it.updatedAt ? fmtTime(it.updatedAt) : "" }),
-		            /* @__PURE__ */ (0, import_jsx_runtime25.jsx)("div", { style: { marginTop: 2, wordBreak: "break-all", color: "var(--dsh-mem-text-2)", opacity: it.retired ? 0.55 : 1 }, children: it.content.length > 140 ? it.content.slice(0, 140) + "…" : it.content })
+		            /* @__PURE__ */ (0, import_jsx_runtime26.jsx)("span", { style: S.muted, children: it.updatedAt ? fmtTime(it.updatedAt) : "" }),
+		            /* @__PURE__ */ (0, import_jsx_runtime26.jsx)("div", { style: { marginTop: 2, wordBreak: "break-all", color: "var(--dsh-mem-text-2)", opacity: it.retired ? 0.55 : 1 }, children: it.content.length > 140 ? it.content.slice(0, 140) + "…" : it.content })
 		          ] }, it.id)),
-		          (records[row2.slug]?.items.length ?? 0) === 0 ? /* @__PURE__ */ (0, import_jsx_runtime25.jsx)("div", { style: S.muted, children: tr("该 Room 暂无记忆条目。") }) : null,
-		          (records[row2.slug]?.total ?? 0) > (records[row2.slug]?.items.length ?? 0) ? /* @__PURE__ */ (0, import_jsx_runtime25.jsx)("div", { style: { ...S.muted, fontSize: 11 }, children: tr("共") + records[row2.slug].total + tr("条,仅显示前") + records[row2.slug].items.length + tr("条") }) : null
+		          (records[row2.slug]?.items.length ?? 0) === 0 ? /* @__PURE__ */ (0, import_jsx_runtime26.jsx)("div", { style: S.muted, children: tr("该 Room 暂无记忆条目。") }) : null,
+		          (records[row2.slug]?.total ?? 0) > (records[row2.slug]?.items.length ?? 0) ? /* @__PURE__ */ (0, import_jsx_runtime26.jsx)("div", { style: { ...S.muted, fontSize: 11 }, children: tr("共") + records[row2.slug].total + tr("条,仅显示前") + records[row2.slug].items.length + tr("条") }) : null
 		        ] }) : null
 		      ] }, row2.slug);
 		    })
@@ -48360,7 +48836,7 @@ var __create = Object.create;
 		}
 		
 		// client/src/tabs/GraphTab.tsx
-		var import_react29 = require("react");
+		var import_react30 = require("react");
 		
 		// client/src/tabs/graph-ego-subgraph.ts
 		var EGO_HOPS_MAX = 3;
@@ -48460,7 +48936,7 @@ var __create = Object.create;
 		}
 		
 		// client/src/tabs/GraphCanvas.tsx
-		var import_react28 = require("react");
+		var import_react29 = require("react");
 		var import_g6 = __toESM(require_g6_min(), 1);
 		
 		// client/src/tabs/graph-seed-layout.ts
@@ -48704,7 +49180,7 @@ var __create = Object.create;
 		}
 		
 		// client/src/tabs/GraphCanvas.tsx
-		var import_jsx_runtime26 = require("react/jsx-runtime");
+		var import_jsx_runtime27 = require("react/jsx-runtime");
 		var TYPE_TOKENS = {
 		  person: "--dsh-mem-chart-1",
 		  project: "--dsh-mem-chart-2",
@@ -48725,17 +49201,17 @@ var __create = Object.create;
 		  const { full, emphasisId, fit = "center", height: canvasH = CANVAS_H } = props;
 		  const fillMode = canvasH === "fill";
 		  const realH = fillMode ? CANVAS_H : canvasH;
-		  const hostRef = (0, import_react28.useRef)(null);
-		  const pickRef = (0, import_react28.useRef)(props.onPick);
+		  const hostRef = (0, import_react29.useRef)(null);
+		  const pickRef = (0, import_react29.useRef)(props.onPick);
 		  pickRef.current = props.onPick;
-		  const emphasisRef = (0, import_react28.useRef)(emphasisId);
+		  const emphasisRef = (0, import_react29.useRef)(emphasisId);
 		  emphasisRef.current = emphasisId;
-		  const graphRef = (0, import_react28.useRef)(null);
-		  const [hovered, setHovered] = (0, import_react28.useState)(null);
-		  const hideTimerRef = (0, import_react28.useRef)(null);
-		  const nodeKey = (0, import_react28.useMemo)(() => nodeKeyOf(full), [full]);
-		  const stars = (0, import_react28.useMemo)(() => starField(nodeKey), [nodeKey]);
-		  const tips = (0, import_react28.useMemo)(() => {
+		  const graphRef = (0, import_react29.useRef)(null);
+		  const [hovered, setHovered] = (0, import_react29.useState)(null);
+		  const hideTimerRef = (0, import_react29.useRef)(null);
+		  const nodeKey = (0, import_react29.useMemo)(() => nodeKeyOf(full), [full]);
+		  const stars = (0, import_react29.useMemo)(() => starField(nodeKey), [nodeKey]);
+		  const tips = (0, import_react29.useMemo)(() => {
 		    const m = /* @__PURE__ */ new Map();
 		    const nameById = new Map(full.nodes.map((n) => [n.id, n.name]));
 		    for (const n of full.nodes) {
@@ -48762,7 +49238,7 @@ var __create = Object.create;
 		    }
 		    return m;
 		  }, [full, emphasisId]);
-		  (0, import_react28.useEffect)(() => {
+		  (0, import_react29.useEffect)(() => {
 		    const host = hostRef.current;
 		    if (!host) return;
 		    const width = host.clientWidth || 640;
@@ -48966,7 +49442,7 @@ var __create = Object.create;
 		      graphRef.current = null;
 		    };
 		  }, [full, nodeKey, fit, realH]);
-		  (0, import_react28.useEffect)(() => {
+		  (0, import_react29.useEffect)(() => {
 		    const graph = graphRef.current;
 		    if (!graph || graph.destroyed) return;
 		    for (const n of full.nodes) {
@@ -48979,19 +49455,19 @@ var __create = Object.create;
 		    });
 		  }, [emphasisId, full]);
 		  const bubbleTip = hovered ? tips.get(hovered.id) : null;
-		  return /* @__PURE__ */ (0, import_jsx_runtime26.jsxs)("div", { style: { position: "relative", width: "100%", ...fillMode ? { flex: 1, minHeight: 0 } : { height: realH }, overflow: "hidden", borderRadius: 8 }, children: [
-		    /* @__PURE__ */ (0, import_jsx_runtime26.jsx)(
+		  return /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)("div", { style: { position: "relative", width: "100%", ...fillMode ? { flex: 1, minHeight: 0 } : { height: realH }, overflow: "hidden", borderRadius: 8 }, children: [
+		    /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(
 		      "svg",
 		      {
 		        viewBox: "0 0 100 100",
 		        preserveAspectRatio: "none",
 		        "aria-hidden": "true",
 		        style: { position: "absolute", inset: 0, width: "100%", height: "100%", pointerEvents: "none" },
-		        children: stars.map((s, i) => /* @__PURE__ */ (0, import_jsx_runtime26.jsx)("circle", { cx: s.x, cy: s.y, r: s.r, fill: "var(--dsh-mem-text-3)", opacity: s.o }, i))
+		        children: stars.map((s, i) => /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("circle", { cx: s.x, cy: s.y, r: s.r, fill: "var(--dsh-mem-text-3)", opacity: s.o }, i))
 		      }
 		    ),
-		    /* @__PURE__ */ (0, import_jsx_runtime26.jsx)("div", { ref: hostRef, style: { position: "absolute", inset: 0 } }),
-		    hovered && bubbleTip && /* @__PURE__ */ (0, import_jsx_runtime26.jsx)(
+		    /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("div", { ref: hostRef, style: { position: "absolute", inset: 0 } }),
+		    hovered && bubbleTip && /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(
 		      "div",
 		      {
 		        style: {
@@ -49016,7 +49492,7 @@ var __create = Object.create;
 		}
 		
 		// client/src/tabs/GraphTab.tsx
-		var import_jsx_runtime27 = require("react/jsx-runtime");
+		var import_jsx_runtime28 = require("react/jsx-runtime");
 		var TYPE_COLORS = {
 		  person: "var(--dsh-mem-chart-1)",
 		  project: "var(--dsh-mem-chart-2)",
@@ -49032,24 +49508,24 @@ var __create = Object.create;
 		var LIST_MAX = 40;
 		function GraphTab(props) {
 		  const rpc = props.rpc;
-		  const [board, setBoard] = (0, import_react29.useState)(null);
-		  const [view, setView] = (0, import_react29.useState)("full");
-		  const userViewTouched = (0, import_react29.useRef)(false);
-		  const [egoSeed, setEgoSeed] = (0, import_react29.useState)(null);
-		  const [hops, setHops] = (0, import_react29.useState)(2);
-		  const [loading, setLoading] = (0, import_react29.useState)(false);
-		  const [error, setError] = (0, import_react29.useState)(null);
-		  const [entityDetail, setEntityDetail] = (0, import_react29.useState)(null);
-		  const [sourceRecords, setSourceRecords] = (0, import_react29.useState)([]);
-		  const [detailLoading, setDetailLoading] = (0, import_react29.useState)(false);
-		  const call2 = (0, import_react29.useCallback)(
+		  const [board, setBoard] = (0, import_react30.useState)(null);
+		  const [view, setView] = (0, import_react30.useState)("full");
+		  const userViewTouched = (0, import_react30.useRef)(false);
+		  const [egoSeed, setEgoSeed] = (0, import_react30.useState)(null);
+		  const [hops, setHops] = (0, import_react30.useState)(2);
+		  const [loading, setLoading] = (0, import_react30.useState)(false);
+		  const [error, setError] = (0, import_react30.useState)(null);
+		  const [entityDetail, setEntityDetail] = (0, import_react30.useState)(null);
+		  const [sourceRecords, setSourceRecords] = (0, import_react30.useState)([]);
+		  const [detailLoading, setDetailLoading] = (0, import_react30.useState)(false);
+		  const call2 = (0, import_react30.useCallback)(
 		    (payload) => rpc("dsh-memory/graph-preview", payload).then((r) => {
 		      if (r && r.ok) return r.value;
 		      throw new Error(r && r.error ? r.error.message : "RPC error");
 		    }),
 		    [rpc]
 		  );
-		  const loadBoard = (0, import_react29.useCallback)(() => {
+		  const loadBoard = (0, import_react30.useCallback)(() => {
 		    setLoading(true);
 		    setError(null);
 		    call2({ mode: "full", fullNodeCap: FULL_FORCE_NODE_CAP, fullEdgeCap: FULL_FORCE_EDGE_CAP }).then((v) => {
@@ -49061,17 +49537,17 @@ var __create = Object.create;
 		      if (egoSeed && !still) setEgoSeed(null);
 		    }).catch((e) => setError(String(e?.message ?? e))).finally(() => setLoading(false));
 		  }, [call2, egoSeed]);
-		  (0, import_react29.useEffect)(() => {
+		  (0, import_react30.useEffect)(() => {
 		    loadBoard();
 		  }, [loadBoard]);
-		  const openEgo = (0, import_react29.useCallback)((id) => {
+		  const openEgo = (0, import_react30.useCallback)((id) => {
 		    setEgoSeed(id);
 		    setView("ego");
 		  }, []);
 		  const stats = board?.stats ?? null;
 		  const fullBlock = board?.full;
 		  const seedId = egoSeed ?? board?.seeds[0]?.node.id ?? null;
-		  (0, import_react29.useEffect)(() => {
+		  (0, import_react30.useEffect)(() => {
 		    if (view !== "ego" || !seedId) {
 		      setEntityDetail(null);
 		      setSourceRecords([]);
@@ -49102,14 +49578,14 @@ var __create = Object.create;
 		      cancelled = true;
 		    };
 		  }, [view, seedId, rpc]);
-		  const meta = (0, import_react29.useMemo)(() => new Map((fullBlock?.nodes ?? []).map((n) => [n.id, n])), [fullBlock]);
-		  const sub = (0, import_react29.useMemo)(() => egoSubgraph(fullBlock, seedId, hops), [fullBlock, seedId, hops]);
-		  const subFull = (0, import_react29.useMemo)(
+		  const meta = (0, import_react30.useMemo)(() => new Map((fullBlock?.nodes ?? []).map((n) => [n.id, n])), [fullBlock]);
+		  const sub = (0, import_react30.useMemo)(() => egoSubgraph(fullBlock, seedId, hops), [fullBlock, seedId, hops]);
+		  const subFull = (0, import_react30.useMemo)(
 		    () => ({ nodes: sub.nodes, edges: sub.edges, truncated: sub.truncated }),
 		    [sub]
 		  );
 		  const seedNode = seedId ? meta.get(seedId) ?? null : null;
-		  const direct = (0, import_react29.useMemo)(() => {
+		  const direct = (0, import_react30.useMemo)(() => {
 		    if (!fullBlock || !seedId) return [];
 		    const rows2 = [];
 		    for (const e of fullBlock.edges) {
@@ -49123,7 +49599,7 @@ var __create = Object.create;
 		    }
 		    return groupNeighbors(rows2);
 		  }, [fullBlock, seedId, meta]);
-		  const rows = (0, import_react29.useMemo)(() => {
+		  const rows = (0, import_react30.useMemo)(() => {
 		    const relOf = new Map(direct.map((d) => [d.id, d]));
 		    const out = [];
 		    for (const n of sub.nodes) {
@@ -49135,12 +49611,12 @@ var __create = Object.create;
 		    out.sort((a, b) => a.depth !== b.depth ? a.depth - b.depth : a.name < b.name ? -1 : a.name > b.name ? 1 : 0);
 		    return out;
 		  }, [sub, direct]);
-		  const growable = (0, import_react29.useMemo)(() => canGrow(fullBlock, seedId, hops), [fullBlock, seedId, hops]);
+		  const growable = (0, import_react30.useMemo)(() => canGrow(fullBlock, seedId, hops), [fullBlock, seedId, hops]);
 		  const seedDegree = seedId ? stats ? direct.length : 0 : 0;
-		  return /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)("div", { children: [
-		    /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)("div", { style: { ...S.flexRow, marginBottom: 10 }, children: [
-		      /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("span", { style: S.muted, children: loading && board === null ? tr("加载中…") : stats ? tr("节点 {p1} · 边 {p2} · 因果 {p3}", { p1: stats.nodes, p2: stats.edges, p3: stats.causalEdges }) + (stats.pendingJobs > 0 || (stats.deadJobs ?? 0) > 0 ? stats.deadJobs && stats.deadJobs > 0 ? tr("· 投影 完成{p1}/失败{p2}/排队{p3}", { p1: stats.jobsTotal - stats.pendingJobs - stats.deadJobs, p2: stats.deadJobs, p3: stats.pendingJobs }) : tr("· 构建中 {p1}/{p2}", { p1: stats.jobsTotal - stats.pendingJobs, p2: stats.jobsTotal }) : "") : "—" }),
-		      stats && (stats.deadJobs ?? 0) > 0 ? /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)(
+		  return /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("div", { children: [
+		    /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("div", { style: { ...S.flexRow, marginBottom: 10 }, children: [
+		      /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("span", { style: S.muted, children: loading && board === null ? tr("加载中…") : stats ? tr("节点 {p1} · 边 {p2} · 因果 {p3}", { p1: stats.nodes, p2: stats.edges, p3: stats.causalEdges }) + (stats.pendingJobs > 0 || (stats.deadJobs ?? 0) > 0 ? stats.deadJobs && stats.deadJobs > 0 ? tr("· 投影 完成{p1}/失败{p2}/排队{p3}", { p1: stats.jobsTotal - stats.pendingJobs - stats.deadJobs, p2: stats.deadJobs, p3: stats.pendingJobs }) : tr("· 构建中 {p1}/{p2}", { p1: stats.jobsTotal - stats.pendingJobs, p2: stats.jobsTotal }) : "") : "—" }),
+		      stats && (stats.deadJobs ?? 0) > 0 ? /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)(
 		        "button",
 		        {
 		          style: { ...S.segBtn, fontSize: 11, padding: "1px 8px", cursor: "pointer", marginLeft: 6 },
@@ -49155,16 +49631,16 @@ var __create = Object.create;
 		          ]
 		        }
 		      ) : null,
-		      /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("div", { style: S.grow }),
-		      /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)("div", { style: S.seg, children: [
-		        /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)("button", { style: view === "full" ? { ...S.segBtn, ...S.segBtnOn } : S.segBtn, title: tr("全图星图：所有可见实体与关系一张图"), onClick: () => {
+		      /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("div", { style: S.grow }),
+		      /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("div", { style: S.seg, children: [
+		        /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("button", { style: view === "full" ? { ...S.segBtn, ...S.segBtnOn } : S.segBtn, title: tr("全图星图：所有可见实体与关系一张图"), onClick: () => {
 		          userViewTouched.current = true;
 		          setView("full");
 		        }, children: [
 		          tr("全图"),
 		          " "
 		        ] }),
-		        /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)("button", { style: view === "ego" ? { ...S.segBtn, ...S.segBtnOn } : S.segBtn, title: tr("邻域子图：以起点按跳数裁剪的浮动小图"), onClick: () => {
+		        /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("button", { style: view === "ego" ? { ...S.segBtn, ...S.segBtnOn } : S.segBtn, title: tr("邻域子图：以起点按跳数裁剪的浮动小图"), onClick: () => {
 		          userViewTouched.current = true;
 		          setView("ego");
 		        }, children: [
@@ -49172,7 +49648,7 @@ var __create = Object.create;
 		          " "
 		        ] })
 		      ] }),
-		      view === "ego" ? /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("div", { style: S.seg, title: tr("从起点向外展开几跳"), children: Array.from({ length: EGO_HOPS_MAX }, (_, i) => i + 1).map((h) => /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)(
+		      view === "ego" ? /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("div", { style: S.seg, title: tr("从起点向外展开几跳"), children: Array.from({ length: EGO_HOPS_MAX }, (_, i) => i + 1).map((h) => /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)(
 		        "button",
 		        {
 		          style: hops === h ? { ...S.segBtn, ...S.segBtnOn } : S.segBtn,
@@ -49187,7 +49663,7 @@ var __create = Object.create;
 		        },
 		        h
 		      )) }) : null,
-		      view === "ego" ? /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)(
+		      view === "ego" ? /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)(
 		        NButton,
 		        {
 		          onClick: () => {
@@ -49202,20 +49678,20 @@ var __create = Object.create;
 		          ]
 		        }
 		      ) : null,
-		      /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(NButton, { onClick: loadBoard, children: tr("刷新") })
+		      /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(NButton, { onClick: loadBoard, children: tr("刷新") })
 		    ] }),
-		    error ? /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)("div", { style: S.error, children: [
+		    error ? /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("div", { style: S.error, children: [
 		      error,
 		      " ",
 		      " ",
-		      /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(NButton, { onClick: loadBoard, children: tr("重试") })
+		      /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(NButton, { onClick: loadBoard, children: tr("重试") })
 		    ] }) : null,
-		    stats && stats.nodes === 0 && !error ? /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)("p", { style: S.intro, children: [
+		    stats && stats.nodes === 0 && !error ? /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("p", { style: S.intro, children: [
 		      tr("图谱还没有内容。"),
 		      graphEnableHint(),
 		      tr("（注意：这里指的是「{p1}」开关，不是「{p2}」——后者只管模型能不能读图）", { p1: tr(GRAPH_FEATURE_LABEL), p2: tr(GRAPH_TOOL_LABEL) })
 		    ] }) : null,
-		    board && board.seeds.length > 1 && (view === "full" || view === "ego") ? /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("div", { style: { ...S.flexRow, marginBottom: 8, flexWrap: "wrap", gap: 6 }, children: board.seeds.map((s) => /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(
+		    board && board.seeds.length > 1 && (view === "full" || view === "ego") ? /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("div", { style: { ...S.flexRow, marginBottom: 8, flexWrap: "wrap", gap: 6 }, children: board.seeds.map((s) => /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(
 		      "button",
 		      {
 		        className: egoSeed === s.node.id ? "dsh-mem-tab dsh-mem-tab-on" : "dsh-mem-tab",
@@ -49225,9 +49701,9 @@ var __create = Object.create;
 		      },
 		      s.node.id
 		    )) }) : null,
-		    view === "full" && fullBlock && fullBlock.nodes.length > 0 ? /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)("div", { style: { marginBottom: 10 }, children: [
-		      /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(GraphCanvas, { full: fullBlock, onPick: openEgo, height: FULL_H }),
-		      /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)("div", { style: { ...S.muted, marginTop: 4 }, children: [
+		    view === "full" && fullBlock && fullBlock.nodes.length > 0 ? /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("div", { style: { marginBottom: 10 }, children: [
+		      /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(GraphCanvas, { full: fullBlock, onPick: openEgo, height: FULL_H }),
+		      /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("div", { style: { ...S.muted, marginTop: 4 }, children: [
 		        tr("拖动空白平移 · 滚轮缩放"),
 		        " ",
 		        " ",
@@ -49244,13 +49720,13 @@ var __create = Object.create;
 		        fullBlock.nodes.length >= INITIAL_FOCAL_MIN_NODES ? tr("· 首屏聚焦核心枢纽,其余星点陆续补上(拉近收拢到骨架、拉远扩大范围)") : ""
 		      ] })
 		    ] }) : null,
-		    view === "ego" ? !fullBlock ? /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("p", { style: S.intro, children: tr("当前服务端未提供全图块（旧版本降级），邻域视图无法本地裁剪。请点刷新重试。") }) : !seedNode ? /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)("p", { style: S.intro, children: [
+		    view === "ego" ? !fullBlock ? /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("p", { style: S.intro, children: tr("当前服务端未提供全图块（旧版本降级），邻域视图无法本地裁剪。请点刷新重试。") }) : !seedNode ? /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("p", { style: S.intro, children: [
 		      tr("起点不可见（可能已被取代或归档）。"),
 		      board && board.seeds.length > 0 ? tr("可从上方种子榜另选起点，或回全图单击任一星点。") : tr("回全图看看。")
-		    ] }) : /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)("div", { style: { marginBottom: 10 }, children: [
-		      /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)("div", { style: { ...S.muted, fontSize: 12, marginBottom: 4 }, children: [
+		    ] }) : /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("div", { style: { marginBottom: 10 }, children: [
+		      /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("div", { style: { ...S.muted, fontSize: 12, marginBottom: 4 }, children: [
 		        tr("起点:"),
-		        /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("b", { children: seedNode.name }),
+		        /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("b", { children: seedNode.name }),
 		        "(",
 		        seedNode.type,
 		        " ",
@@ -49272,7 +49748,7 @@ var __create = Object.create;
 		        sub.truncated ? tr("· 已达子图上限,另有 {p1} 个连通节点未画", { p1: sub.cutByCap }) : "",
 		        sub.seedFound && !growable && hops < EGO_HOPS_MAX ? tr("· 再展开也没有新节点了") : ""
 		      ] }),
-		      /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(
+		      /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(
 		        GraphCanvas,
 		        {
 		          full: subFull,
@@ -49283,123 +49759,123 @@ var __create = Object.create;
 		        },
 		        `${seedId}|${hops}`
 		      ),
-		      /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)("div", { style: { ...S.muted, marginTop: 4, marginBottom: 8 }, children: [
+		      /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("div", { style: { ...S.muted, marginTop: 4, marginBottom: 8 }, children: [
 		        tr("悬停星点 = 在浮层里看完整名称与类型 · 单击星点 = 改起点继续展开 · 拖拽钉位与全图一致"),
 		        " "
 		      ] }),
-		      rows.length > 0 ? /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)("div", { children: [
-		        /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("div", { style: { ...S.muted, fontSize: 12, marginBottom: 4 }, children: tr("关系清单（按跳数由近及远）") }),
-		        rows.slice(0, LIST_MAX).map((r) => /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)("div", { style: { ...S.flexRow, gap: 6, padding: "2px 0", fontSize: 12.5 }, children: [
-		          /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)("span", { style: { color: "var(--dsh-mem-text-3)", minWidth: 30 }, children: [
+		      rows.length > 0 ? /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("div", { children: [
+		        /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("div", { style: { ...S.muted, fontSize: 12, marginBottom: 4 }, children: tr("关系清单（按跳数由近及远）") }),
+		        rows.slice(0, LIST_MAX).map((r) => /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("div", { style: { ...S.flexRow, gap: 6, padding: "2px 0", fontSize: 12.5 }, children: [
+		          /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("span", { style: { color: "var(--dsh-mem-text-3)", minWidth: 30 }, children: [
 		            r.depth,
 		            " ",
 		            tr("跳")
 		          ] }),
-		          /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(
+		          /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(
 		            "span",
 		            {
 		              style: { width: 9, height: 9, borderRadius: 9, background: TYPE_COLORS[r.type] ?? FALLBACK_COLOR2, display: "inline-block" }
 		            }
 		          ),
-		          /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("button", { className: "dsh-mem-tab", style: { border: "none", background: "none", cursor: "pointer", padding: 0 }, onClick: () => openEgo(r.id), title: tr("以此为新起点"), children: r.name }),
-		          /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("span", { style: { color: "var(--dsh-mem-text-3)" }, children: r.type }),
-		          r.relations.length > 0 ? /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("span", { style: { color: r.causal ? "var(--dsh-mem-accent)" : "var(--dsh-mem-text-3)", fontWeight: r.causal ? 600 : 400 }, children: r.relations.join("·") }) : /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("span", { style: { color: "var(--dsh-mem-text-3)" }, children: hops > 1 ? tr("间接相连") : "" })
+		          /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("button", { className: "dsh-mem-tab", style: { border: "none", background: "none", cursor: "pointer", padding: 0 }, onClick: () => openEgo(r.id), title: tr("以此为新起点"), children: r.name }),
+		          /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("span", { style: { color: "var(--dsh-mem-text-3)" }, children: r.type }),
+		          r.relations.length > 0 ? /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("span", { style: { color: r.causal ? "var(--dsh-mem-accent)" : "var(--dsh-mem-text-3)", fontWeight: r.causal ? 600 : 400 }, children: r.relations.join("·") }) : /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("span", { style: { color: "var(--dsh-mem-text-3)" }, children: hops > 1 ? tr("间接相连") : "" })
 		        ] }, r.id)),
-		        rows.length > LIST_MAX ? /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)("div", { style: S.muted, children: [
+		        rows.length > LIST_MAX ? /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("div", { style: S.muted, children: [
 		          tr("另有"),
 		          " ",
 		          rows.length - LIST_MAX,
 		          " ",
 		          tr("个节点未列出。")
 		        ] }) : null
-		      ] }) : /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)("p", { style: S.intro, children: [
+		      ] }) : /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("p", { style: S.intro, children: [
 		        tr("这个起点在"),
 		        " ",
 		        hops,
 		        " ",
 		        tr("跳内没有其它可达节点（孤点，或关系还没投影出来）。")
 		      ] }),
-		      detailLoading ? /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("div", { style: { ...S.muted, marginTop: 12 }, children: tr("加载实体详情…") }) : entityDetail ? /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)("div", { style: { marginTop: 12, padding: "10px 12px", border: "1px solid var(--dsh-mem-border)", borderRadius: 6, fontSize: 12.5, lineHeight: 1.6 }, children: [
-		        /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)("div", { style: { fontWeight: 600, marginBottom: 4 }, children: [
+		      detailLoading ? /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("div", { style: { ...S.muted, marginTop: 12 }, children: tr("加载实体详情…") }) : entityDetail ? /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("div", { style: { marginTop: 12, padding: "10px 12px", border: "1px solid var(--dsh-mem-border)", borderRadius: 6, fontSize: 12.5, lineHeight: 1.6 }, children: [
+		        /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("div", { style: { fontWeight: 600, marginBottom: 4 }, children: [
 		          entityDetail.name,
-		          /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)("span", { style: { color: "var(--dsh-mem-text-3)", marginLeft: 6 }, children: [
+		          /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("span", { style: { color: "var(--dsh-mem-text-3)", marginLeft: 6 }, children: [
 		            "(",
 		            entityDetail.type,
 		            ")"
 		          ] }),
-		          entityDetail.aliases.length > 0 && /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)("span", { style: { color: "var(--dsh-mem-text-3)", marginLeft: 6 }, children: [
+		          entityDetail.aliases.length > 0 && /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("span", { style: { color: "var(--dsh-mem-text-3)", marginLeft: 6 }, children: [
 		            tr("别名:"),
 		            " ",
 		            entityDetail.aliases.join(", ")
 		          ] })
 		        ] }),
-		        /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)("div", { children: [
-		          /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("span", { style: { color: "var(--dsh-mem-text-3)" }, children: tr("状态:") }),
+		        /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("div", { children: [
+		          /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("span", { style: { color: "var(--dsh-mem-text-3)" }, children: tr("状态:") }),
 		          " ",
 		          entityDetail.status,
 		          " · ",
-		          /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("span", { style: { color: "var(--dsh-mem-text-3)" }, children: tr("置信度:") }),
+		          /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("span", { style: { color: "var(--dsh-mem-text-3)" }, children: tr("置信度:") }),
 		          " ",
 		          (entityDetail.confidence * 100).toFixed(0),
 		          "%"
 		        ] }),
-		        entityDetail.currentState && /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)("div", { style: { marginTop: 3 }, children: [
-		          /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("span", { style: { color: "var(--dsh-mem-text-3)" }, children: tr("当前状态:") }),
+		        entityDetail.currentState && /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("div", { style: { marginTop: 3 }, children: [
+		          /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("span", { style: { color: "var(--dsh-mem-text-3)" }, children: tr("当前状态:") }),
 		          " ",
 		          entityDetail.currentState
 		        ] }),
-		        entityDetail.facts.length > 0 && /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)("details", { style: { marginTop: 4 }, children: [
-		          /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)("summary", { style: { cursor: "pointer", color: "var(--dsh-mem-text-3)" }, children: [
+		        entityDetail.facts.length > 0 && /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("details", { style: { marginTop: 4 }, children: [
+		          /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("summary", { style: { cursor: "pointer", color: "var(--dsh-mem-text-3)" }, children: [
 		            "Facts (",
 		            entityDetail.facts.length,
 		            ")"
 		          ] }),
-		          entityDetail.facts.filter((f) => f.status === "active").map((f) => /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)("div", { style: { paddingLeft: 8 }, children: [
+		          entityDetail.facts.filter((f) => f.status === "active").map((f) => /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("div", { style: { paddingLeft: 8 }, children: [
 		            f.key,
 		            ": ",
 		            Array.isArray(f.value) ? f.value.join(", ") : f.value
 		          ] }, f.id))
 		        ] }),
-		        sourceRecords.length > 0 && /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)("details", { style: { marginTop: 4 }, open: true, children: [
-		          /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)("summary", { style: { cursor: "pointer", color: "var(--dsh-mem-text-3)" }, children: [
+		        sourceRecords.length > 0 && /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("details", { style: { marginTop: 4 }, open: true, children: [
+		          /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("summary", { style: { cursor: "pointer", color: "var(--dsh-mem-text-3)" }, children: [
 		            tr("来源记录 ("),
 		            sourceRecords.length,
 		            ")"
 		          ] }),
-		          sourceRecords.map((r) => /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)("div", { style: { paddingLeft: 8, marginBottom: 10, borderBottom: "1px solid var(--dsh-mem-border, #eee)", paddingBottom: 8 }, children: [
-		            /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("div", { style: { fontSize: 14, fontWeight: 700, marginBottom: 4 }, children: r.name ?? tr("(无标题)") }),
-		            /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)("div", { style: { display: "flex", flexWrap: "wrap", gap: 5, alignItems: "center", marginBottom: 4 }, children: [
-		              /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("span", { className: tagClass(r.type), children: typeLabel(r.type) }),
-		              /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("span", { style: { fontSize: 11, padding: "1px 6px", borderRadius: 999, border: "1px solid var(--dsh-mem-border)", color: "var(--dsh-mem-text-2)", whiteSpace: "nowrap" }, children: r.scope === "workspace" ? tr("工作区") : tr("全局") }),
-		              r.maturity && /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("span", { style: { fontSize: 11, padding: "1px 6px", borderRadius: 999, border: "1px solid var(--dsh-mem-border)", color: "var(--dsh-mem-text-2)", whiteSpace: "nowrap" }, children: r.maturity === "high" ? tr("成熟·高") : r.maturity === "mid" ? tr("成熟·中") : tr("成熟·低") }),
-		              /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)("span", { style: { fontSize: 11, padding: "1px 6px", borderRadius: 999, border: "1px solid var(--dsh-mem-border)", color: "var(--dsh-mem-text-2)", whiteSpace: "nowrap" }, children: [
+		          sourceRecords.map((r) => /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("div", { style: { paddingLeft: 8, marginBottom: 10, borderBottom: "1px solid var(--dsh-mem-border, #eee)", paddingBottom: 8 }, children: [
+		            /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("div", { style: { fontSize: 14, fontWeight: 700, marginBottom: 4 }, children: r.name ?? tr("(无标题)") }),
+		            /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("div", { style: { display: "flex", flexWrap: "wrap", gap: 5, alignItems: "center", marginBottom: 4 }, children: [
+		              /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("span", { className: tagClass(r.type), children: typeLabel(r.type) }),
+		              /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("span", { style: { fontSize: 11, padding: "1px 6px", borderRadius: 999, border: "1px solid var(--dsh-mem-border)", color: "var(--dsh-mem-text-2)", whiteSpace: "nowrap" }, children: r.scope === "workspace" ? tr("工作区") : tr("全局") }),
+		              r.maturity && /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("span", { style: { fontSize: 11, padding: "1px 6px", borderRadius: 999, border: "1px solid var(--dsh-mem-border)", color: "var(--dsh-mem-text-2)", whiteSpace: "nowrap" }, children: r.maturity === "high" ? tr("成熟·高") : r.maturity === "mid" ? tr("成熟·中") : tr("成熟·低") }),
+		              /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("span", { style: { fontSize: 11, padding: "1px 6px", borderRadius: 999, border: "1px solid var(--dsh-mem-border)", color: "var(--dsh-mem-text-2)", whiteSpace: "nowrap" }, children: [
 		                "P",
 		                r.priority
 		              ] })
 		            ] }),
-		            r.createdAt && /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)("div", { style: { fontSize: 11.5, color: "var(--dsh-mem-text-3)", marginBottom: 2 }, children: [
+		            r.createdAt && /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("div", { style: { fontSize: 11.5, color: "var(--dsh-mem-text-3)", marginBottom: 2 }, children: [
 		              tr("创建:"),
 		              " ",
 		              fmtTime(r.createdAt)
 		            ] }),
-		            r.scene && /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)("div", { style: { fontSize: 12, marginBottom: 2 }, children: [
-		              /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("b", { children: tr("情境：") }),
+		            r.scene && /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("div", { style: { fontSize: 12, marginBottom: 2 }, children: [
+		              /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("b", { children: tr("情境：") }),
 		              r.scene
 		            ] }),
-		            /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)("div", { style: { fontSize: 12, marginBottom: 4 }, children: [
-		              /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("b", { children: tr("范围：") }),
+		            /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("div", { style: { fontSize: 12, marginBottom: 4 }, children: [
+		              /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("b", { children: tr("范围：") }),
 		              r.scope === "workspace" ? tr("指定工作区") + (r.workspaceId ? ` (${r.workspaceId})` : "") : tr("用户默认 (global)")
 		            ] }),
-		            r.keywords && r.keywords.length > 0 && /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)("div", { style: { marginBottom: 4 }, children: [
-		              /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("div", { style: { fontSize: 12, fontWeight: 700, marginBottom: 2 }, children: tr("关键词") }),
-		              /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("div", { style: { display: "flex", flexWrap: "wrap", gap: 5 }, children: r.keywords.map((kw, i) => /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("span", { style: { fontSize: 11, padding: "2px 8px", borderRadius: 999, border: "1px solid var(--dsh-mem-border)", color: "var(--dsh-mem-text-2)", whiteSpace: "nowrap" }, children: kw }, i)) })
+		            r.keywords && r.keywords.length > 0 && /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("div", { style: { marginBottom: 4 }, children: [
+		              /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("div", { style: { fontSize: 12, fontWeight: 700, marginBottom: 2 }, children: tr("关键词") }),
+		              /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("div", { style: { display: "flex", flexWrap: "wrap", gap: 5 }, children: r.keywords.map((kw, i) => /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("span", { style: { fontSize: 11, padding: "2px 8px", borderRadius: 999, border: "1px solid var(--dsh-mem-border)", color: "var(--dsh-mem-text-2)", whiteSpace: "nowrap" }, children: kw }, i)) })
 		            ] }),
-		            /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("div", { style: { fontSize: 12.5, marginTop: 4, maxHeight: 240, overflow: "auto" }, children: /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(MarkdownBody, { text: r.content }) })
+		            /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("div", { style: { fontSize: 12.5, marginTop: 4, maxHeight: 240, overflow: "auto" }, children: /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(MarkdownBody, { text: r.content }) })
 		          ] }, r.id))
 		        ] })
 		      ] }) : null
 		    ] }) : null,
-		    stats && stats.nodes > 0 && stats.edges === 0 && !error ? /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)("p", { style: S.intro, children: [
+		    stats && stats.nodes > 0 && stats.edges === 0 && !error ? /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("p", { style: S.intro, children: [
 		      tr("已有"),
 		      " ",
 		      stats.nodes,
@@ -49410,13 +49886,13 @@ var __create = Object.create;
 		}
 		
 		// client/src/tabs/ScenesTab.tsx
-		var import_react30 = require("react");
-		var import_jsx_runtime28 = require("react/jsx-runtime");
+		var import_react31 = require("react");
+		var import_jsx_runtime29 = require("react/jsx-runtime");
 		function SceneCard(props) {
 		  const s = props.s;
-		  const [open, setOpen] = (0, import_react30.useState)(false);
-		  return /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("div", { className: "dsh-mem-card dsh-mem-card-hover", style: S.card, children: [
-		    /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)(
+		  const [open, setOpen] = (0, import_react31.useState)(false);
+		  return /* @__PURE__ */ (0, import_jsx_runtime29.jsxs)("div", { className: "dsh-mem-card dsh-mem-card-hover", style: S.card, children: [
+		    /* @__PURE__ */ (0, import_jsx_runtime29.jsxs)(
 		      "div",
 		      {
 		        style: { ...S.sceneHead, cursor: "pointer", userSelect: "none" },
@@ -49424,23 +49900,23 @@ var __create = Object.create;
 		          setOpen(!open);
 		        },
 		        children: [
-		          /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("span", { className: "dsh-mem-scene-chev", style: { transform: open ? "rotate(90deg)" : "none" }, children: "▸" }),
-		          /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("span", { style: S.sceneTitle, children: s.path }),
-		          s.heat ? /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("span", { style: S.muted, children: tr("热度") + s.heat }) : null,
-		          /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("div", { style: S.grow }),
-		          /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("span", { style: S.muted, children: tr("更新") + fmtTime(s.updated) })
+		          /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("span", { className: "dsh-mem-scene-chev", style: { transform: open ? "rotate(90deg)" : "none" }, children: "▸" }),
+		          /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("span", { style: S.sceneTitle, children: s.path }),
+		          s.heat ? /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("span", { style: S.muted, children: tr("热度") + s.heat }) : null,
+		          /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("div", { style: S.grow }),
+		          /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("span", { style: S.muted, children: tr("更新") + fmtTime(s.updated) })
 		        ]
 		      }
 		    ),
-		    s.summary ? /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("div", { style: { ...S.muted, marginBottom: 6 }, children: s.summary }) : null,
-		    open ? /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("pre", { style: S.pre, children: s.content || tr("(空)") }) : null
+		    s.summary ? /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("div", { style: { ...S.muted, marginBottom: 6 }, children: s.summary }) : null,
+		    open ? /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("pre", { style: S.pre, children: s.content || tr("(空)") }) : null
 		  ] });
 		}
 		function ScenesTab(props) {
 		  const rpc = props.rpc;
-		  const [items, setItems] = (0, import_react30.useState)(null);
-		  const [error, setError] = (0, import_react30.useState)(null);
-		  const load = (0, import_react30.useCallback)(() => {
+		  const [items, setItems] = (0, import_react31.useState)(null);
+		  const [error, setError] = (0, import_react31.useState)(null);
+		  const load = (0, import_react31.useCallback)(() => {
 		    rpc("dsh-memory/scenes", {}).then((r) => {
 		      if (r && r.ok) {
 		        setItems(r.value.items);
@@ -49450,246 +49926,28 @@ var __create = Object.create;
 		      setError(String(e && e.message || e));
 		    });
 		  }, [rpc]);
-		  (0, import_react30.useEffect)(() => {
+		  (0, import_react31.useEffect)(() => {
 		    load();
 		  }, [load]);
-		  return /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("div", { children: [
-		    /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("div", { style: { ...S.flexRow, marginBottom: 10 }, children: [
-		      /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("span", { style: S.muted, children: items ? items.length + tr("个场景块") : tr("加载中…") }),
-		      /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("div", { style: S.grow }),
-		      /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(NButton, { onClick: load, children: tr("刷新") })
+		  return /* @__PURE__ */ (0, import_jsx_runtime29.jsxs)("div", { children: [
+		    /* @__PURE__ */ (0, import_jsx_runtime29.jsxs)("div", { style: { ...S.flexRow, marginBottom: 10 }, children: [
+		      /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("span", { style: S.muted, children: items ? items.length + tr("个场景块") : tr("加载中…") }),
+		      /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("div", { style: S.grow }),
+		      /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(NButton, { onClick: load, children: tr("刷新") })
 		    ] }),
-		    error ? /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("div", { style: S.error, children: error }) : null,
-		    items && items.length === 0 ? /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("p", { style: S.intro, children: tr("暂无场景块。累计 5 条新记忆后 L2 会自动整合出第一个场景。") }) : null,
+		    error ? /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("div", { style: S.error, children: error }) : null,
+		    items && items.length === 0 ? /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("p", { style: S.intro, children: tr("暂无场景块。累计 5 条新记忆后 L2 会自动整合出第一个场景。") }) : null,
 		    (items || []).map((s) => {
-		      return /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(SceneCard, { s }, s.path);
+		      return /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(SceneCard, { s }, s.path);
 		    })
 		  ] });
 		}
 		
-		// client/src/star-row-copy.ts
-		var REPO_URL = "https://github.com/drscrewdriver/dsh-prime-memory";
-		var STAR_NS = "prime-memory";
-		var STAR_VARIANT = "S";
-		var STAR_COPY = {
-		  zh: { ask: "觉得省事了？一颗 Star 让工具被更多人看见" },
-		  en: { ask: "Finding it handy? A star helps more people discover this tool" },
-		  ja: { ask: "便利でしたら⭐で、このツールがもっと届きます" },
-		  ko: { ask: "유용했다면 ⭐ 하나로 더 많은 사용자에게 닿습니다" },
-		  fr: { ask: "Utile ? Une étoile aide cet outil à être découvert" },
-		  de: { ask: "Nützlich? Ein Stern hilft dem Tool, gesehen zu werden" },
-		  it: { ask: "Ti è utile? Una stella aiuta questo tool a farsi scoprire" },
-		  ru: { ask: "Пригодилось? Звезда поможет большему числу людей узнать о tool" },
-		  es: { ask: "¿Te resulta útil? Una estrella ayuda a que más gente lo descubra" },
-		  pt: { ask: "Achou útil? Uma estrela ajuda mais pessoas a descobrir a ferramenta" }
-		};
-		var STAR_LANGS = ["zh", "en", "ja", "ko", "fr", "de", "it", "ru", "es", "pt"];
-		var GITHUB_MARK_PATH = "M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332 -5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12";
-		var STYLE_ID = "dsh-star-row-style";
-		var STYLE_CSS = [
-		  ".dsh-star-row{display:flex;align-items:center;gap:7px;font-size:12px;",
-		  "line-height:1.5;color:inherit;text-decoration:none;opacity:.72;padding:3px 0;",
-		  "margin-top:6px;min-width:0;flex-wrap:wrap}",
-		  ".dsh-star-row:hover{opacity:1;text-decoration:underline}",
-		  ".dsh-star-row svg{width:14px;height:14px;flex:none;display:block}",
-		  ".dsh-star-row .dsh-star-ask{opacity:.85;font-weight:400}"
-		].join("");
-		function pickLang() {
-		  const tag = typeof document !== "undefined" && document.documentElement.lang || "";
-		  const low = tag.toLowerCase();
-		  for (const cand of STAR_LANGS) {
-		    if (low.startsWith(cand)) return STAR_COPY[cand];
-		  }
-		  return STAR_COPY.en;
-		}
-		var STAR_VERSION = "0.32.2";
-		var STAR_FOOT_COPY = {
-		  zh: { ask: "觉得好用？", star: "去 GitHub 点个 Star", issue: "反馈建议 / 提 issue", support: "我已支持" },
-		  en: { ask: "Finding it useful?", star: "Star on GitHub", issue: "Feedback / open an issue", support: "Supported, thanks" },
-		  ja: { ask: "お役に立っていますか？", star: "GitHub でスター", issue: "ご意見・不具合報告", support: "サポートしました" },
-		  ko: { ask: "유용한가요?", star: "GitHub 에서 스타", issue: "피드백 / 이슈 열기", support: "지원했습니다" },
-		  fr: { ask: "Utile ?", star: "Une étoile sur GitHub", issue: "Retour / ouvrir un ticket", support: "Déjà soutenu" },
-		  de: { ask: "Hilfreich?", star: "Stern auf GitHub", issue: "Feedback / Issue öffnen", support: "Unterstützt, danke" },
-		  it: { ask: "Ti è utile?", star: "Stella su GitHub", issue: "Feedback / apri una issue", support: "Ho già supportato" },
-		  ru: { ask: "Полезно?", star: "Звезда на GitHub", issue: "Отзыв / открыть issue", support: "Уже поддержал" },
-		  es: { ask: "¿Te resulta útil?", star: "Danos una estrella", issue: "Sugerencias / abrir issue", support: "Ya lo apoyé" },
-		  pt: { ask: "Achou útil?", star: "Dê uma estrela no GitHub", issue: "Feedback / abrir uma issue", support: "Já apoiei" }
-		};
-		var STAR_FOOT_STYLE_ID = "dsh-star-foot-style";
-		var STAR_FOOT_STYLE = [
-		  ".dsh-star-foot{display:flex;flex-direction:column;align-items:flex-start;gap:6px;",
-		  "font-size:12px;line-height:1.6;color:inherit;opacity:.85;margin-top:10px}",
-		  ".dsh-star-foot:hover{opacity:1}",
-		  ".dsh-star-foot-line{display:flex;align-items:center;gap:6px;flex-wrap:wrap;min-width:0}",
-		  ".dsh-star-foot .dsh-star-ver{opacity:.6;font-variant-numeric:tabular-nums}",
-		  ".dsh-star-foot .dsh-star-dot{opacity:.4}",
-		  ".dsh-star-foot .dsh-star-ask{opacity:.8;font-weight:400}",
-		  // 描边胶囊：star / 我已支持 / issue 三个动作外观一致。原先「我已支持」是零边框下划线文字、
-		  // issue 是裸链接，整块读起来像一坨链接而不是可点的动作。**不填色不用色面函数**（部分仓有
-		  // CSS purity 门禁），hover 仅升 opacity，颜色全走 currentColor，深浅主题自洽。
-		  ".dsh-star-btn{display:inline-flex;align-items:center;gap:4px;flex:none;appearance:none;",
-		  "font:inherit;font-size:11px;line-height:1.5;padding:2px 10px;border-radius:999px;",
-		  "border:1px solid currentColor;background:transparent;color:inherit;cursor:pointer;",
-		  "text-decoration:none;opacity:.75}",
-		  ".dsh-star-btn:hover{opacity:1;text-decoration:none}",
-		  ".dsh-star-foot-collapsed{display:flex;align-items:center;gap:8px;flex-wrap:wrap;",
-		  "font-size:12px;line-height:1.6;color:inherit;opacity:.72;margin-top:10px}",
-		  ".dsh-star-foot-collapsed .dsh-star-row{display:inline-flex;align-items:center;gap:7px;",
-		  "color:inherit;text-decoration:none}",
-		  ".dsh-star-foot-collapsed a{color:inherit;text-decoration:none}"
-		].join("");
-		function starLang() {
-		  const tag = typeof document !== "undefined" && document.documentElement.lang || "";
-		  const low = tag.toLowerCase();
-		  for (const cand of STAR_LANGS) if (low.startsWith(cand)) return cand;
-		  return "en";
-		}
-		var STAR_SUPPORT_KEY = "dsh.star." + STAR_NS + ".v4.supported";
-		var STAR_SUPPORTED_KEY_V3 = "dsh.star." + STAR_NS + ".v3.supported";
-		var STAR_DISMISS_KEY_V2 = "dsh.star." + STAR_NS + ".v2.dismissed";
-		var STAR_DISMISS_KEY_V1 = "dsh.star." + STAR_NS + ".dismissed";
-		function starSupported() {
-		  try {
-		    return localStorage.getItem(STAR_SUPPORT_KEY) === "1";
-		  } catch {
-		    return false;
-		  }
-		}
-		function cleanLegacyStarKeys() {
-		  try {
-		    if (localStorage.getItem(STAR_SUPPORTED_KEY_V3) !== null) localStorage.removeItem(STAR_SUPPORTED_KEY_V3);
-		    if (localStorage.getItem(STAR_DISMISS_KEY_V2) !== null) localStorage.removeItem(STAR_DISMISS_KEY_V2);
-		    if (localStorage.getItem(STAR_DISMISS_KEY_V1) !== null) localStorage.removeItem(STAR_DISMISS_KEY_V1);
-		  } catch {
-		  }
-		}
-		function starSupport() {
-		  try {
-		    localStorage.setItem(STAR_SUPPORT_KEY, "1");
-		  } catch {
-		  }
-		}
-		function injectFootStyle(d) {
-		  if (d.getElementById(STAR_FOOT_STYLE_ID)) return;
-		  const style = d.createElement("style");
-		  style.id = STAR_FOOT_STYLE_ID;
-		  style.textContent = STAR_FOOT_STYLE;
-		  d.head.appendChild(style);
-		}
-		function footItem(d, tag, text, href) {
-		  const el = d.createElement(tag);
-		  el.className = "dsh-star-ask";
-		  if (tag === "a" && href) {
-		    const a = el;
-		    a.href = href;
-		    a.target = "_blank";
-		    a.rel = "noopener noreferrer";
-		  }
-		  el.textContent = text;
-		  return el;
-		}
-		function footBtn(d, tag, text, href) {
-		  const el = d.createElement(tag);
-		  el.className = "dsh-star-btn";
-		  if (tag === "a" && href) {
-		    const a = el;
-		    a.href = href;
-		    a.target = "_blank";
-		    a.rel = "noopener noreferrer";
-		  }
-		  if (tag === "button") el.type = "button";
-		  el.textContent = text;
-		  return el;
-		}
-		function footDot(d) {
-		  const dot = d.createElement("span");
-		  dot.className = "dsh-star-dot";
-		  dot.textContent = "·";
-		  return dot;
-		}
-		function collapsedFoot(neutral, d, issuesUrl) {
-		  const box = d.createElement("div");
-		  box.className = "dsh-star-foot-collapsed";
-		  neutral.className = "dsh-star-row";
-		  box.appendChild(neutral);
-		  box.appendChild(footBtn(d, "a", "💬 " + (STAR_FOOT_COPY[starLang()] ?? STAR_FOOT_COPY.en).issue, issuesUrl));
-		  return box;
-		}
-		function extendedStarRow(neutral, d) {
-		  if (STAR_VARIANT !== "S") return null;
-		  cleanLegacyStarKeys();
-		  const copy = STAR_FOOT_COPY[starLang()] ?? STAR_FOOT_COPY.en;
-		  const issuesUrl = REPO_URL.replace(/\/+$/, "") + "/issues/new";
-		  if (starSupported()) return collapsedFoot(neutral, d, issuesUrl);
-		  injectFootStyle(d);
-		  const row2 = d.createElement("div");
-		  row2.className = "dsh-star-foot";
-		  const line1 = d.createElement("div");
-		  line1.className = "dsh-star-foot-line";
-		  const ver = d.createElement("span");
-		  ver.className = "dsh-star-ver";
-		  ver.textContent = "v" + STAR_VERSION;
-		  line1.appendChild(ver);
-		  line1.appendChild(footDot(d));
-		  line1.appendChild(footItem(d, "span", copy.ask));
-		  line1.appendChild(footBtn(d, "a", "⭐ " + copy.star, REPO_URL));
-		  line1.appendChild(footDot(d));
-		  const support = d.createElement("button");
-		  support.type = "button";
-		  support.className = "dsh-star-btn dsh-star-support";
-		  support.textContent = copy.support;
-		  support.addEventListener("click", function() {
-		    starSupport();
-		    if (row2.parentNode) row2.parentNode.replaceChild(collapsedFoot(neutral, d, issuesUrl), row2);
-		  });
-		  line1.appendChild(support);
-		  const line2 = d.createElement("div");
-		  line2.className = "dsh-star-foot-line";
-		  line2.appendChild(footBtn(d, "a", "💬 " + copy.issue, issuesUrl));
-		  row2.appendChild(line1);
-		  row2.appendChild(line2);
-		  return row2;
-		}
-		function mountStarRow(doc) {
-		  const d = doc ?? document;
-		  if (!d.getElementById(STYLE_ID)) {
-		    const tag = d.createElement("style");
-		    tag.id = STYLE_ID;
-		    tag.textContent = STYLE_CSS;
-		    d.head.appendChild(tag);
-		  }
-		  const match = REPO_URL.match(/github\.com\/([^/]+\/[^/#?]+)/);
-		  const repo = match ? match[1] : "drscrewdriver";
-		  const a = d.createElement("a");
-		  a.className = "dsh-star-row";
-		  a.href = REPO_URL;
-		  a.target = "_blank";
-		  a.rel = "noreferrer";
-		  a.dataset.starNs = STAR_NS;
-		  const svg = d.createElementNS("http://www.w3.org/2000/svg", "svg");
-		  svg.setAttribute("viewBox", "0 0 24 24");
-		  svg.setAttribute("aria-hidden", "true");
-		  const path = d.createElementNS("http://www.w3.org/2000/svg", "path");
-		  path.setAttribute("fill", "currentColor");
-		  path.setAttribute("d", GITHUB_MARK_PATH);
-		  svg.appendChild(path);
-		  a.appendChild(svg);
-		  const label = d.createElement("span");
-		  label.textContent = repo;
-		  a.appendChild(label);
-		  const row2 = extendedStarRow(a, d);
-		  if (row2) return row2;
-		  if (STAR_VARIANT === "A") {
-		    const ask = d.createElement("span");
-		    ask.className = "dsh-star-ask";
-		    ask.textContent = pickLang().ask;
-		    a.appendChild(ask);
-		  }
-		  return a;
-		}
+		// package.json
+		var version = "0.32.2";
 		
 		// client/src/panel.tsx
-		var import_jsx_runtime29 = require("react/jsx-runtime");
+		var import_jsx_runtime30 = require("react/jsx-runtime");
 		var TABS = [
 		  ["overview", "概览"],
 		  ["records", "记忆"],
@@ -49713,12 +49971,12 @@ var __create = Object.create;
 		function MemoryPanel(props) {
 		  useLocaleRevision();
 		  const rpc = props.rpc;
-		  const [tab, setTab] = (0, import_react31.useState)("overview");
-		  const [skin, setSkinState] = (0, import_react31.useState)(() => getSkin());
-		  const [guideOpen, setGuideOpen] = (0, import_react31.useState)(() => !isGuideSkipped("prime-memory"));
-		  const [noticeNonce, setNoticeNonce] = (0, import_react31.useState)(0);
-		  const [llmChannel, setLlmChannel] = (0, import_react31.useState)(null);
-		  (0, import_react31.useEffect)(() => {
+		  const [tab, setTab] = (0, import_react32.useState)("overview");
+		  const [skin, setSkinState] = (0, import_react32.useState)(() => getSkin());
+		  const [guideOpen, setGuideOpen] = (0, import_react32.useState)(() => !isGuideSkipped("prime-memory"));
+		  const [noticeNonce, setNoticeNonce] = (0, import_react32.useState)(0);
+		  const [llmChannel, setLlmChannel] = (0, import_react32.useState)(null);
+		  (0, import_react32.useEffect)(() => {
 		    let alive = true;
 		    const refresh = () => {
 		      rpc("dsh-memory/llm-providers", {}).then((r) => {
@@ -49734,7 +49992,7 @@ var __create = Object.create;
 		    };
 		  }, [rpc]);
 		  ensureThemeStyle(skin);
-		  (0, import_react31.useEffect)(() => {
+		  (0, import_react32.useEffect)(() => {
 		    applySkin(skin);
 		    watchSidebarIcon();
 		  }, [skin]);
@@ -49743,24 +50001,24 @@ var __create = Object.create;
 		    setSkinState(next);
 		  };
 		  let body;
-		  if (tab === "overview") body = /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(OverviewTab, { rpc });
-		  else if (tab === "records") body = /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(RecordsTab, { rpc });
-		  else if (tab === "conflicts") body = /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(ConflictsTab, { rpc });
-		  else if (tab === "scenes") body = /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(ScenesTab, { rpc });
-		  else if (tab === "rooms") body = /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(RoomsTab, { rpc });
-		  else if (tab === "room") body = /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(RoomTab, { rpc });
-		  else if (tab === "graph") body = /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(GraphTab, { rpc });
-		  else if (tab === "persona") body = /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(PersonaTab, { rpc });
-		  else if (tab === "cost") body = /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(CostTab, { rpc });
-		  else if (tab === "connect") body = /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(ConnectTab, { rpc });
-		  else if (tab === "ext") body = /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(ExtMemoryTab, { rpc });
-		  else if (tab === "skills") body = /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(SkillsTab, { rpc });
-		  else body = /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(LogTab, { rpc });
-		  return /* @__PURE__ */ (0, import_jsx_runtime29.jsxs)("div", { className: "dsh-mem-root", style: S.section, children: [
-		    /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("h2", { style: S.heading, children: tr("记忆 (Memory)") }),
-		    /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("p", { style: S.intro, children: tr("L0~L3 分层蒸馏记忆：浏览被记住的内容，控制记忆模式开关。") }),
-		    /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(LlmCostNotice, { channel: llmChannel }, noticeNonce),
-		    /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("div", { style: { marginBottom: 12 }, children: /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(
+		  if (tab === "overview") body = /* @__PURE__ */ (0, import_jsx_runtime30.jsx)(OverviewTab, { rpc });
+		  else if (tab === "records") body = /* @__PURE__ */ (0, import_jsx_runtime30.jsx)(RecordsTab, { rpc });
+		  else if (tab === "conflicts") body = /* @__PURE__ */ (0, import_jsx_runtime30.jsx)(ConflictsTab, { rpc });
+		  else if (tab === "scenes") body = /* @__PURE__ */ (0, import_jsx_runtime30.jsx)(ScenesTab, { rpc });
+		  else if (tab === "rooms") body = /* @__PURE__ */ (0, import_jsx_runtime30.jsx)(RoomsTab, { rpc });
+		  else if (tab === "room") body = /* @__PURE__ */ (0, import_jsx_runtime30.jsx)(RoomTab, { rpc });
+		  else if (tab === "graph") body = /* @__PURE__ */ (0, import_jsx_runtime30.jsx)(GraphTab, { rpc });
+		  else if (tab === "persona") body = /* @__PURE__ */ (0, import_jsx_runtime30.jsx)(PersonaTab, { rpc });
+		  else if (tab === "cost") body = /* @__PURE__ */ (0, import_jsx_runtime30.jsx)(CostTab, { rpc });
+		  else if (tab === "connect") body = /* @__PURE__ */ (0, import_jsx_runtime30.jsx)(ConnectTab, { rpc });
+		  else if (tab === "ext") body = /* @__PURE__ */ (0, import_jsx_runtime30.jsx)(ExtMemoryTab, { rpc });
+		  else if (tab === "skills") body = /* @__PURE__ */ (0, import_jsx_runtime30.jsx)(SkillsTab, { rpc });
+		  else body = /* @__PURE__ */ (0, import_jsx_runtime30.jsx)(LogTab, { rpc });
+		  return /* @__PURE__ */ (0, import_jsx_runtime30.jsxs)("div", { className: "dsh-mem-root", style: S.section, children: [
+		    /* @__PURE__ */ (0, import_jsx_runtime30.jsx)("h2", { style: S.heading, children: tr("记忆 (Memory)") }),
+		    /* @__PURE__ */ (0, import_jsx_runtime30.jsx)("p", { style: S.intro, children: tr("L0~L3 分层蒸馏记忆：浏览被记住的内容，控制记忆模式开关。") }),
+		    /* @__PURE__ */ (0, import_jsx_runtime30.jsx)(LlmCostNotice, { channel: llmChannel }, noticeNonce),
+		    /* @__PURE__ */ (0, import_jsx_runtime30.jsx)("div", { style: { marginBottom: 12 }, children: /* @__PURE__ */ (0, import_jsx_runtime30.jsx)(
 		      GuideRestartButton,
 		      {
 		        ns: "prime-memory",
@@ -49771,7 +50029,7 @@ var __create = Object.create;
 		        }
 		      }
 		    ) }),
-		    guideOpen && /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(
+		    guideOpen && /* @__PURE__ */ (0, import_jsx_runtime30.jsx)(
 		      GuidePanel,
 		      {
 		        ns: "prime-memory",
@@ -49781,8 +50039,8 @@ var __create = Object.create;
 		        }
 		      }
 		    ),
-		    /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(DrscHealthBanner, { rpc }),
-		    /* @__PURE__ */ (0, import_jsx_runtime29.jsxs)(
+		    /* @__PURE__ */ (0, import_jsx_runtime30.jsx)(DrscHealthBanner, { rpc }),
+		    /* @__PURE__ */ (0, import_jsx_runtime30.jsxs)(
 		      "div",
 		      {
 		        style: {
@@ -49794,8 +50052,8 @@ var __create = Object.create;
 		          marginBottom: 10
 		        },
 		        children: [
-		          /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("span", { style: { fontSize: 12, color: "var(--dsh-mem-text-3)", marginRight: 4 }, children: tr("皮肤") }),
-		          SKIN_OPTS.map((s) => /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(
+		          /* @__PURE__ */ (0, import_jsx_runtime30.jsx)("span", { style: { fontSize: 12, color: "var(--dsh-mem-text-3)", marginRight: 4 }, children: tr("皮肤") }),
+		          SKIN_OPTS.map((s) => /* @__PURE__ */ (0, import_jsx_runtime30.jsx)(
 		            "button",
 		            {
 		              className: skin === s[0] ? "dsh-mem-tab dsh-mem-tab-on" : "dsh-mem-tab",
@@ -49808,8 +50066,8 @@ var __create = Object.create;
 		        ]
 		      }
 		    ),
-		    /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("div", { style: S.tabbar, children: TABS.map((t) => {
-		      return /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(
+		    /* @__PURE__ */ (0, import_jsx_runtime30.jsx)("div", { style: S.tabbar, children: TABS.map((t) => {
+		      return /* @__PURE__ */ (0, import_jsx_runtime30.jsx)(
 		        "button",
 		        {
 		          className: tab === t[0] ? "dsh-mem-tab dsh-mem-tab-on" : "dsh-mem-tab",
@@ -49822,19 +50080,15 @@ var __create = Object.create;
 		      );
 		    }) }),
 		    body,
-		    /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(
-		      "span",
-		      {
-		        ref: (node) => {
-		          if (node && !node.firstChild) node.appendChild(mountStarRow());
-		        }
-		      }
-		    )
+		    /* @__PURE__ */ (0, import_jsx_runtime30.jsxs)("footer", { style: { ...S.muted, marginTop: 12 }, children: [
+		      "v",
+		      version
+		    ] })
 		  ] });
 		}
 		
 		// client/src/pill/MemoryModePill.tsx
-		var import_react34 = require("react");
+		var import_react35 = require("react");
 		
 		// src/util/context-occupancy.ts
 		var CONTEXT_METER_CIRCUMFERENCE = 34.55751918948772;
@@ -50150,23 +50404,23 @@ var __create = Object.create;
 		}
 		
 		// client/src/pill/WingWheel.tsx
-		var import_react33 = require("react");
+		var import_react34 = require("react");
 		
 		// client/src/pill/SessionInfoArea.tsx
-		var import_react32 = require("react");
-		var import_jsx_runtime30 = require("react/jsx-runtime");
+		var import_react33 = require("react");
+		var import_jsx_runtime31 = require("react/jsx-runtime");
 		function sinfoCell(val, label, title) {
-		  return /* @__PURE__ */ (0, import_jsx_runtime30.jsxs)("div", { title: title || void 0, children: [
-		    /* @__PURE__ */ (0, import_jsx_runtime30.jsx)("div", { className: "dsh-mem-sinfo-val", children: val }),
-		    /* @__PURE__ */ (0, import_jsx_runtime30.jsx)("div", { className: "dsh-mem-sinfo-label", children: label })
+		  return /* @__PURE__ */ (0, import_jsx_runtime31.jsxs)("div", { title: title || void 0, children: [
+		    /* @__PURE__ */ (0, import_jsx_runtime31.jsx)("div", { className: "dsh-mem-sinfo-val", children: val }),
+		    /* @__PURE__ */ (0, import_jsx_runtime31.jsx)("div", { className: "dsh-mem-sinfo-label", children: label })
 		  ] });
 		}
 		function SessionInfoArea(props) {
 		  const rpc = props.rpc;
 		  const sessionId = props.sessionId;
-		  const [stats, setStats] = (0, import_react32.useState)(void 0);
-		  const busyRef = (0, import_react32.useRef)(false);
-		  (0, import_react32.useEffect)(() => {
+		  const [stats, setStats] = (0, import_react33.useState)(void 0);
+		  const busyRef = (0, import_react33.useRef)(false);
+		  (0, import_react33.useEffect)(() => {
 		    if (!rpc || !sessionId) return void 0;
 		    let alive = true;
 		    let timer = null;
@@ -50199,7 +50453,7 @@ var __create = Object.create;
 		  }, [rpc, sessionId]);
 		  if (stats === null) return null;
 		  if (stats === void 0) {
-		    return /* @__PURE__ */ (0, import_jsx_runtime30.jsx)("div", { className: "dsh-mem-sinfo", children: /* @__PURE__ */ (0, import_jsx_runtime30.jsxs)("div", { className: "dsh-mem-sinfo-grid", children: [
+		    return /* @__PURE__ */ (0, import_jsx_runtime31.jsx)("div", { className: "dsh-mem-sinfo", children: /* @__PURE__ */ (0, import_jsx_runtime31.jsxs)("div", { className: "dsh-mem-sinfo-grid", children: [
 		      sinfoCell("…", tr("召回命中")),
 		      sinfoCell("…", tr("攒批进度")),
 		      sinfoCell("…", tr("本会话记忆")),
@@ -50248,21 +50502,21 @@ var __create = Object.create;
 		    else if (stats.retrieval === "none") note = tr("检索不可用（FTS 与向量均失效）");
 		  }
 		  const ago = fmtAgo(gl.lastExtractAt);
-		  return /* @__PURE__ */ (0, import_jsx_runtime30.jsxs)("div", { className: "dsh-mem-sinfo", children: [
-		    warn ? /* @__PURE__ */ (0, import_jsx_runtime30.jsx)("div", { className: "dsh-mem-sinfo-warn", children: warn }) : null,
-		    /* @__PURE__ */ (0, import_jsx_runtime30.jsxs)("div", { className: "dsh-mem-sinfo-grid", children: [
+		  return /* @__PURE__ */ (0, import_jsx_runtime31.jsxs)("div", { className: "dsh-mem-sinfo", children: [
+		    warn ? /* @__PURE__ */ (0, import_jsx_runtime31.jsx)("div", { className: "dsh-mem-sinfo-warn", children: warn }) : null,
+		    /* @__PURE__ */ (0, import_jsx_runtime31.jsxs)("div", { className: "dsh-mem-sinfo-grid", children: [
 		      sinfoCell(rcVal, rcLabel, rcTitle),
 		      sinfoCell(dVal, dLabel, dTitle),
 		      sinfoCell(String(di.producedRecords || 0), tr("本会话记忆"), pTitle),
 		      sinfoCell(stats.l0Count != null ? String(stats.l0Count) : "…", tr("会话消息"))
 		    ] }),
-		    note ? /* @__PURE__ */ (0, import_jsx_runtime30.jsx)("div", { className: "dsh-mem-sinfo-note", children: note }) : null,
-		    /* @__PURE__ */ (0, import_jsx_runtime30.jsx)("div", { className: "dsh-mem-sinfo-sum", children: tr("待蒸馏") + (gl.pendingTotal || 0) + tr("· 上次蒸馏") + (ago || tr("尚未蒸馏")) })
+		    note ? /* @__PURE__ */ (0, import_jsx_runtime31.jsx)("div", { className: "dsh-mem-sinfo-note", children: note }) : null,
+		    /* @__PURE__ */ (0, import_jsx_runtime31.jsx)("div", { className: "dsh-mem-sinfo-sum", children: tr("待蒸馏") + (gl.pendingTotal || 0) + tr("· 上次蒸馏") + (ago || tr("尚未蒸馏")) })
 		  ] });
 		}
 		
 		// client/src/pill/WingWheel.tsx
-		var import_jsx_runtime31 = require("react/jsx-runtime");
+		var import_jsx_runtime32 = require("react/jsx-runtime");
 		var SIZE = 196;
 		var CENTER = SIZE / 2;
 		var R = 64;
@@ -50306,8 +50560,8 @@ var __create = Object.create;
 		  ensureThemeStyle();
 		  const isOff = props.mode === "off";
 		  const isExcluded = props.excluded === true;
-		  const [overview, setOverview] = (0, import_react33.useState)(null);
-		  (0, import_react33.useEffect)(() => {
+		  const [overview, setOverview] = (0, import_react34.useState)(null);
+		  (0, import_react34.useEffect)(() => {
 		    let alive = true;
 		    props.rpc("dsh-memory/wing-overview", {}).then((r) => {
 		      if (!alive) return;
@@ -50323,28 +50577,28 @@ var __create = Object.create;
 		    if (id === "general") return overview.general;
 		    return overview.corners.find((c) => c.id === id)?.count ?? 0;
 		  };
-		  const boxRef = (0, import_react33.useRef)(null);
-		  const startRef = (0, import_react33.useRef)(null);
-		  const movedRef = (0, import_react33.useRef)(false);
-		  const downIndexRef = (0, import_react33.useRef)(null);
-		  const dragTargetRef = (0, import_react33.useRef)(null);
-		  const [drag, setDrag] = (0, import_react33.useState)(null);
+		  const boxRef = (0, import_react34.useRef)(null);
+		  const startRef = (0, import_react34.useRef)(null);
+		  const movedRef = (0, import_react34.useRef)(false);
+		  const downIndexRef = (0, import_react34.useRef)(null);
+		  const dragTargetRef = (0, import_react34.useRef)(null);
+		  const [drag, setDrag] = (0, import_react34.useState)(null);
 		  const lockedIndex = (() => {
 		    if (props.halls.length !== 1 || !overview) return null;
 		    const i = overview.corners.findIndex((c) => c.id === props.halls[0]);
 		    return i >= 0 ? i : null;
 		  })();
 		  const activeCorner = drag ? drag.index : lockedIndex;
-		  const blockPosRef = (0, import_react33.useRef)(
+		  const blockPosRef = (0, import_react34.useRef)(
 		    activeCorner != null ? cornerXY(activeCorner) : { x: CENTER, y: CENTER }
 		  );
-		  const blockTargetRef = (0, import_react33.useRef)(blockPosRef.current);
-		  const [blockPos, setBlockPos] = (0, import_react33.useState)(blockPosRef.current);
-		  (0, import_react33.useEffect)(() => {
+		  const blockTargetRef = (0, import_react34.useRef)(blockPosRef.current);
+		  const [blockPos, setBlockPos] = (0, import_react34.useState)(blockPosRef.current);
+		  (0, import_react34.useEffect)(() => {
 		    blockTargetRef.current = activeCorner != null ? cornerXY(activeCorner) : { x: CENTER, y: CENTER };
 		  }, [activeCorner]);
-		  const reducedMotionRef = (0, import_react33.useRef)(false);
-		  (0, import_react33.useEffect)(() => {
+		  const reducedMotionRef = (0, import_react34.useRef)(false);
+		  (0, import_react34.useEffect)(() => {
 		    const mq = window.matchMedia("(prefers-reduced-motion: reduce)");
 		    const apply2 = () => {
 		      reducedMotionRef.current = mq.matches;
@@ -50353,7 +50607,7 @@ var __create = Object.create;
 		    mq.addEventListener("change", apply2);
 		    return () => mq.removeEventListener("change", apply2);
 		  }, []);
-		  (0, import_react33.useEffect)(() => {
+		  (0, import_react34.useEffect)(() => {
 		    let raf = 0;
 		    const loop = () => {
 		      const cur = blockPosRef.current;
@@ -50442,8 +50696,8 @@ var __create = Object.create;
 		  }).join(" ");
 		  const grayStyle = isOff ? { opacity: 0.45, pointerEvents: "none" } : {};
 		  const boundariesDisabled = props.halls.length === 0 || isOff;
-		  return /* @__PURE__ */ (0, import_jsx_runtime31.jsxs)("div", { style: { width: SIZE }, children: [
-		    /* @__PURE__ */ (0, import_jsx_runtime31.jsxs)(
+		  return /* @__PURE__ */ (0, import_jsx_runtime32.jsxs)("div", { style: { width: SIZE }, children: [
+		    /* @__PURE__ */ (0, import_jsx_runtime32.jsxs)(
 		      "div",
 		      {
 		        ref: boxRef,
@@ -50453,7 +50707,7 @@ var __create = Object.create;
 		        onPointerUp: onBoxUp,
 		        onPointerCancel: onBoxUp,
 		        children: [
-		          /* @__PURE__ */ (0, import_jsx_runtime31.jsxs)(
+		          /* @__PURE__ */ (0, import_jsx_runtime32.jsxs)(
 		            "svg",
 		            {
 		              width: SIZE,
@@ -50461,7 +50715,7 @@ var __create = Object.create;
 		              style: { position: "absolute", inset: 0, pointerEvents: "none" },
 		              "aria-hidden": "true",
 		              children: [
-		                /* @__PURE__ */ (0, import_jsx_runtime31.jsx)(
+		                /* @__PURE__ */ (0, import_jsx_runtime32.jsx)(
 		                  "polygon",
 		                  {
 		                    points: polyPoints,
@@ -50472,7 +50726,7 @@ var __create = Object.create;
 		                    opacity: 0.45
 		                  }
 		                ),
-		                /* @__PURE__ */ (0, import_jsx_runtime31.jsx)(
+		                /* @__PURE__ */ (0, import_jsx_runtime32.jsx)(
 		                  "polygon",
 		                  {
 		                    points: polyPoints,
@@ -50483,7 +50737,7 @@ var __create = Object.create;
 		                ),
 		                [0, 1, 2, 3, 4, 5, 6, 7].map((i) => {
 		                  const p = cornerPos(i);
-		                  return /* @__PURE__ */ (0, import_jsx_runtime31.jsx)(
+		                  return /* @__PURE__ */ (0, import_jsx_runtime32.jsx)(
 		                    "line",
 		                    {
 		                      x1: CENTER,
@@ -50499,7 +50753,7 @@ var __create = Object.create;
 		              ]
 		            }
 		          ),
-		          /* @__PURE__ */ (0, import_jsx_runtime31.jsx)(
+		          /* @__PURE__ */ (0, import_jsx_runtime32.jsx)(
 		            "div",
 		            {
 		              "aria-hidden": "true",
@@ -50518,7 +50772,7 @@ var __create = Object.create;
 		              }
 		            }
 		          ),
-		          /* @__PURE__ */ (0, import_jsx_runtime31.jsxs)(
+		          /* @__PURE__ */ (0, import_jsx_runtime32.jsxs)(
 		            "button",
 		            {
 		              type: "button",
@@ -50555,7 +50809,7 @@ var __create = Object.create;
 		            const dim = activeCorner != null && !active;
 		            const empty = count === 0;
 		            const p = cornerPos(i);
-		            return /* @__PURE__ */ (0, import_jsx_runtime31.jsxs)(
+		            return /* @__PURE__ */ (0, import_jsx_runtime32.jsxs)(
 		              "div",
 		              {
 		                title: id ? tr("「{p1}」{p2} 条 点按/拖动 = 以该角为主题（抑制其他角）", { p1: label, p2: count ?? 0 }) : tr("词表加载中"),
@@ -50583,8 +50837,8 @@ var __create = Object.create;
 		                  zIndex: 2
 		                },
 		                children: [
-		                  /* @__PURE__ */ (0, import_jsx_runtime31.jsx)("span", { children: label }),
-		                  /* @__PURE__ */ (0, import_jsx_runtime31.jsx)("span", { style: { fontSize: 8, opacity: 0.75, fontVariantNumeric: "tabular-nums" }, children: count === null ? " " : empty ? tr("空角") : tr("{p1} 条", { p1: count }) })
+		                  /* @__PURE__ */ (0, import_jsx_runtime32.jsx)("span", { children: label }),
+		                  /* @__PURE__ */ (0, import_jsx_runtime32.jsx)("span", { style: { fontSize: 8, opacity: 0.75, fontVariantNumeric: "tabular-nums" }, children: count === null ? " " : empty ? tr("空角") : tr("{p1} 条", { p1: count }) })
 		                ]
 		              },
 		              id ?? i
@@ -50593,7 +50847,7 @@ var __create = Object.create;
 		        ]
 		      }
 		    ),
-		    /* @__PURE__ */ (0, import_jsx_runtime31.jsxs)(
+		    /* @__PURE__ */ (0, import_jsx_runtime32.jsxs)(
 		      "div",
 		      {
 		        title: props.halls.length === 0 ? tr("选定某个角（单 Wing）后，这两项才生效") : tr("锁定 Wing 时两类无角记忆是否参与召回"),
@@ -50607,9 +50861,9 @@ var __create = Object.create;
 		          pointerEvents: boundariesDisabled ? "none" : void 0
 		        },
 		        children: [
-		          /* @__PURE__ */ (0, import_jsx_runtime31.jsx)("span", { style: { fontSize: 11, color: "var(--dsh-mem-text-3)" }, children: overview ? tr("另有 {p1} 条未打标", { p1: overview.unlabeled }) : tr("未打标") }),
-		          /* @__PURE__ */ (0, import_jsx_runtime31.jsxs)("div", { style: { display: "flex", flexDirection: "column", gap: 6 }, children: [
-		            /* @__PURE__ */ (0, import_jsx_runtime31.jsx)(
+		          /* @__PURE__ */ (0, import_jsx_runtime32.jsx)("span", { style: { fontSize: 11, color: "var(--dsh-mem-text-3)" }, children: overview ? tr("另有 {p1} 条未打标", { p1: overview.unlabeled }) : tr("未打标") }),
+		          /* @__PURE__ */ (0, import_jsx_runtime32.jsxs)("div", { style: { display: "flex", flexDirection: "column", gap: 6 }, children: [
+		            /* @__PURE__ */ (0, import_jsx_runtime32.jsx)(
 		              Segmented,
 		              {
 		                value: props.hallIncludeUnlabeled ? "in" : "ex",
@@ -50620,7 +50874,7 @@ var __create = Object.create;
 		                onChange: (key) => props.onCommitWingBoundaries({ includeUnlabeled: key === "in" })
 		              }
 		            ),
-		            /* @__PURE__ */ (0, import_jsx_runtime31.jsx)(
+		            /* @__PURE__ */ (0, import_jsx_runtime32.jsx)(
 		              Segmented,
 		              {
 		                value: props.hallIncludeGeneral ? "in" : "ex",
@@ -50635,7 +50889,7 @@ var __create = Object.create;
 		        ]
 		      }
 		    ),
-		    /* @__PURE__ */ (0, import_jsx_runtime31.jsx)(Row, { label: tr("会话"), children: /* @__PURE__ */ (0, import_jsx_runtime31.jsx)(
+		    /* @__PURE__ */ (0, import_jsx_runtime32.jsx)(Row, { label: tr("会话"), children: /* @__PURE__ */ (0, import_jsx_runtime32.jsx)(
 		      Segmented,
 		      {
 		        value: isExcluded ? "excluded" : isOff ? "off" : "on",
@@ -50662,7 +50916,7 @@ var __create = Object.create;
 		        }
 		      }
 		    ) }),
-		    props.recall !== void 0 && props.onCommitRecall ? /* @__PURE__ */ (0, import_jsx_runtime31.jsx)(Row, { label: tr("注入"), children: /* @__PURE__ */ (0, import_jsx_runtime31.jsx)(
+		    props.recall !== void 0 && props.onCommitRecall ? /* @__PURE__ */ (0, import_jsx_runtime32.jsx)(Row, { label: tr("注入"), children: /* @__PURE__ */ (0, import_jsx_runtime32.jsx)(
 		      Segmented,
 		      {
 		        value: props.recall === null ? "follow" : props.recall ? "on" : "off",
@@ -50675,12 +50929,12 @@ var __create = Object.create;
 		        onChange: (key) => props.onCommitRecall(key === "on" ? true : key === "off" ? false : null)
 		      }
 		    ) }) : null,
-		    props.error ? /* @__PURE__ */ (0, import_jsx_runtime31.jsx)("div", { style: { fontSize: 11, color: "var(--dsh-mem-danger)", marginTop: 8 }, children: props.error }) : null,
-		    /* @__PURE__ */ (0, import_jsx_runtime31.jsx)(SessionInfoArea, { rpc: props.rpc, sessionId: props.sessionId })
+		    props.error ? /* @__PURE__ */ (0, import_jsx_runtime32.jsx)("div", { style: { fontSize: 11, color: "var(--dsh-mem-danger)", marginTop: 8 }, children: props.error }) : null,
+		    /* @__PURE__ */ (0, import_jsx_runtime32.jsx)(SessionInfoArea, { rpc: props.rpc, sessionId: props.sessionId })
 		  ] });
 		}
 		function Row(props) {
-		  return /* @__PURE__ */ (0, import_jsx_runtime31.jsxs)(
+		  return /* @__PURE__ */ (0, import_jsx_runtime32.jsxs)(
 		    "div",
 		    {
 		      style: {
@@ -50690,7 +50944,7 @@ var __create = Object.create;
 		        marginTop: 10
 		      },
 		      children: [
-		        /* @__PURE__ */ (0, import_jsx_runtime31.jsx)("span", { style: { fontSize: 12, color: "var(--dsh-mem-text-3)" }, children: props.label }),
+		        /* @__PURE__ */ (0, import_jsx_runtime32.jsx)("span", { style: { fontSize: 12, color: "var(--dsh-mem-text-3)" }, children: props.label }),
 		        props.children
 		      ]
 		    }
@@ -50698,9 +50952,9 @@ var __create = Object.create;
 		}
 		var LABEL_FALLBACK = ["工作", "人际", "学习", "创作娱乐", "居家", "健康", "财务", "出行"];
 		function useViewportClamp(popRef) {
-		  const shiftRef = (0, import_react33.useRef)(0);
-		  const [shiftX, setShiftX] = (0, import_react33.useState)(0);
-		  (0, import_react33.useEffect)(() => {
+		  const shiftRef = (0, import_react34.useRef)(0);
+		  const [shiftX, setShiftX] = (0, import_react34.useState)(0);
+		  (0, import_react34.useEffect)(() => {
 		    const clamp = () => {
 		      const el = popRef.current;
 		      if (!el) return;
@@ -50730,27 +50984,27 @@ var __create = Object.create;
 		}
 		
 		// client/src/pill/MemoryModePill.tsx
-		var import_jsx_runtime32 = require("react/jsx-runtime");
+		var import_jsx_runtime33 = require("react/jsx-runtime");
 		function MemoryModePill(props) {
 		  useLocaleRevision();
 		  const rpc = props.rpc;
 		  const sessionId = props.sessionId || props.session && props.session.sessionId;
-		  const [mode, setMode] = (0, import_react34.useState)(null);
-		  const [recall, setRecall] = (0, import_react34.useState)(null);
-		  const [recallResolved, setRecallResolved] = (0, import_react34.useState)(true);
-		  const [extractResolved, setExtractResolved] = (0, import_react34.useState)(true);
-		  const [excluded, setExcluded] = (0, import_react34.useState)(false);
-		  const [halls, setWings] = (0, import_react34.useState)([]);
-		  const [hallIncludeUnlabeled, setWingIncludeUnlabeled] = (0, import_react34.useState)(true);
-		  const [hallIncludeGeneral, setWingIncludeGeneral] = (0, import_react34.useState)(false);
-		  const [wingLabels, setHallLabels] = (0, import_react34.useState)({});
-		  const [error, setError] = (0, import_react34.useState)(null);
-		  const [open, setOpen] = (0, import_react34.useState)(false);
-		  const wrapRef = (0, import_react34.useRef)(null);
-		  const popRef = (0, import_react34.useRef)(null);
+		  const [mode, setMode] = (0, import_react35.useState)(null);
+		  const [recall, setRecall] = (0, import_react35.useState)(null);
+		  const [recallResolved, setRecallResolved] = (0, import_react35.useState)(true);
+		  const [extractResolved, setExtractResolved] = (0, import_react35.useState)(true);
+		  const [excluded, setExcluded] = (0, import_react35.useState)(false);
+		  const [halls, setWings] = (0, import_react35.useState)([]);
+		  const [hallIncludeUnlabeled, setWingIncludeUnlabeled] = (0, import_react35.useState)(true);
+		  const [hallIncludeGeneral, setWingIncludeGeneral] = (0, import_react35.useState)(false);
+		  const [wingLabels, setHallLabels] = (0, import_react35.useState)({});
+		  const [error, setError] = (0, import_react35.useState)(null);
+		  const [open, setOpen] = (0, import_react35.useState)(false);
+		  const wrapRef = (0, import_react35.useRef)(null);
+		  const popRef = (0, import_react35.useRef)(null);
 		  const shiftX = useViewportClamp(popRef);
-		  const seqRef = (0, import_react34.useRef)(0);
-		  const load = (0, import_react34.useCallback)(() => {
+		  const seqRef = (0, import_react35.useRef)(0);
+		  const load = (0, import_react35.useCallback)(() => {
 		    if (!sessionId || !rpc) return;
 		    const token2 = ++seqRef.current;
 		    setError(null);
@@ -50777,13 +51031,13 @@ var __create = Object.create;
 		    }).catch(() => {
 		    });
 		  }, [sessionId, rpc]);
-		  (0, import_react34.useEffect)(() => {
+		  (0, import_react35.useEffect)(() => {
 		    load();
 		  }, [load]);
-		  (0, import_react34.useEffect)(() => {
+		  (0, import_react35.useEffect)(() => {
 		    watchSidebarIcon();
 		  }, []);
-		  (0, import_react34.useEffect)(() => {
+		  (0, import_react35.useEffect)(() => {
 		    initOccupancyIndicator(
 		      (endpoint, payload) => rpc(endpoint, payload)
 		    );
@@ -50791,7 +51045,7 @@ var __create = Object.create;
 		    watchContextMeter();
 		    noteOccupancySession(sessionId ?? null);
 		  }, [sessionId, rpc]);
-		  (0, import_react34.useEffect)(() => {
+		  (0, import_react35.useEffect)(() => {
 		    if (!open) return;
 		    const onDown = (e) => {
 		      if (wrapRef.current && !wrapRef.current.contains(e.target)) setOpen(false);
@@ -50955,8 +51209,8 @@ var __create = Object.create;
 		    pillStyle.boxShadow = "0 0 12px color-mix(in srgb, " + info.color + " 30%, transparent)";
 		    pillStyle["--dsh-mem-pill-tint"] = info.color;
 		  }
-		  return /* @__PURE__ */ (0, import_jsx_runtime32.jsxs)("div", { ref: wrapRef, style: { position: "relative", display: "inline-flex" }, children: [
-		    /* @__PURE__ */ (0, import_jsx_runtime32.jsxs)(
+		  return /* @__PURE__ */ (0, import_jsx_runtime33.jsxs)("div", { ref: wrapRef, style: { position: "relative", display: "inline-flex" }, children: [
+		    /* @__PURE__ */ (0, import_jsx_runtime33.jsxs)(
 		      "button",
 		      {
 		        type: "button",
@@ -50970,11 +51224,11 @@ var __create = Object.create;
 		        children: [
 		          tr("记忆 ·"),
 		          " ",
-		          /* @__PURE__ */ (0, import_jsx_runtime32.jsx)("span", { children: faceLabel })
+		          /* @__PURE__ */ (0, import_jsx_runtime33.jsx)("span", { children: faceLabel })
 		        ]
 		      }
 		    ),
-		    open ? /* @__PURE__ */ (0, import_jsx_runtime32.jsx)(
+		    open ? /* @__PURE__ */ (0, import_jsx_runtime33.jsx)(
 		      "div",
 		      {
 		        ref: popRef,
@@ -50985,12 +51239,12 @@ var __create = Object.create;
 		          transform: "translateX(calc(-50% + " + shiftX + "px))",
 		          zIndex: 1e3
 		        },
-		        children: /* @__PURE__ */ (0, import_jsx_runtime32.jsx)(
+		        children: /* @__PURE__ */ (0, import_jsx_runtime33.jsx)(
 		          "div",
 		          {
 		            className: "dsh-mem-popover",
 		            style: { position: "relative", padding: "10px 12px" },
-		            children: /* @__PURE__ */ (0, import_jsx_runtime32.jsx)(
+		            children: /* @__PURE__ */ (0, import_jsx_runtime33.jsx)(
 		              WingWheel,
 		              {
 		                mode: mode || "auto",
@@ -51020,33 +51274,32 @@ var __create = Object.create;
 		var import_react37 = require("react");
 		
 		// client/src/explorer/LinkPane.tsx
-		var import_jsx_runtime33 = require("react/jsx-runtime");
+		var import_jsx_runtime34 = require("react/jsx-runtime");
 		function relLine(n) {
 		  return tr("{p1}{p2} · {p3} 跳 · 经由 {p4}", { p1: tr(n.relation), p2: n.causal ? tr("（因果）") : "", p3: n.hop, p4: n.viaEntityId });
 		}
 		function LinkPane(props) {
 		  const { recordId, links, loading, error, onPickRecord, onEmphasisNode, labelOfRecord } = props;
 		  if (!recordId) {
-		    return /* @__PURE__ */ (0, import_jsx_runtime33.jsxs)("div", { style: { padding: 14, fontSize: 12, color: "var(--dsh-mem-text-3)" }, children: [
+		    return /* @__PURE__ */ (0, import_jsx_runtime34.jsxs)("div", { style: { padding: 14, fontSize: 12, color: "var(--dsh-mem-text-3)" }, children: [
 		      tr("从左侧选一条记忆，这里会列出它涉及的实体、这些实体的关系邻居、以及邻居们的来源记忆——可以一路跳下去。"),
 		      " "
 		    ] });
 		  }
-		  if (error) {
-		    return /* @__PURE__ */ (0, import_jsx_runtime33.jsxs)("div", { style: { padding: 14, fontSize: 12, color: "var(--dsh-mem-accent)" }, children: [
-		      tr("关联查询失败："),
-		      error
+		  const record = props.item ?? links?.record;
+		  const detail = record && /* @__PURE__ */ (0, import_jsx_runtime34.jsx)(RecordDetail, { item: record, wing: props.wing }, record.id);
+		  if (error || loading || !links) {
+		    return /* @__PURE__ */ (0, import_jsx_runtime34.jsxs)("div", { className: "dsh-mem-links", children: [
+		      detail,
+		      error ? tr("关联查询失败：") + error : loading ? tr("加载中…") : null
 		    ] });
 		  }
-		  if (loading || !links) {
-		    return /* @__PURE__ */ (0, import_jsx_runtime33.jsx)("div", { style: { padding: 14, fontSize: 12, color: "var(--dsh-mem-text-3)" }, children: loading ? tr("加载中…") : " " });
-		  }
-		  const { record, entities, neighbors, records, supersede, truncated } = links;
-		  const sec = (title, count) => /* @__PURE__ */ (0, import_jsx_runtime33.jsxs)("div", { style: { fontSize: 11, letterSpacing: ".06em", color: "var(--dsh-mem-text-3)", margin: "12px 0 6px" }, children: [
+		  const { entities, neighbors, records, supersede, truncated } = links;
+		  const sec = (title, count) => /* @__PURE__ */ (0, import_jsx_runtime34.jsxs)("div", { style: { fontSize: 11, letterSpacing: ".06em", color: "var(--dsh-mem-text-3)", margin: "12px 0 6px" }, children: [
 		    title,
 		    count != null ? ` (${count})` : ""
 		  ] });
-		  const chip = (id, text, title, onClick) => /* @__PURE__ */ (0, import_jsx_runtime33.jsx)(
+		  const chip = (id, text, title, onClick) => /* @__PURE__ */ (0, import_jsx_runtime34.jsx)(
 		    "button",
 		    {
 		      onClick,
@@ -51066,75 +51319,35 @@ var __create = Object.create;
 		    },
 		    id + text
 		  );
-		  return /* @__PURE__ */ (0, import_jsx_runtime33.jsxs)("div", { style: { height: "100%", overflowY: "auto", paddingRight: 2 }, children: [
-		    sec(tr("层1 · 当前记录")),
-		    record ? /* @__PURE__ */ (0, import_jsx_runtime33.jsxs)(
-		      "div",
-		      {
-		        style: {
-		          border: "1px solid var(--dsh-mem-border)",
-		          borderRadius: 8,
-		          padding: "8px 10px",
-		          background: "var(--dsh-mem-bg-inset)",
-		          fontSize: 13,
-		          lineHeight: 1.6,
-		          opacity: record.retired ? 0.6 : 1
-		        },
-		        children: [
-		          /* @__PURE__ */ (0, import_jsx_runtime33.jsx)("div", { style: { whiteSpace: "pre-wrap", wordBreak: "break-word" }, children: record.content }),
-		          /* @__PURE__ */ (0, import_jsx_runtime33.jsxs)("div", { style: { display: "flex", gap: 8, flexWrap: "wrap", fontSize: 11, color: "var(--dsh-mem-text-3)", marginTop: 6 }, children: [
-		            /* @__PURE__ */ (0, import_jsx_runtime33.jsx)("span", { children: record.type }),
-		            record.scene ? /* @__PURE__ */ (0, import_jsx_runtime33.jsx)("span", { children: record.scene }) : null,
-		            record.agingWeight != null ? /* @__PURE__ */ (0, import_jsx_runtime33.jsxs)("span", { children: [
-		              tr("老化"),
-		              " ",
-		              Math.round(record.agingWeight * 100),
-		              "%"
-		            ] }) : null,
-		            record.maturity ? /* @__PURE__ */ (0, import_jsx_runtime33.jsxs)("span", { children: [
-		              tr("成熟"),
-		              " ",
-		              record.maturity
-		            ] }) : null,
-		            /* @__PURE__ */ (0, import_jsx_runtime33.jsx)("span", { children: fmtTime(record.updatedAt) }),
-		            record.retired ? /* @__PURE__ */ (0, import_jsx_runtime33.jsxs)("span", { children: [
-		              tr("已退场"),
-		              record.retiredReason ? `·${record.retiredReason}` : ""
-		            ] }) : null
-		          ] })
-		        ]
-		      }
-		    ) : /* @__PURE__ */ (0, import_jsx_runtime33.jsxs)("div", { style: { fontSize: 12, color: "var(--dsh-mem-text-3)" }, children: [
-		      tr("这条记忆还没有被投影进图（图谱未开启，或投影尚未跑到）——所以暂时查不到它的关联。"),
-		      " "
-		    ] }),
+		  return /* @__PURE__ */ (0, import_jsx_runtime34.jsxs)("div", { className: "dsh-mem-links", children: [
+		    detail || /* @__PURE__ */ (0, import_jsx_runtime34.jsx)("div", { children: tr("没有符合条件的记忆。") }),
 		    supersede.prevIds.length > 0 || supersede.nextId ? sec(tr("取代链")) : null,
-		    /* @__PURE__ */ (0, import_jsx_runtime33.jsxs)("div", { children: [
+		    /* @__PURE__ */ (0, import_jsx_runtime34.jsxs)("div", { children: [
 		      supersede.nextId ? chip(supersede.nextId, tr("→ 被新记忆取代"), tr("取代本记录的新行，点击查看"), () => onPickRecord(supersede.nextId)) : null,
 		      supersede.prevIds.map((id) => chip(id, tr("← 取代了旧记忆"), tr("本记录取代掉的旧行，点击查看"), () => onPickRecord(id)))
 		    ] }),
 		    sec(tr("层2 · 涉及实体"), entities.length),
-		    entities.length === 0 ? /* @__PURE__ */ (0, import_jsx_runtime33.jsx)("div", { style: { fontSize: 12, color: "var(--dsh-mem-text-3)" }, children: tr("无（该记录没有抽出实体）。") }) : /* @__PURE__ */ (0, import_jsx_runtime33.jsx)("div", { children: entities.map((e) => /* @__PURE__ */ (0, import_jsx_runtime33.jsxs)("span", { children: [
+		    entities.length === 0 ? /* @__PURE__ */ (0, import_jsx_runtime34.jsx)("div", { style: { fontSize: 12, color: "var(--dsh-mem-text-3)" }, children: tr("无（该记录没有抽出实体）。") }) : /* @__PURE__ */ (0, import_jsx_runtime34.jsx)("div", { children: entities.map((e) => /* @__PURE__ */ (0, import_jsx_runtime34.jsxs)("span", { children: [
 		      chip(e.id, `${e.name}`, tr("度 {p1} · 因果 {p2} · 点击在图上强调", { p1: e.degree, p2: e.causalDegree }), () => onEmphasisNode(e.id)),
 		      e.recordIds.map(
 		        (rid) => chip(rid, `↳ ${labelOfRecord(rid).slice(0, 12)}`, tr("该实体的其它来源记忆，点击查看"), () => onPickRecord(rid))
 		      )
 		    ] }, e.id)) }),
 		    sec(tr("层3 · 关系邻居"), neighbors.length),
-		    neighbors.length === 0 ? /* @__PURE__ */ (0, import_jsx_runtime33.jsx)("div", { style: { fontSize: 12, color: "var(--dsh-mem-text-3)" }, children: tr("无（这些实体目前没有 active 关系的邻居）。") }) : /* @__PURE__ */ (0, import_jsx_runtime33.jsx)("div", { style: { display: "flex", flexDirection: "column", gap: 6 }, children: neighbors.map((n, i) => /* @__PURE__ */ (0, import_jsx_runtime33.jsxs)(
+		    neighbors.length === 0 ? /* @__PURE__ */ (0, import_jsx_runtime34.jsx)("div", { style: { fontSize: 12, color: "var(--dsh-mem-text-3)" }, children: tr("无（这些实体目前没有 active 关系的邻居）。") }) : /* @__PURE__ */ (0, import_jsx_runtime34.jsx)("div", { style: { display: "flex", flexDirection: "column", gap: 6 }, children: neighbors.map((n, i) => /* @__PURE__ */ (0, import_jsx_runtime34.jsxs)(
 		      "div",
 		      {
 		        style: { border: "1px solid var(--dsh-mem-border)", borderRadius: 8, padding: "6px 8px" },
 		        children: [
-		          /* @__PURE__ */ (0, import_jsx_runtime33.jsxs)("div", { style: { display: "flex", gap: 6, alignItems: "baseline", flexWrap: "wrap" }, children: [
-		            /* @__PURE__ */ (0, import_jsx_runtime33.jsx)("span", { style: { fontSize: 13, fontWeight: 600 }, children: n.name }),
-		            /* @__PURE__ */ (0, import_jsx_runtime33.jsx)("span", { style: { fontSize: 11, color: n.causal ? "var(--dsh-mem-accent)" : "var(--dsh-mem-text-3)" }, children: relLine(n) }),
-		            /* @__PURE__ */ (0, import_jsx_runtime33.jsxs)(NButton, { onClick: () => onEmphasisNode(n.id), title: tr("在图上强调该节点"), children: [
+		          /* @__PURE__ */ (0, import_jsx_runtime34.jsxs)("div", { style: { display: "flex", gap: 6, alignItems: "baseline", flexWrap: "wrap" }, children: [
+		            /* @__PURE__ */ (0, import_jsx_runtime34.jsx)("span", { style: { fontSize: 13, fontWeight: 600 }, children: n.name }),
+		            /* @__PURE__ */ (0, import_jsx_runtime34.jsx)("span", { style: { fontSize: 11, color: n.causal ? "var(--dsh-mem-accent)" : "var(--dsh-mem-text-3)" }, children: relLine(n) }),
+		            /* @__PURE__ */ (0, import_jsx_runtime34.jsxs)(NButton, { onClick: () => onEmphasisNode(n.id), title: tr("在图上强调该节点"), children: [
 		              tr("看图"),
 		              " "
 		            ] })
 		          ] }),
-		          /* @__PURE__ */ (0, import_jsx_runtime33.jsx)("div", { style: { marginTop: 4 }, children: n.recordIds.map(
+		          /* @__PURE__ */ (0, import_jsx_runtime34.jsx)("div", { style: { marginTop: 4 }, children: n.recordIds.map(
 		            (rid) => chip(rid, `↳ ${labelOfRecord(rid).slice(0, 14)}`, tr("跳到这条邻居的来源记忆"), () => onPickRecord(rid))
 		          ) })
 		        ]
@@ -51142,7 +51355,7 @@ var __create = Object.create;
 		      `${n.id}-${n.relation}-${n.viaEntityId}-${i}`
 		    )) }),
 		    sec(tr("相关记忆"), records.length),
-		    records.length === 0 ? /* @__PURE__ */ (0, import_jsx_runtime33.jsx)("div", { style: { fontSize: 12, color: "var(--dsh-mem-text-3)" }, children: tr("无。") }) : records.map((r) => /* @__PURE__ */ (0, import_jsx_runtime33.jsxs)(
+		    records.length === 0 ? /* @__PURE__ */ (0, import_jsx_runtime34.jsx)("div", { style: { fontSize: 12, color: "var(--dsh-mem-text-3)" }, children: tr("无。") }) : records.map((r) => /* @__PURE__ */ (0, import_jsx_runtime34.jsxs)(
 		      "button",
 		      {
 		        onClick: () => onPickRecord(r.id),
@@ -51160,8 +51373,8 @@ var __create = Object.create;
 		          opacity: r.retired ? 0.55 : 1
 		        },
 		        children: [
-		          /* @__PURE__ */ (0, import_jsx_runtime33.jsx)("div", { style: { fontSize: 12, lineHeight: 1.5, overflow: "hidden", textOverflow: "ellipsis", whiteSpace: "nowrap" }, children: r.content }),
-		          /* @__PURE__ */ (0, import_jsx_runtime33.jsxs)("div", { style: { fontSize: 11, color: "var(--dsh-mem-text-3)" }, children: [
+		          /* @__PURE__ */ (0, import_jsx_runtime34.jsx)("div", { style: { fontSize: 12, lineHeight: 1.5, overflow: "hidden", textOverflow: "ellipsis", whiteSpace: "nowrap" }, children: r.content }),
+		          /* @__PURE__ */ (0, import_jsx_runtime34.jsxs)("div", { style: { fontSize: 11, color: "var(--dsh-mem-text-3)" }, children: [
 		            r.type,
 		            r.agingWeight != null ? tr("· 老化 {p1}%", { p1: Math.round(r.agingWeight * 100) }) : "",
 		            " · ",
@@ -51171,214 +51384,10 @@ var __create = Object.create;
 		      },
 		      r.id
 		    )),
-		    truncated ? /* @__PURE__ */ (0, import_jsx_runtime33.jsxs)("div", { style: { fontSize: 11, color: "var(--dsh-mem-accent)", marginTop: 8 }, children: [
+		    truncated ? /* @__PURE__ */ (0, import_jsx_runtime34.jsxs)("div", { style: { fontSize: 11, color: "var(--dsh-mem-accent)", marginTop: 8 }, children: [
 		      tr("邻居或相关记忆过多，此处已截断（不是没有更多）。"),
 		      " "
 		    ] }) : null
-		  ] });
-		}
-		
-		// client/src/explorer/RecordPane.tsx
-		var import_react35 = require("react");
-		var import_jsx_runtime34 = require("react/jsx-runtime");
-		var PAGE = 40;
-		var CONDS0 = { query: "", type: "", retired: "" };
-		function RecordPane(props) {
-		  const { rpc, activeId, onPick } = props;
-		  const [input, setInput] = (0, import_react35.useState)("");
-		  const [typeSel, setTypeSel] = (0, import_react35.useState)("");
-		  const [retiredSel, setRetiredSel] = (0, import_react35.useState)("");
-		  const [conds, setConds] = (0, import_react35.useState)(CONDS0);
-		  const [items, setItems] = (0, import_react35.useState)([]);
-		  const [hasMore, setHasMore] = (0, import_react35.useState)(false);
-		  const [total, setTotal] = (0, import_react35.useState)(null);
-		  const [truncated, setTruncated] = (0, import_react35.useState)(false);
-		  const [typeCatalog, setTypeCatalog] = (0, import_react35.useState)([]);
-		  const [loading, setLoading] = (0, import_react35.useState)(false);
-		  const [error, setError] = (0, import_react35.useState)(null);
-		  const offsetRef = (0, import_react35.useRef)(0);
-		  const seqRef = (0, import_react35.useRef)(0);
-		  const fetchPage = (0, import_react35.useCallback)(
-		    (next, offset, append) => {
-		      const token2 = ++seqRef.current;
-		      setLoading(true);
-		      setError(null);
-		      const payload = { limit: PAGE, offset };
-		      if (next.query) payload.query = next.query;
-		      if (next.type) payload.type = next.type;
-		      if (next.retired !== "") payload.retired = next.retired === "active";
-		      rpc("dsh-memory/list-records", payload).then((r) => {
-		        if (token2 !== seqRef.current) return;
-		        if (!r.ok) throw new Error(r.error.message);
-		        const v = r.value;
-		        setItems((prev) => append ? [...prev, ...v.items] : v.items);
-		        setHasMore(v.hasMore);
-		        setTotal(v.total);
-		        setTruncated(v.truncated);
-		        if (v.typeCatalog && offset === 0) setTypeCatalog(v.typeCatalog);
-		        offsetRef.current = offset + v.items.length;
-		      }).catch((e) => {
-		        if (token2 !== seqRef.current) return;
-		        setError(String(e?.message ?? e));
-		      }).finally(() => {
-		        if (token2 === seqRef.current) setLoading(false);
-		      });
-		    },
-		    [rpc]
-		  );
-		  const search = () => {
-		    const next = { query: input.trim(), type: typeSel, retired: retiredSel };
-		    setConds(next);
-		    fetchPage(next, 0, false);
-		  };
-		  (0, import_react35.useEffect)(() => {
-		    fetchPage(CONDS0, 0, false);
-		  }, [fetchPage]);
-		  const onKey = (e) => {
-		    if (e.key === "Enter") search();
-		    else if (e.key === "Escape") {
-		      setInput("");
-		      setTypeSel("");
-		      setRetiredSel("");
-		      setConds(CONDS0);
-		      fetchPage(CONDS0, 0, false);
-		    }
-		  };
-		  const labelOf = (t) => typeCatalog.find((c) => c.id === t)?.label ?? t;
-		  return /* @__PURE__ */ (0, import_jsx_runtime34.jsxs)("div", { style: { display: "flex", flexDirection: "column", minHeight: 0, height: "100%" }, children: [
-		    /* @__PURE__ */ (0, import_jsx_runtime34.jsxs)("div", { style: { display: "flex", gap: 6, alignItems: "center", flexWrap: "wrap" }, children: [
-		      /* @__PURE__ */ (0, import_jsx_runtime34.jsx)(
-		        NInput,
-		        {
-		          style: { flex: "1 1 160px", minWidth: 140 },
-		          placeholder: tr("搜索记忆内容（关键词）…"),
-		          value: input,
-		          onChange: (e) => setInput(e.target.value),
-		          onKeyDown: onKey
-		        }
-		      ),
-		      /* @__PURE__ */ (0, import_jsx_runtime34.jsxs)(
-		        "select",
-		        {
-		          className: "dsh-mem-input",
-		          value: typeSel,
-		          onChange: (e) => setTypeSel(e.target.value),
-		          title: tr("类型筛选"),
-		          style: { maxWidth: 120 },
-		          children: [
-		            /* @__PURE__ */ (0, import_jsx_runtime34.jsx)("option", { value: "", children: tr("全部类型") }),
-		            typeCatalog.map((c) => /* @__PURE__ */ (0, import_jsx_runtime34.jsx)("option", { value: c.id, children: tr(c.label) }, c.id))
-		          ]
-		        }
-		      ),
-		      /* @__PURE__ */ (0, import_jsx_runtime34.jsxs)(
-		        "select",
-		        {
-		          className: "dsh-mem-input",
-		          value: retiredSel,
-		          onChange: (e) => setRetiredSel(e.target.value),
-		          title: tr("退场筛选"),
-		          style: { maxWidth: 96 },
-		          children: [
-		            /* @__PURE__ */ (0, import_jsx_runtime34.jsx)("option", { value: "", children: tr("全部") }),
-		            /* @__PURE__ */ (0, import_jsx_runtime34.jsx)("option", { value: "active", children: tr("仅活跃") }),
-		            /* @__PURE__ */ (0, import_jsx_runtime34.jsx)("option", { value: "retired", children: tr("仅退场") })
-		          ]
-		        }
-		      ),
-		      /* @__PURE__ */ (0, import_jsx_runtime34.jsxs)(NButton, { onClick: search, title: tr("查询（Enter）"), children: [
-		        tr("查询"),
-		        " "
-		      ] })
-		    ] }),
-		    /* @__PURE__ */ (0, import_jsx_runtime34.jsxs)("div", { style: { fontSize: 12, color: "var(--dsh-mem-text-3)", padding: "6px 2px" }, children: [
-		      total != null ? tr("共 {p1} 条 ·", { p1: total }) : "",
-		      tr("已列"),
-		      " ",
-		      items.length,
-		      " ",
-		      tr("条"),
-		      " ",
-		      truncated ? tr("· 检索结果可能不完整") : "",
-		      loading ? tr("· 加载中…") : ""
-		    ] }),
-		    error && /* @__PURE__ */ (0, import_jsx_runtime34.jsxs)("div", { style: { fontSize: 12, color: "var(--dsh-mem-accent)", padding: "4px 0" }, children: [
-		      tr("查询失败："),
-		      error,
-		      " ",
-		      /* @__PURE__ */ (0, import_jsx_runtime34.jsx)(NButton, { onClick: () => fetchPage(conds, Math.max(0, offsetRef.current - items.length), false), children: tr("重试") })
-		    ] }),
-		    /* @__PURE__ */ (0, import_jsx_runtime34.jsxs)("div", { style: { flex: 1, minHeight: 0, overflowY: "auto", border: "1px solid var(--dsh-mem-border)", borderRadius: 8 }, children: [
-		      items.length === 0 && !loading && !error ? /* @__PURE__ */ (0, import_jsx_runtime34.jsxs)("div", { style: { padding: 16, fontSize: 12, color: "var(--dsh-mem-text-3)" }, children: [
-		        tr("没有符合条件的记忆。"),
-		        " "
-		      ] }) : null,
-		      items.map((r) => {
-		        const on = r.id === activeId;
-		        return /* @__PURE__ */ (0, import_jsx_runtime34.jsxs)(
-		          "button",
-		          {
-		            onClick: () => onPick(r.id),
-		            title: r.retired ? tr("已退场（软删，可恢复）") : void 0,
-		            style: {
-		              display: "block",
-		              width: "100%",
-		              textAlign: "left",
-		              padding: "8px 10px",
-		              borderBottom: "1px solid var(--dsh-mem-border)",
-		              background: on ? "var(--dsh-mem-accent-weak)" : "transparent",
-		              color: "inherit",
-		              cursor: "pointer",
-		              opacity: r.retired ? 0.55 : 1
-		            },
-		            children: [
-		              /* @__PURE__ */ (0, import_jsx_runtime34.jsx)(
-		                "div",
-		                {
-		                  style: {
-		                    fontSize: 13,
-		                    lineHeight: 1.5,
-		                    display: "-webkit-box",
-		                    WebkitLineClamp: 3,
-		                    WebkitBoxOrient: "vertical",
-		                    overflow: "hidden",
-		                    textDecoration: r.retired ? "line-through" : "none"
-		                  },
-		                  children: r.content
-		                }
-		              ),
-		              /* @__PURE__ */ (0, import_jsx_runtime34.jsxs)("div", { style: { display: "flex", gap: 8, flexWrap: "wrap", fontSize: 11, color: "var(--dsh-mem-text-3)", marginTop: 4 }, children: [
-		                /* @__PURE__ */ (0, import_jsx_runtime34.jsx)("span", { children: labelOf(r.type) }),
-		                r.scene ? /* @__PURE__ */ (0, import_jsx_runtime34.jsx)("span", { children: r.scene }) : null,
-		                r.agingWeight != null ? /* @__PURE__ */ (0, import_jsx_runtime34.jsxs)("span", { title: tr("老化权重（读路径衰减系数）"), children: [
-		                  tr("老化"),
-		                  " ",
-		                  Math.round(r.agingWeight * 100),
-		                  "%"
-		                ] }) : null,
-		                r.maturity ? /* @__PURE__ */ (0, import_jsx_runtime34.jsxs)("span", { children: [
-		                  tr("成熟"),
-		                  " ",
-		                  r.maturity
-		                ] }) : null,
-		                r.usage && r.usage.used > 0 ? /* @__PURE__ */ (0, import_jsx_runtime34.jsxs)("span", { children: [
-		                  tr("被用"),
-		                  " ",
-		                  r.usage.used
-		                ] }) : null,
-		                /* @__PURE__ */ (0, import_jsx_runtime34.jsx)("span", { children: fmtTime(r.updatedAt) }),
-		                r.retired ? /* @__PURE__ */ (0, import_jsx_runtime34.jsx)("span", { children: tr("已退场") }) : null
-		              ] })
-		            ]
-		          },
-		          r.id
-		        );
-		      }),
-		      hasMore ? /* @__PURE__ */ (0, import_jsx_runtime34.jsx)("div", { style: { padding: 8, textAlign: "center" }, children: /* @__PURE__ */ (0, import_jsx_runtime34.jsxs)(NButton, { onClick: () => fetchPage(conds, offsetRef.current, true), disabled: loading, children: [
-		        tr("加载更多"),
-		        " "
-		      ] }) }) : null
-		    ] })
 		  ] });
 		}
 		
@@ -53145,6 +53154,7 @@ var __create = Object.create;
 		  ["concept", "概念", "--dsh-mem-chart-7"]
 		];
 		function ExplorerPage(props) {
+		  ensureThemeStyle();
 		  useLocaleRevision();
 		  const { rpc, onClose, canvasHeight = 620 } = props;
 		  const [full, setFull] = (0, import_react37.useState)(null);
@@ -53209,6 +53219,7 @@ var __create = Object.create;
 		    (id, opts) => {
 		      const token2 = ++linksSeq.current;
 		      setRecordId(id);
+		      setLinks(null);
 		      setLinksLoading(true);
 		      setLinksError(null);
 		      setEntryPane(true);
@@ -53335,18 +53346,18 @@ var __create = Object.create;
 		    const cut = graphData?.truncated ? tr("（已截断，仅画部分）") : "";
 		    return tr("节点 {p1}/{p2} · 边 {p3}/{p4} · 因果边 {p5}{p6}{p7}", { p1: drawn, p2: stats.nodes, p3: graphData ? graphData.edges.length : 0, p4: stats.edges, p5: stats.causalEdges, p6: cut, p7: egoNote });
 		  }, [stats, graphData, egoRoot]);
-		  return /* @__PURE__ */ (0, import_jsx_runtime36.jsxs)("div", { ref: containerRef, style: { display: "flex", flexDirection: "column", gap: 8, padding: 12, height: "calc(100vh - 48px)", minHeight: 0 }, children: [
+		  return /* @__PURE__ */ (0, import_jsx_runtime36.jsxs)("div", { ref: containerRef, style: { display: "flex", flexDirection: "column", gap: 8, padding: 12, boxSizing: "border-box", height: props.canvasHeight ? "100%" : "calc(100vh - 48px)", minHeight: 0 }, children: [
 		    /* @__PURE__ */ (0, import_jsx_runtime36.jsxs)("div", { style: { display: "flex", alignItems: "center", gap: 10, flexWrap: "wrap" }, children: [
 		      /* @__PURE__ */ (0, import_jsx_runtime36.jsx)("h2", { style: { margin: 0, fontSize: 16 }, children: tr("记忆库") }),
-		      /* @__PURE__ */ (0, import_jsx_runtime36.jsx)("span", { style: { fontSize: 12, color: "var(--dsh-mem-text-3)" }, children: summary }),
-		      building ? /* @__PURE__ */ (0, import_jsx_runtime36.jsxs)("span", { style: { fontSize: 12, color: "var(--dsh-mem-accent)" }, title: tr("图谱投影进行中"), children: [
+		      mode === "graph" && /* @__PURE__ */ (0, import_jsx_runtime36.jsx)("span", { style: { fontSize: 12, color: "var(--dsh-mem-text-3)" }, children: summary }),
+		      mode === "graph" && building ? /* @__PURE__ */ (0, import_jsx_runtime36.jsxs)("span", { style: { fontSize: 12, color: "var(--dsh-mem-accent)" }, title: tr("图谱投影进行中"), children: [
 		        tr("构建中"),
 		        " ",
 		        stats ? stats.jobsTotal - stats.pendingJobs : 0,
 		        "/",
 		        stats?.jobsTotal ?? 0
 		      ] }) : null,
-		      view === "2d" && full && full.nodes.length > 0 ? /* @__PURE__ */ (0, import_jsx_runtime36.jsxs)("span", { style: { display: "inline-flex", gap: 8, alignItems: "center", fontSize: 11, color: "var(--dsh-mem-text-3)" }, children: [
+		      mode === "graph" && view === "2d" && full && full.nodes.length > 0 ? /* @__PURE__ */ (0, import_jsx_runtime36.jsxs)("span", { style: { display: "inline-flex", gap: 8, alignItems: "center", fontSize: 11, color: "var(--dsh-mem-text-3)" }, children: [
 		        LEGEND_TYPES.filter(([t]) => full.nodes.some((n) => n.type === t)).map(([t, zh, token2]) => /* @__PURE__ */ (0, import_jsx_runtime36.jsxs)("span", { children: [
 		          /* @__PURE__ */ (0, import_jsx_runtime36.jsx)(
 		            "span",
@@ -53359,23 +53370,9 @@ var __create = Object.create;
 		        /* @__PURE__ */ (0, import_jsx_runtime36.jsx)("span", { title: tr("亮度=老化权重（来源记录新鲜度），拉近后依然分得出新旧"), children: tr("亮度=老化") })
 		      ] }) : null,
 		      /* @__PURE__ */ (0, import_jsx_runtime36.jsx)("span", { style: { flex: 1 } }),
-		      /* @__PURE__ */ (0, import_jsx_runtime36.jsxs)("span", { style: { display: "inline-flex", border: "1px solid var(--dsh-mem-border)", borderRadius: 6, overflow: "hidden", fontSize: 12 }, children: [
-		        /* @__PURE__ */ (0, import_jsx_runtime36.jsx)(
-		          "span",
-		          {
-		            onClick: () => setMode("query"),
-		            style: { padding: "3px 12px", cursor: "pointer", background: mode === "query" ? "var(--dsh-mem-accent)" : "transparent", color: mode === "query" ? "#fff" : "var(--dsh-mem-text-2)" },
-		            children: tr("查询")
-		          }
-		        ),
-		        /* @__PURE__ */ (0, import_jsx_runtime36.jsx)(
-		          "span",
-		          {
-		            onClick: () => setMode("graph"),
-		            style: { padding: "3px 12px", cursor: "pointer", background: mode === "graph" ? "var(--dsh-mem-accent)" : "transparent", color: mode === "graph" ? "#fff" : "var(--dsh-mem-text-2)" },
-		            children: tr("图")
-		          }
-		        )
+		      /* @__PURE__ */ (0, import_jsx_runtime36.jsxs)("div", { className: "dsh-mem-switch", children: [
+		        /* @__PURE__ */ (0, import_jsx_runtime36.jsx)("button", { type: "button", "aria-pressed": mode === "query", onClick: () => setMode("query"), children: tr("记忆管理") }),
+		        /* @__PURE__ */ (0, import_jsx_runtime36.jsx)("button", { type: "button", "aria-pressed": mode === "graph", onClick: () => setMode("graph"), children: tr("记忆图谱") })
 		      ] }),
 		      mode === "graph" ? /* @__PURE__ */ (0, import_jsx_runtime36.jsxs)(import_jsx_runtime36.Fragment, { children: [
 		        /* @__PURE__ */ (0, import_jsx_runtime36.jsxs)("span", { style: { position: "relative", display: "inline-flex" }, children: [
@@ -53502,56 +53499,54 @@ var __create = Object.create;
 		          )
 		        ] })
 		      ] }) : null,
-		      /* @__PURE__ */ (0, import_jsx_runtime36.jsx)(NButton, { onClick: loadGraph, title: tr("重新拉取图与统计"), children: tr("刷新图") }),
+		      mode === "graph" && /* @__PURE__ */ (0, import_jsx_runtime36.jsx)(NButton, { onClick: loadGraph, title: tr("重新拉取图与统计"), children: tr("刷新图") }),
 		      onClose ? /* @__PURE__ */ (0, import_jsx_runtime36.jsx)(NButton, { onClick: onClose, title: tr("关闭"), children: tr("关闭") }) : null
 		    ] }),
-		    mode === "query" ? /* @__PURE__ */ (0, import_jsx_runtime36.jsxs)("div", { style: { display: "flex", flex: 1, minHeight: 0, gap: 0 }, children: [
-		      /* @__PURE__ */ (0, import_jsx_runtime36.jsx)("div", { style: { flex: 1, minWidth: 0, minHeight: 0, overflow: "auto" }, children: /* @__PURE__ */ (0, import_jsx_runtime36.jsx)(RecordPane, { rpc, activeId: recordId, onPick: openRecord }) }),
-		      entryPane && recordId ? /* @__PURE__ */ (0, import_jsx_runtime36.jsxs)(
-		        "div",
-		        {
-		          style: {
-		            width: 420,
-		            minWidth: DETAIL_MIN,
-		            flexShrink: 0,
-		            minHeight: 0,
-		            overflow: "auto",
-		            borderLeft: "1px solid var(--dsh-mem-border)",
-		            paddingLeft: 10,
-		            display: "flex",
-		            flexDirection: "column",
-		            gap: 8
-		          },
-		          children: [
-		            /* @__PURE__ */ (0, import_jsx_runtime36.jsxs)("div", { style: { display: "flex", gap: 6, alignItems: "center", flexWrap: "wrap" }, children: [
-		              /* @__PURE__ */ (0, import_jsx_runtime36.jsx)("span", { style: { fontSize: 12, color: "var(--dsh-mem-text-3)" }, children: tr("在图中定位本条目的实体：") }),
-		              /* @__PURE__ */ (0, import_jsx_runtime36.jsxs)(NButton, { onClick: () => jumpToGraph("2d"), disabled: !links || links.entities.length === 0, title: tr("切到 2D 力导星图并 ego 聚焦首实体"), children: [
-		                tr("2D 图"),
-		                " "
-		              ] }),
-		              /* @__PURE__ */ (0, import_jsx_runtime36.jsxs)(NButton, { onClick: () => jumpToGraph("3d"), disabled: !links || links.entities.length === 0, title: tr("切到 3D 记忆海并 ego 聚焦首实体"), children: [
-		                tr("3D 图"),
-		                " "
-		              ] }),
-		              /* @__PURE__ */ (0, import_jsx_runtime36.jsx)("span", { style: { flex: 1 } }),
-		              /* @__PURE__ */ (0, import_jsx_runtime36.jsx)(NButton, { onClick: () => setEntryPane(false), title: tr("收起条目面板"), children: tr("收起") })
+		    /* @__PURE__ */ (0, import_jsx_runtime36.jsx)("div", { className: "dsh-mem-library", style: { display: mode === "query" ? "flex" : "none" }, children: /* @__PURE__ */ (0, import_jsx_runtime36.jsx)(RecordsTab, { rpc, explorer: {
+		      activeId: entryPane ? recordId : null,
+		      onPick: openRecord,
+		      onDismiss: () => setEntryPane(false),
+		      onRefresh: openRecord,
+		      detail: (item, wing) => entryPane && recordId ? /* @__PURE__ */ (0, import_jsx_runtime36.jsxs)(import_jsx_runtime36.Fragment, { children: [
+		        /* @__PURE__ */ (0, import_jsx_runtime36.jsx)("div", { className: "dsh-mem-split", onMouseDown: startDrag, title: tr("拖动调整详情宽度") }),
+		        /* @__PURE__ */ (0, import_jsx_runtime36.jsxs)("aside", { className: "dsh-mem-inspector", style: { width: detailW }, children: [
+		          /* @__PURE__ */ (0, import_jsx_runtime36.jsxs)("div", { style: { display: "flex", gap: 6, alignItems: "center", flexWrap: "wrap" }, children: [
+		            /* @__PURE__ */ (0, import_jsx_runtime36.jsx)("span", { style: { fontSize: 12, color: "var(--dsh-mem-text-3)" }, children: tr("记忆详情") }),
+		            /* @__PURE__ */ (0, import_jsx_runtime36.jsxs)(NButton, { onClick: () => jumpToGraph("2d"), disabled: !links || links.entities.length === 0, title: tr("切到 2D 力导星图并 ego 聚焦首实体"), children: [
+		              tr("2D 图"),
+		              " "
 		            ] }),
-		            /* @__PURE__ */ (0, import_jsx_runtime36.jsx)(
-		              LinkPane,
-		              {
-		                recordId,
-		                links,
-		                loading: linksLoading,
-		                error: linksError,
-		                onPickRecord: openRecord,
-		                onEmphasisNode: setEmphasisId,
-		                labelOfRecord
-		              }
-		            )
-		          ]
-		        }
-		      ) : null
-		    ] }) : /* @__PURE__ */ (0, import_jsx_runtime36.jsxs)("div", { style: { display: "flex", flex: 1, minHeight: 0, gap: 0 }, children: [
+		            /* @__PURE__ */ (0, import_jsx_runtime36.jsxs)(NButton, { onClick: () => jumpToGraph("3d"), disabled: !links || links.entities.length === 0, title: tr("切到 3D 记忆海并 ego 聚焦首实体"), children: [
+		              tr("3D 图"),
+		              " "
+		            ] }),
+		            /* @__PURE__ */ (0, import_jsx_runtime36.jsx)("span", { style: { flex: 1 } }),
+		            /* @__PURE__ */ (0, import_jsx_runtime36.jsx)(NButton, { onClick: () => setEntryPane(false), title: tr("收起条目面板"), children: tr("收起") })
+		          ] }),
+		          /* @__PURE__ */ (0, import_jsx_runtime36.jsx)(
+		            LinkPane,
+		            {
+		              item,
+		              wing,
+		              recordId,
+		              links,
+		              loading: linksLoading,
+		              error: linksError,
+		              onPickRecord: openRecord,
+		              onEmphasisNode: (id) => {
+		                setMode("graph");
+		                setDetailOpen(true);
+		                setEmphasisId(id);
+		                setEgoRoot(id);
+		              },
+		              labelOfRecord
+		            },
+		            recordId
+		          )
+		        ] })
+		      ] }) : null
+		    } }) }),
+		    mode === "graph" && /* @__PURE__ */ (0, import_jsx_runtime36.jsxs)("div", { style: { display: "flex", flex: 1, minHeight: 0, gap: 0 }, children: [
 		      /* @__PURE__ */ (0, import_jsx_runtime36.jsx)("div", { style: { flex: 1, minWidth: 0, minHeight: 0, display: "flex", flexDirection: "column" }, children: graphError ? /* @__PURE__ */ (0, import_jsx_runtime36.jsxs)("div", { style: { fontSize: 12, color: "var(--dsh-mem-accent)", padding: 8 }, children: [
 		        tr("图数据读取失败："),
 		        graphError,
@@ -53667,8 +53662,8 @@ var __create = Object.create;
 		  const rpc = makeRpc(ctx);
 		  let layoutSvc;
 		  try {
-		    ctx.inject?.(["layout"], (scope) => {
-		      const svc = scope["layout"];
+		    ctx.inject?.(["layout"], (scope2) => {
+		      const svc = scope2["layout"];
 		      if (svc?.selectPanel !== void 0) layoutSvc = svc;
 		    }, "dsh-prime-memory: layout service");
 		  } catch (err) {

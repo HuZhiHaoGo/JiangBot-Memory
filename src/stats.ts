@@ -2535,7 +2535,7 @@ export async function handleEndpoint(endpoint: string, payload: unknown, deps: E
         let filtered = p.scene ? hits.filter((h) => h.scene_name === p.scene) : hits;
         // Wing / Room 过滤(检索命中不含 metadata):按 id 批量取回元数据后过滤
         let metaById: Map<string, Record<string, unknown>> | null = null;
-        if ((wingSel.length > 0 || tagSel) && filtered.length > 0) {
+        if ((wingSel.length > 0 || tagSel || untaggedSel) && filtered.length > 0) {
           const meta = new Map<string, Record<string, unknown>>();
           for (const r of stores.l1.getByIds(filtered.map((h) => h.id))) {
             if (r.metadata) meta.set(r.id, r.metadata);
@@ -2566,7 +2566,7 @@ export async function handleEndpoint(endpoint: string, payload: unknown, deps: E
         // metadata/validTo——卡片上的「创建/活跃时间」与 R7 来源锚点因此恒为占位值。
         // 旧缺陷有两层:① 这些字段从未补过;② `metaById` 只在勾了 Wing/tag 过滤时才建,
         // 于是连 metadata 都不补——锚点在默认视图下永远显示 `-`。这里按 id 回查主表
-        // 做完整水合,与浏览路径同口径;正文/得分仍以命中为准(FTS 可能给的是摘要)。
+        // 做完整水合。检索命中可能只含摘要，详情优先使用主表全文，得分沿用检索结果。
         const fullById = new Map(stores.l1.getByIds(pageIds).map((r) => [r.id, r]));
         const resp: ListRecordsResponse = {
           items: page.map((h) => {
@@ -2575,7 +2575,7 @@ export async function handleEndpoint(endpoint: string, payload: unknown, deps: E
               {
                 ...full,
                 id: h.id,
-                content: h.content,
+                content: full?.content ?? h.content,
                 type: h.type,
                 priority: h.priority,
                 scene_name: h.scene_name,

@@ -1,10 +1,5 @@
 /**
- * 记忆库主页面：查询模式 / 图模式 两种全屏视图，顶部滑块切换。
- *
- * 布局策略：
- *   - 查询模式：RecordPane 占满（列表浏览的主视觉）；
- *   - 图模式：图占主视觉 + 右侧详情面板（宽度可拖拽）；
- *   - 从查询点记录 → 自动切图模式并展开该记录的关联详情。
+ * 记忆管理与图谱共用选中记录，切换图谱时保留列表状态。
  *
  * 它是 `main` 整页（0.1.7+）与 footer dialog（≤0.1.5）共用的**同一个组件**，
  * 只差容器高度——所以两条线看到的图与关联是同一份实现，不存在“老线功能缩水”。
@@ -14,8 +9,9 @@
  *      → 两个入口的元素集合必然一致；
  *   2. 关联走 `record-links`，一次请求带回三层（记录/实体/邻居/相关记忆）；
  *   3. 查询走 `list-records`，与设置页「记忆」tab 同口径。
- * 本页**只读**：不写图、不改投影、不删记忆——写操作仍归各 tab 自己。
+ * 记录管理复用设置页 RecordsTab 的查询与权限控制。
  */
+import { ensureThemeStyle } from '../theme.js';
 import { tr } from '../i18n.js';
 import { useLocaleRevision } from '../i18n-react.js';
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
@@ -26,7 +22,7 @@ import { egoSubgraph } from '../tabs/graph-canvas-data.js';
 import type { GraphFull } from '../tabs/graph-canvas-data.js';
 import { NButton, NInput } from '../ui/primitives.js';
 import { LinkPane } from './LinkPane.js';
-import { RecordPane } from './RecordPane.js';
+import { RecordsTab } from '../tabs/RecordsTab.js';
 import { Scene3D } from './Scene3D.js';
 import { explorerIntent } from './intent.js';
 import type { ExplorerIntentRequest } from './intent.js';
@@ -49,6 +45,7 @@ const LEGEND_TYPES: Array<[string, string, string]> = [
 ];
 
 export function ExplorerPage(props: { rpc: RpcFn; onClose?: () => void; canvasHeight?: number }) {
+  ensureThemeStyle();
   useLocaleRevision(); // locale 变更 → 根重渲染，整棵子树的 tr() 随语言刷新
   const { rpc, onClose, canvasHeight = 620 } = props;
   const [full, setFull] = useState<GraphFull | null>(null);
@@ -137,6 +134,7 @@ export function ExplorerPage(props: { rpc: RpcFn; onClose?: () => void; canvasHe
     (id: string, opts?: { keepEgo?: boolean }) => {
       const token = ++linksSeq.current;
       setRecordId(id);
+      setLinks(null);
       setLinksLoading(true);
       setLinksError(null);
       // 点记录 = 就地展开条目（查询模式）；已在图模式时只保证右侧详情在位。
@@ -305,18 +303,18 @@ export function ExplorerPage(props: { rpc: RpcFn; onClose?: () => void; canvasHe
   }, [stats, graphData, egoRoot]);
 
   return (
-    <div ref={containerRef} style={{ display: 'flex', flexDirection: 'column', gap: 8, padding: 12, height: 'calc(100vh - 48px)', minHeight: 0 }}>
+    <div ref={containerRef} style={{ display: 'flex', flexDirection: 'column', gap: 8, padding: 12, boxSizing: 'border-box', height: props.canvasHeight ? '100%' : 'calc(100vh - 48px)', minHeight: 0 }}>
       <div style={{ display: 'flex', alignItems: 'center', gap: 10, flexWrap: 'wrap' }}>
         <h2 style={{ margin: 0, fontSize: 16 }}>{tr("记忆库")}</h2>
-        <span style={{ fontSize: 12, color: 'var(--dsh-mem-text-3)' }}>{summary}</span>
-        {building ? (
+        {mode === 'graph' && <span style={{ fontSize: 12, color: 'var(--dsh-mem-text-3)' }}>{summary}</span>}
+        {mode === 'graph' && building ? (
           <span style={{ fontSize: 12, color: 'var(--dsh-mem-accent)' }} title={tr("图谱投影进行中")}>
             {tr("构建中")} {stats ? stats.jobsTotal - stats.pendingJobs : 0}/{stats?.jobsTotal ?? 0}
           </span>
         ) : null}
         {/* 3D 模式下顶部 type 图例不再渲染:轴由 Scene3D 内部持有、其自带 hall/type 图例;
             两套图例并存会互相矛盾(findings T4)。2D 保持原样。 */}
-        {view === '2d' && full && full.nodes.length > 0 ? (
+        {mode === 'graph' && view === '2d' && full && full.nodes.length > 0 ? (
           <span style={{ display: 'inline-flex', gap: 8, alignItems: 'center', fontSize: 11, color: 'var(--dsh-mem-text-3)' }}>
             {LEGEND_TYPES.filter(([t]) => full.nodes.some((n) => n.type === t)).map(([t, zh, token]) => (
               <span key={t}>
@@ -330,17 +328,10 @@ export function ExplorerPage(props: { rpc: RpcFn; onClose?: () => void; canvasHe
           </span>
         ) : null}
         <span style={{ flex: 1 }} />
-        {/* 视图模式滑块：查询 ↔ 图 */}
-        <span style={{ display: 'inline-flex', border: '1px solid var(--dsh-mem-border)', borderRadius: 6, overflow: 'hidden', fontSize: 12 }}>
-          <span
-            onClick={() => setMode('query')}
-            style={{ padding: '3px 12px', cursor: 'pointer', background: mode === 'query' ? 'var(--dsh-mem-accent)' : 'transparent', color: mode === 'query' ? '#fff' : 'var(--dsh-mem-text-2)' }}
-          >{tr("查询")}</span>
-          <span
-            onClick={() => setMode('graph')}
-            style={{ padding: '3px 12px', cursor: 'pointer', background: mode === 'graph' ? 'var(--dsh-mem-accent)' : 'transparent', color: mode === 'graph' ? '#fff' : 'var(--dsh-mem-text-2)' }}
-          >{tr("图")}</span>
-        </span>
+        <div className="dsh-mem-switch">
+          <button type="button" aria-pressed={mode === 'query'} onClick={() => setMode('query')}>{tr("记忆管理")}</button>
+          <button type="button" aria-pressed={mode === 'graph'} onClick={() => setMode('graph')}>{tr("记忆图谱")}</button>
+        </div>
         {/* 图模式专属控件 */}
         {mode === 'graph' ? (
           <>
@@ -450,54 +441,53 @@ export function ExplorerPage(props: { rpc: RpcFn; onClose?: () => void; canvasHe
             </span>
           </>
         ) : null}
-        <NButton onClick={loadGraph} title={tr("重新拉取图与统计")}>{tr("刷新图")}</NButton>
+        {mode === 'graph' && <NButton onClick={loadGraph} title={tr("重新拉取图与统计")}>{tr("刷新图")}</NButton>}
         {onClose ? <NButton onClick={onClose} title={tr("关闭")}>{tr("关闭")}</NButton> : null}
       </div>
 
-      {/* 主体：查询模式 = 列表 + 条目展开（点记录就地展开，跳图是面板里的显式动作） */}
-      {mode === 'query' ? (
-        <div style={{ display: 'flex', flex: 1, minHeight: 0, gap: 0 }}>
-          <div style={{ flex: 1, minWidth: 0, minHeight: 0, overflow: 'auto' }}>
-            <RecordPane rpc={rpc} activeId={recordId} onPick={openRecord} />
-          </div>
-          {entryPane && recordId ? (
-            <div
-              style={{
-                width: 420,
-                minWidth: DETAIL_MIN,
-                flexShrink: 0,
-                minHeight: 0,
-                overflow: 'auto',
-                borderLeft: '1px solid var(--dsh-mem-border)',
-                paddingLeft: 10,
-                display: 'flex',
-                flexDirection: 'column',
-                gap: 8,
-              }}
-            >
-              {/* 显式跳图：选定 2D/3D 才切视图并定位到首实体（无实体时不可点） */}
-              <div style={{ display: 'flex', gap: 6, alignItems: 'center', flexWrap: 'wrap' }}>
-                <span style={{ fontSize: 12, color: 'var(--dsh-mem-text-3)' }}>{tr("在图中定位本条目的实体：")}</span>
-                <NButton onClick={() => jumpToGraph('2d')} disabled={!links || links.entities.length === 0} title={tr("切到 2D 力导星图并 ego 聚焦首实体")}>
-                  {tr("2D 图")} </NButton>
-                <NButton onClick={() => jumpToGraph('3d')} disabled={!links || links.entities.length === 0} title={tr("切到 3D 记忆海并 ego 聚焦首实体")}>
-                  {tr("3D 图")} </NButton>
-                <span style={{ flex: 1 }} />
-                <NButton onClick={() => setEntryPane(false)} title={tr("收起条目面板")}>{tr("收起")}</NButton>
-              </div>
-              <LinkPane
-                recordId={recordId}
-                links={links}
-                loading={linksLoading}
-                error={linksError}
-                onPickRecord={openRecord}
-                onEmphasisNode={setEmphasisId}
-                labelOfRecord={labelOfRecord}
-              />
-            </div>
-          ) : null}
-        </div>
-      ) : (
+      <div className="dsh-mem-library" style={{ display: mode === 'query' ? 'flex' : 'none' }}>
+        <RecordsTab rpc={rpc} explorer={{
+          activeId: entryPane ? recordId : null,
+          onPick: openRecord,
+          onDismiss: () => setEntryPane(false),
+          onRefresh: openRecord,
+          detail: (item, wing) => entryPane && recordId ? (
+            <>
+              <div className="dsh-mem-split" onMouseDown={startDrag} title={tr("拖动调整详情宽度")} />
+              <aside className="dsh-mem-inspector" style={{ width: detailW }}>
+                {/* 显式跳图：选定 2D/3D 才切视图并定位到首实体（无实体时不可点） */}
+                <div style={{ display: 'flex', gap: 6, alignItems: 'center', flexWrap: 'wrap' }}>
+                  <span style={{ fontSize: 12, color: 'var(--dsh-mem-text-3)' }}>{tr("记忆详情")}</span>
+                  <NButton onClick={() => jumpToGraph('2d')} disabled={!links || links.entities.length === 0} title={tr("切到 2D 力导星图并 ego 聚焦首实体")}>
+                    {tr("2D 图")} </NButton>
+                  <NButton onClick={() => jumpToGraph('3d')} disabled={!links || links.entities.length === 0} title={tr("切到 3D 记忆海并 ego 聚焦首实体")}>
+                    {tr("3D 图")} </NButton>
+                  <span style={{ flex: 1 }} />
+                  <NButton onClick={() => setEntryPane(false)} title={tr("收起条目面板")}>{tr("收起")}</NButton>
+                </div>
+                <LinkPane
+                  key={recordId}
+                  item={item}
+                  wing={wing}
+                  recordId={recordId}
+                  links={links}
+                  loading={linksLoading}
+                  error={linksError}
+                  onPickRecord={openRecord}
+                  onEmphasisNode={(id) => {
+                    setMode('graph');
+                    setDetailOpen(true);
+                    setEmphasisId(id);
+                    setEgoRoot(id);
+                  }}
+                  labelOfRecord={labelOfRecord}
+                />
+              </aside>
+            </>
+          ) : null,
+        }} />
+      </div>
+      {mode === 'graph' && (
         <div style={{ display: 'flex', flex: 1, minHeight: 0, gap: 0 }}>
           {/* 图区域——吃满剩余宽高 */}
           <div style={{ flex: 1, minWidth: 0, minHeight: 0, display: 'flex', flexDirection: 'column' }}>

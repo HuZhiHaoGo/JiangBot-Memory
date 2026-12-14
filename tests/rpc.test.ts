@@ -434,6 +434,25 @@ describe('rpc: list-records / records-delete', () => {
     h.db.close();
   });
 
+  it('keyword search respects untagged alone and returns the full body even for snippet hits', async () => {
+    const h = await harness();
+    try {
+      const now = Date.now();
+      const base = { type: 'work_fact' as const, priority: 60, scene_name: '日常', timestamps: [now], createdAt: now, updatedAt: now };
+      await h.stores.l1.appendNew([
+        { ...base, id: 'free', content: '咖啡偏好完整正文' },
+        { ...base, id: 'bound', content: '咖啡相关项目', metadata: { tags: ['coffee'] } },
+      ]);
+      const hits = await h.stores.l1.search('咖啡', 10);
+      expect(hits.map(hit => hit.id).sort()).toEqual(['bound', 'free']);
+      vi.spyOn(h.stores.l1, 'search').mockResolvedValue(hits.map(hit => ({ ...hit, content: '咖啡…' })));
+      const result = await h.call('dsh-memory/list-records', { query: '咖啡', untagged: true });
+      expect(result).toMatchObject({ items: [{ id: 'free', content: '咖啡偏好完整正文' }] });
+    } finally {
+      h.db.close();
+    }
+  });
+
   it('search path hydrates time/version/anchors like browse path (无过滤也必须补)', async () => {
     // 旧缺陷:检索分支只送 L1SearchHit 的 7 个字段入 hitToUiRecord,卡片因此
     // 把创建/活跃时间、版本、来源锚点全渲成占位值;而 metaById 只在勾了 Wing/tag
